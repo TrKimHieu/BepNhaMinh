@@ -1,0 +1,135 @@
+[
+  {
+    "ingredient_id": "thit-ba-chi",
+    "name_canonical": "Thịt ba chỉ",
+    "aliases": ["Thịt ba rọi", "Ba rọi", "Ba chỉ"],
+    "default_unit": "g",
+    "category": "thit"
+  },
+  {
+    "ingredient_id": "mam-ruoc-hue",
+    "name_canonical": "Mắm ruốc Huế",
+    "aliases": ["Mắm ruốc"],
+    "default_unit": "muong_canh",
+    "category": "gia_vi"
+  },
+  {
+    "ingredient_id": "sa-cay",
+    "name_canonical": "Sả cây",
+    "aliases": ["Sả", "Sả tươi"],
+    "default_unit": "nhanh",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "toi",
+    "name_canonical": "Tỏi",
+    "aliases": ["Tỏi khô", "Tỏi ta"],
+    "default_unit": "tep",
+    "category": "gia_vi"
+  },
+  {
+    "ingredient_id": "hanh-tim",
+    "name_canonical": "Hành tím",
+    "aliases": ["Hành khô", "Hành củ"],
+    "default_unit": "cu",
+    "category": "gia_vi"
+  },
+  {
+    "ingredient_id": "ot-hiem",
+    "name_canonical": "Ớt hiểm",
+    "aliases": ["Ớt chỉ thiên", "Ớt"],
+    "default_unit": "qua",
+    "category": "gia_vi"
+  },
+  {
+    "ingredient_id": "duong-cat-trang",
+    "name_canonical": "Đường cát trắng",
+    "aliases": ["Đường kính", "Đường trắng", "Đường"],
+    "default_unit": "muong_canh",
+    "category": "gia_vi"
+  },
+  {
+    "ingredient_id": "dau-an",
+    "name_canonical": "Dầu ăn",
+    "aliases": ["Dầu thực vật", "Dầu ăn thực vật"],
+    "default_unit": "muong_canh",
+    "category": "gia_vi"
+  },
+  {
+    "ingredient_id": "tieu-xay",
+    "name_canonical": "Tiêu xay",
+    "aliases": ["Hạt tiêu đen xay", "Tiêu đen xay", "Tiêu"],
+    "default_unit": "muong_ca_phe",
+    "category": "gia_vi"
+  },
+  {
+    "ingredient_id": "nuoc-loc",
+    "name_canonical": "Nước lọc",
+    "aliases": ["Nước", "Nước sạch", "Nước đun sôi để nguội"],
+    "default_unit": "ml",
+    "category": "khac"
+  },
+  {
+    "ingredient_id": "rau-mong-toi",
+    "name_canonical": "Rau mồng tơi",
+    "aliases": ["Mồng tơi", "Rau mùng tơi"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "thit-heo-xay",
+    "name_canonical": "Thịt heo xay",
+    "aliases": ["Thịt lợn băm", "Thịt nạc dăm xay", "Thịt xay"],
+    "default_unit": "g",
+    "category": "thit"
+  },
+  {
+    "ingredient_id": "nuoc-mam",
+    "name_canonical": "Nước mắm",
+    "aliases": ["Nước mắm cốt", "Nước mắm cá cơm"],
+    "default_unit": "muong_canh",
+    "category": "gia_vi"
+  },
+  {
+    "ingredient_id": "hat-nem",
+    "name_canonical": "Hạt nêm",
+    "aliases": ["Hạt nêm thịt thăn", "Bột nêm"],
+    "default_unit": "muong_ca_phe",
+    "category": "gia_vi"
+  },
+  {
+    "ingredient_id": "muoi-an",
+    "name_canonical": "Muối ăn",
+    "aliases": ["Muối tinh", "Muối"],
+    "default_unit": "muong_ca_phe",
+    "category": "gia_vi"
+  },
+  {
+    "ingredient_id": "gao-te",
+    "name_canonical": "Gạo tẻ",
+    "aliases": ["Gạo trắng", "Gạo thường"],
+    "default_unit": "g",
+    "category": "hat"
+  },
+  {
+    "ingredient_id": "gao-nep",
+    "name_canonical": "Gạo nếp",
+    "aliases": ["Nếp cái hoa vàng", "Nếp sáp", "Gạo nếp cái hoa vàng"],
+    "default_unit": "g",
+    "category": "hat"
+  },
+  {
+    "ingredient_id": "gung-tuoi",
+    "name_canonical": "Gừng tươi",
+    "aliases": ["Gừng", "Gừng củ"],
+    "default_unit": "g",
+    "category": "gia_vi"
+  },
+  {
+    "ingredient_id": "hanh-la",
+    "name_canonical": "Hành lá",
+    "aliases": ["Hành hoa", "Hành xanh"],
+    "default_unit": "nhanh",
+    "category": "rau_cu"
+  }
+]

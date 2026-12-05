@@ -1,0 +1,46 @@
+{
+  "id": "ba-chi-kho-mam-ruoc",
+  "name": "Ba chỉ kho mắm ruốc",
+  "regional_name": "Thịt ba rọi kho mắm ruốc (Nam Bộ), Ba chỉ kho ruốc sả (Miền Trung)",
+  "region": ["trung", "nam"],
+  "meal_slots": ["mon_mam", "mon_kho"],
+  "tags": {
+    "taste": ["man", "ngot", "cay", "thom"],
+    "dish_type": ["mon_truyen_thong", "dua_com", "kho_keo"],
+    "diet": []
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 15, "cook_minutes": 25 },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 465,
+    "protein_g": 17.5,
+    "carbs_g": 8.5,
+    "fat_g": 40.0,
+    "fiber_g": 1.2,
+    "sodium_mg": 1180
+  },
+  "ingredients": [
+    { "ingredient_id": "thit-ba-chi", "name": "Thịt ba chỉ", "quantity": 400, "unit": "g", "preparation": "Rửa sạch, thái miếng vừa ăn (dày ~1cm)", "is_optional": false },
+    { "ingredient_id": "mam-ruoc-hue", "name": "Mắm ruốc Huế", "quantity": 2, "unit": "muong_canh", "preparation": "Hòa tan với 50ml nước lọc, để lắng cặn", "is_optional": false },
+    { "ingredient_id": "sa-cay", "name": "Sả cây", "quantity": 3, "unit": "nhanh", "preparation": "Bóc vỏ già, rửa sạch, băm nhuyễn", "is_optional": false },
+    { "ingredient_id": "toi", "name": "Tỏi", "quantity": 4, "unit": "tep", "preparation": "Bóc vỏ, băm nhuyễn", "is_optional": false },
+    { "ingredient_id": "hanh-tim", "name": "Hành tím", "quantity": 2, "unit": "cu", "preparation": "Bóc vỏ, băm nhuyễn", "is_optional": false },
+    { "ingredient_id": "ot-hiem", "name": "Ớt hiểm", "quantity": 2, "unit": "qua", "preparation": "Rửa sạch, băm nhỏ (hoặc để nguyên trái)", "is_optional": true },
+    { "ingredient_id": "duong-cat-trang", "name": "Đường cát trắng", "quantity": 1.5, "unit": "muong_canh", "preparation": "Không", "is_optional": false },
+    { "ingredient_id": "dau-an", "name": "Dầu ăn", "quantity": 1, "unit": "muong_canh", "preparation": "Không", "is_optional": false },
+    { "ingredient_id": "tieu-xay", "name": "Tiêu xay", "quantity": 0.5, "unit": "muong_ca_phe", "preparation": "Không", "is_optional": true },
+    { "ingredient_id": "nuoc-loc", "name": "Nước lọc", "quantity": 80, "unit": "ml", "preparation": "Dùng hòa mắm ruốc và châm khi kho", "is_optional": false, "note": "Nước đun sôi để nguội" }
+  ],
+  "steps": [
+    { "step": 1, "instruction": "Sơ chế và ướp thịt: Chần sơ thịt ba chỉ qua nước sôi có chút muối trong 2 phút để khử mùi hôi, vớt ra thái miếng vừa ăn. Ướp thịt với 1/2 lượng hành tỏi băm và 1/2 muỗng canh đường trong 10 phút.", "duration_minutes": 5 },
+    { "step": 2, "instruction": "Pha mắm ruốc: Cho 2 muỗng canh mắm ruốc vào chén cùng 50ml nước lọc, khuấy đều cho tan hoàn toàn rồi gạn bỏ phần cặn dưới đáy chén.", "duration_minutes": 2 },
+    { "step": 3, "instruction": "Phi thơm gia vị: Bắc chảo lên bếp, làm nóng 1 muỗng canh dầu ăn ở lửa vừa, cho phần sả, tỏi, hành tím băm còn lại vào phi vàng thơm.", "duration_minutes": 3 },
+    { "step": 4, "instruction": "Xào săn thịt: Cho thịt ba chỉ đã ướp vào chảo đảo đều trên lửa lớn khoảng 5 phút cho đến khi miếng thịt săn lại và xém cạnh, tiết bớt mỡ thừa.", "duration_minutes": 5 },
+    { "step": 5, "instruction": "Kho thịt với mắm ruốc: Đổ chén nước mắm ruốc đã pha cùng 1 muỗng canh đường, ớt băm và 30ml nước lọc vào chảo. Hạ lửa nhỏ, đậy nắp kho liu riu khoảng 15 phút cho đến khi nước sốt sệt lại, bám đều quanh miếng thịt. Rắc tiêu xay rồi tắt bếp.", "duration_minutes": 15 }
+  ],
+  "images": [
+    { "path": "images/ba-chi-kho-mam-ruoc.jpg", "alt": "Ba chỉ kho mắm ruốc", "is_primary": true }
+  ],
+  "source": { "note": "Công thức chuẩn ẩm thực gia đình miền Trung - Nam (Cookpad / Điện Máy Xanh). Dinh dưỡng ước tính từ Bảng TPDD Việt Nam & USDA." }
+}

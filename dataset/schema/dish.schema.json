@@ -1,0 +1,208 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bepnhaminh.local/dataset/schema/dish.schema.json",
+  "title": "Dish",
+  "description": "Schema cho 1 món ăn (1 món = 1 file JSON).",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "region",
+    "meal_slots",
+    "tags",
+    "difficulty",
+    "time",
+    "servings",
+    "nutrition_per_serving",
+    "ingredients",
+    "steps",
+    "images"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "Slug duy nhất, dùng làm tên file. Ví dụ: thit-kho-tau"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Tên món chuẩn"
+    },
+    "regional_name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Tên gọi theo vùng miền (nếu có)"
+    },
+    "region": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "enum": ["bac", "trung", "nam", "quoc_gia"] },
+      "description": "Vùng miền. Dùng mảng vì một món có thể phổ biến ở nhiều vùng."
+    },
+    "meal_slots": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "mon_chinh",
+          "mon_mam",
+          "mon_canh",
+          "mon_rau",
+          "mon_xao",
+          "mon_kho",
+          "mon_chien",
+          "mon_hap",
+          "mon_nuong",
+          "mon_nuoc",
+          "trang_mieng",
+          "an_kem",
+          "nuoc_cham"
+        ]
+      },
+      "description": "Vị trí/vai trò trong bữa ăn, mâm cơm"
+    },
+    "tags": {
+      "type": "object",
+      "required": ["taste", "dish_type"],
+      "additionalProperties": false,
+      "properties": {
+        "taste": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": ["man", "ngot", "chua", "cay", "dang", "beo", "thanh", "dam_da", "thom"]
+          }
+        },
+        "dish_type": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 },
+          "description": "Kiểu món (tự do). Ví dụ: kho, canh, mon_truyen_thong, dua_com"
+        },
+        "diet": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+          }
+        }
+      }
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": ["de", "trung_binh", "kho"]
+    },
+    "time": {
+      "type": "object",
+      "required": ["prep_minutes", "cook_minutes"],
+      "additionalProperties": false,
+      "properties": {
+        "prep_minutes": { "type": "integer", "minimum": 0 },
+        "cook_minutes": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "servings": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Số người ăn (khẩu phần chuẩn)"
+    },
+    "nutrition_per_serving": {
+      "type": "object",
+      "required": ["calories_kcal", "protein_g", "carbs_g", "fat_g", "fiber_g", "sodium_mg"],
+      "additionalProperties": false,
+      "properties": {
+        "calories_kcal": { "type": "number", "minimum": 0 },
+        "protein_g": { "type": "number", "minimum": 0 },
+        "carbs_g": { "type": "number", "minimum": 0 },
+        "fat_g": { "type": "number", "minimum": 0 },
+        "fiber_g": { "type": "number", "minimum": 0 },
+        "sodium_mg": { "type": "number", "minimum": 0 }
+      },
+      "description": "Dinh dưỡng tính trên 1 khẩu phần"
+    },
+    "ingredients": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["ingredient_id", "name", "quantity", "unit", "is_optional"],
+        "additionalProperties": false,
+        "properties": {
+          "ingredient_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "description": "Khóa tham chiếu dataset/catalog/ingredients.json (đồng bộ tên)"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Tên hiển thị (nên khớp name_canonical trong catalog)"
+          },
+          "quantity": { "type": "number", "minimum": 0 },
+          "unit": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Đơn vị chuẩn (quy ước trong README). Ví dụ: g, ml, muong_canh, muong_ca_phe, qua, tep, cu, nhanh, la"
+          },
+          "preparation": { "type": "string" },
+          "is_optional": { "type": "boolean" },
+          "note": { "type": "string" }
+        }
+      }
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["step", "instruction"],
+        "additionalProperties": false,
+        "properties": {
+          "step": { "type": "integer", "minimum": 1 },
+          "instruction": { "type": "string", "minLength": 1 },
+          "duration_minutes": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "images": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "description": "Link ảnh đầy đủ (Drive/S3/...). Ưu tiên."
+          },
+          "path": {
+            "type": "string",
+            "description": "Đường dẫn ảnh mẫu nhỏ trong repo. Ví dụ: images/thit-kho-tau.jpg"
+          },
+          "alt": { "type": "string" },
+          "is_primary": { "type": "boolean", "default": false }
+        },
+        "anyOf": [
+          { "required": ["url"] },
+          { "required": ["path"] }
+        ]
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "author": { "type": "string" },
+        "url": { "type": "string", "format": "uri" },
+        "note": { "type": "string" }
+      }
+    },
+    "notes": { "type": "string" }
+  }
+}
