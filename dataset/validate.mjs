@@ -95,7 +95,6 @@ function collectDishFiles(dir) {
 const schema = readJson(schemaPath);
 const catalog = readJson(catalogPath);
 const catalogIds = new Set(catalog.map((x) => x.ingredient_id));
-const catalogIdList = catalog.map((x) => x.ingredient_id);
 
 const catalogErrors = [];
 const seenCatalog = new Set();

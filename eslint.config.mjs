@@ -46,6 +46,14 @@ export default tseslint.config(
     },
   },
 
+  // Script Node dạng ES module (vd. dataset/validate.mjs)
+  {
+    files: ['**/*.mjs'],
+    languageOptions: {
+      globals: { ...globals.node },
+    },
+  },
+
   // React Native: không có `process`, không dùng DOM
   {
     files: ['mobile/**/*.ts', 'mobile/**/*.tsx'],
