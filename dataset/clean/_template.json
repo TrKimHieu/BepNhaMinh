@@ -1,0 +1,52 @@
+{
+  "id": "ten-mon",
+  "name": "Tên món",
+  "region": ["bac"],
+  "meal_slots": ["mon_chinh"],
+  "tags": {
+    "taste": [],
+    "dish_type": ["kho"],
+    "diet": []
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 0, "cook_minutes": 0 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 0,
+    "protein_g": 0,
+    "carbs_g": 0,
+    "fat_g": 0,
+    "fiber_g": 0,
+    "sodium_mg": 0
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "thit-ba-chi",
+      "name": "Thịt ba chỉ",
+      "quantity": 200,
+      "unit": "g",
+      "preparation": "Rửa sạch, thái miếng vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-mam",
+      "name": "Nước mắm",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    { "step": 1, "instruction": "Sơ chế nguyên liệu: mô tả thao tác cụ thể.", "duration_minutes": 5 },
+    { "step": 2, "instruction": "Nấu: mô tả lửa, thời gian, thứ tự cho nguyên liệu.", "duration_minutes": 10 },
+    { "step": 3, "instruction": "Hoàn thiện: nêm nếm, trình bày.", "duration_minutes": 2 }
+  ],
+  "images": [
+    { "path": "images/ten-mon.jpg", "alt": "Tên món", "is_primary": true }
+  ],
+  "source": {
+    "note": "Ghi nguồn công thức + nguồn dinh dưỡng + nguồn ảnh ở đây."
+  },
+  "notes": "TODO khi copy file này: đổi id trùng tên file, điền đủ dinh dưỡng, xoá ghi chú này."
+}
