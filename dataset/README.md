@@ -35,7 +35,7 @@ Một món ăn = **1 file JSON** + **1 ảnh** + **các nguyên liệu phải c�
 ```
 dataset/clean/thit-kho-tau.json     ← dữ liệu món
 dataset/images/thit-kho-tau.jpg     ← ảnh đại diện (cùng tên id)
-dataset/catalog/ingredients.json    ← nguyên liệu dùng chung (chỉ thêm, không bịa)
+dataset/catalog/ingredients.json    ← nguyên liệu dùng chung (chỉ thêm những cái chưa có)
 ```
 
 Quy tắc bất biến:
