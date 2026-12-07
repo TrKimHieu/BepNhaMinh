@@ -4,7 +4,6 @@
 Đọc từ trên xuống 1 lần (~15 phút) là làm được; sau đó quay lại đúng mục cần tra.
 
 - Cần checklist ngắn trước khi push? → `CONTRIBUTING.md`
-- Cần biết mình làm bao nhiêu món, đợt nào? → `ASSIGNMENT.md`
 - Thấy schema thiếu trường? → `SCHEMA-GAPS.md` (đọc, **không tự sửa**)
 
 ## Mục lục
@@ -71,7 +70,6 @@ Vì vậy dữ liệu phải **máy đọc được**, không phải bài viết
 dataset/
 ├── README.md                  ← tài liệu này
 ├── CONTRIBUTING.md            ← checklist 1 trang trước khi push
-├── ASSIGNMENT.md              ← phân công, chỉ tiêu, lịch đợt
 ├── SCHEMA-GAPS.md             ← danh sách lỗ hổng schema đã biết
 ├── validate.mjs               ← chương trình kiểm tra dữ liệu
 ├── resize-images.ps1          ← nén ảnh về 1024px
@@ -646,7 +644,7 @@ git pull
 git switch -c data/<ten>/dot-<n>
 ```
 
-1. **Chọn món** theo `ASSIGNMENT.md`; kiểm tra chưa ai làm:
+1. **Chọn món** theo phân công của Nam; kiểm tra chưa ai làm:
    `git grep -i "tên món" dataset/clean/`
 2. **Tra nguyên liệu** trong catalog (mục 8.2). Thiếu → ghi lại, gom thành 1 PR catalog.
 3. **Copy mẫu**: `cp dataset/clean/_template.json dataset/clean/<id>.json`
@@ -659,7 +657,7 @@ git switch -c data/<ten>/dot-<n>
    git commit -m "data: add <tên món>"
    git push -u origin data/<ten>/dot-<n>
    ```
-8. **PR** theo mẫu trong `CONTRIBUTING.md`, gán reviewer theo cặp ở `ASSIGNMENT.md`.
+8. **PR** theo mẫu trong `CONTRIBUTING.md`.
 
 Quy ước commit:
 
