@@ -131,5 +131,26 @@
     "aliases": ["Hành hoa", "Hành xanh"],
     "default_unit": "nhanh",
     "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "bot-ngot",
+    "name_canonical": "Bột ngọt",
+    "aliases": ["Mì chính", "Mỳ chính"],
+    "default_unit": "muong_ca_phe",
+    "category": "gia_vi"
+  },
+  {
+    "ingredient_id": "ca-loc",
+    "name_canonical": "Cá lóc",
+    "aliases": ["Cá quả", "Cá chuối", "Cá tràu"],
+    "default_unit": "g",
+    "category": "hai_san"
+  },
+  {
+    "ingredient_id": "nuoc-mau",
+    "name_canonical": "Nước màu",
+    "aliases": ["Nước hàng", "Nước màu dừa", "Nước màu kho cá"],
+    "default_unit": "muong_canh",
+    "category": "gia_vi"
   }
 ]
