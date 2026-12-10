@@ -131,5 +131,145 @@
     "aliases": ["Hành hoa", "Hành xanh"],
     "default_unit": "nhanh",
     "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "bau",
+    "name_canonical": "Bầu",
+    "aliases": ["Bầu sao", "Quả bầu"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "bong-bi",
+    "name_canonical": "Bông bí",
+    "aliases": ["Hoa bí"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "bong-cai-xanh",
+    "name_canonical": "Bông cải xanh",
+    "aliases": ["Súp lơ xanh"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "bot-nang",
+    "name_canonical": "Bột năng",
+    "aliases": ["Bột sắn dây lọc", "Tinh bột sắn"],
+    "default_unit": "muong_ca_phe",
+    "category": "khac"
+  },
+  {
+    "ingredient_id": "ca-rot",
+    "name_canonical": "Cà rốt",
+    "aliases": [],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "ca-tim",
+    "name_canonical": "Cà tím",
+    "aliases": ["Cà dái dê"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "cai-thia",
+    "name_canonical": "Cải thìa",
+    "aliases": ["Cải chíp"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "chanh",
+    "name_canonical": "Chanh",
+    "aliases": ["Chanh tươi"],
+    "default_unit": "qua",
+    "category": "trai_cay"
+  },
+  {
+    "ingredient_id": "chao-trang",
+    "name_canonical": "Chao trắng",
+    "aliases": ["Chao", "Đậu phụ nhự"],
+    "default_unit": "mieng",
+    "category": "dau_hu"
+  },
+  {
+    "ingredient_id": "dau-bap",
+    "name_canonical": "Đậu bắp",
+    "aliases": [],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "dau-hao",
+    "name_canonical": "Dầu hào",
+    "aliases": [],
+    "default_unit": "muong_canh",
+    "category": "gia_vi"
+  },
+  {
+    "ingredient_id": "dau-me",
+    "name_canonical": "Dầu mè",
+    "aliases": ["Dầu vừng"],
+    "default_unit": "muong_ca_phe",
+    "category": "gia_vi"
+  },
+  {
+    "ingredient_id": "kho-qua",
+    "name_canonical": "Khổ qua",
+    "aliases": ["Mướp đắng"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "ngon-su-su",
+    "name_canonical": "Ngọn su su",
+    "aliases": ["Đọt su su", "Rau su su"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "nuoc-tuong",
+    "name_canonical": "Nước tương",
+    "aliases": ["Xì dầu"],
+    "default_unit": "muong_canh",
+    "category": "gia_vi"
+  },
+  {
+    "ingredient_id": "ot-sung",
+    "name_canonical": "Ớt sừng",
+    "aliases": [],
+    "default_unit": "qua",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "rau-lang",
+    "name_canonical": "Rau lang",
+    "aliases": ["Đọt khoai lang", "Rau khoai lang"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "rau-muong",
+    "name_canonical": "Rau muống",
+    "aliases": ["Rau muống nước", "Rau muống cạn"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "su-hao",
+    "name_canonical": "Su hào",
+    "aliases": ["Củ su hào"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "tom-kho",
+    "name_canonical": "Tôm khô",
+    "aliases": [],
+    "default_unit": "g",
+    "category": "hai_san"
   }
 ]
