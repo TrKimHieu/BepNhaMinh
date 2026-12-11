@@ -2510,5 +2510,75 @@
     "aliases": [
       "oc ca na tuoi"
     ]
+  },
+  {
+    "ingredient_id": "ca-ngu-tuoi",
+    "name_canonical": "Cá ngừ đại dương tươi",
+    "category": "hai_san",
+    "default_unit": "g",
+    "aliases": [
+      "phi le ca ngu",
+      "ca ngu dai duong",
+      "ca ngu tuoi"
+    ]
+  },
+  {
+    "ingredient_id": "mu-tat-vang",
+    "name_canonical": "Mù tạt vàng",
+    "category": "gia_vi",
+    "default_unit": "muong_ca_phe",
+    "aliases": [
+      "mu tat",
+      "yellow mustard"
+    ]
+  },
+  {
+    "ingredient_id": "cu-sen",
+    "name_canonical": "Củ sen",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "cu sen tuoi",
+      "ngo sen"
+    ]
+  },
+  {
+    "ingredient_id": "tai-chua",
+    "name_canonical": "Tai chua khô",
+    "category": "gia_vi",
+    "default_unit": "g",
+    "aliases": [
+      "qua tai chua",
+      "tai chua"
+    ]
+  },
+  {
+    "ingredient_id": "mo-chai",
+    "name_canonical": "Mỡ chài",
+    "category": "thit",
+    "default_unit": "g",
+    "aliases": [
+      "mo chai heo"
+    ]
+  },
+  {
+    "ingredient_id": "la-oregano",
+    "name_canonical": "Lá oregano khô",
+    "category": "gia_vi",
+    "default_unit": "muong_ca_phe",
+    "aliases": [
+      "oregano",
+      "kinh gioi tay"
+    ]
+  },
+  {
+    "ingredient_id": "muop-huong",
+    "name_canonical": "Mướp hương",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "muop ngot",
+      "trai muop"
+    ]
   }
 ]
