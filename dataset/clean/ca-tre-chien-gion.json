@@ -1,0 +1,147 @@
+{
+  "id": "ca-tre-chien-gion",
+  "name": "Cá trê chiên giòn",
+  "region": [
+    "nam"
+  ],
+  "meal_slots": [
+    "mon_chinh",
+    "mon_chien"
+  ],
+  "tags": {
+    "taste": [
+      "beo",
+      "thom",
+      "chua",
+      "cay"
+    ],
+    "dish_type": [
+      "chien"
+    ],
+    "diet": []
+  },
+  "difficulty": "de",
+  "time": {
+    "prep_minutes": 20,
+    "cook_minutes": 18
+  },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 356,
+    "protein_g": 22.8,
+    "carbs_g": 24.4,
+    "fat_g": 18.6,
+    "fiber_g": 2.4,
+    "sodium_mg": 580
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ca-tre",
+      "name": "Cá trê",
+      "quantity": 500,
+      "unit": "g",
+      "preparation": "Làm sạch nhớt bằng muối và giấm, lọc phi lê hoặc cắt khúc, thấm thật khô",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "khoai-lang",
+      "name": "Khoai lang",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "Gọt vỏ, thái thanh mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "khoai-tay",
+      "name": "Khoai tây",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "Gọt vỏ, thái thanh mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-chien-gion",
+      "name": "Bột chiên giòn",
+      "quantity": 60,
+      "unit": "g",
+      "preparation": "Áo đều khoai và cá trê",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "xot-mayonnaise",
+      "name": "Xốt mayonnaise",
+      "quantity": 3,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "chanh-tuoi",
+      "name": "Chanh tươi",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "Mài 1 muỗng cà phê vỏ chanh và vắt 1 muỗng canh nước cốt",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "gung-tuoi",
+      "name": "Gừng tươi",
+      "quantity": 20,
+      "unit": "g",
+      "preparation": "10g băm nhỏ pha xốt, 10g thái sợi chiên giòn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hung-lui",
+      "name": "Húng lủi",
+      "quantity": 30,
+      "unit": "g",
+      "preparation": "Rửa sạch, ăn kèm",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "ot-hiem",
+      "name": "Ớt hiểm",
+      "quantity": 2,
+      "unit": "qua",
+      "preparation": "Băm nhỏ",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 3.5,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Chiên giòn khoai và gừng: Áo khoai lang và khoai tây qua lớp mỏng bột chiên giòn, chiên trong dầu nóng ở lửa vừa khoảng 4 phút cho vàng giòn rồi vớt ra giấy thấm dầu, chiên nhanh gừng sợi cho thơm.",
+      "duration_minutes": 6
+    },
+    {
+      "step": 2,
+      "instruction": "Chiên giòn cá trê: Áo đều cá trê qua phần bột chiên giòn còn lại, chiên ở lửa vừa 7–8 phút đến khi lớp vỏ vàng giòn rụm và thịt cá chín béo bên trong, vớt ra để ráo dầu.",
+      "duration_minutes": 9
+    },
+    {
+      "step": 3,
+      "instruction": "Pha xốt mayonnaise chanh gừng: Khuấy đều 3 muỗng canh xốt mayonnaise, 1 muỗng canh nước cốt chanh, 1 muỗng cà phê vỏ chanh mài, gừng băm và ớt băm. Dọn cá trê chiên giòn kèm khoai chiên, húng lủi và chén xốt béo thơm.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/ca-tre-chien-gion.jpg",
+      "alt": "Cá trê chiên vàng giòn rụm ăn kèm khoai tây khoai lang chiên và xốt chanh gừng",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=662, bỏ tên thương hiệu gia vị). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=662, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2018/07/ca-tre-chien-gion-500.jpg"
+  }
+}
