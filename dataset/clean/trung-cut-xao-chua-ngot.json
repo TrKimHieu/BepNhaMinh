@@ -1,0 +1,212 @@
+{
+  "id": "trung-cut-xao-chua-ngot",
+  "name": "Trứng cút xào chua ngọt",
+  "region": [
+    "quoc_gia"
+  ],
+  "meal_slots": [
+    "mon_chinh",
+    "mon_xao"
+  ],
+  "tags": {
+    "taste": [
+      "chua",
+      "ngot",
+      "beo",
+      "cay"
+    ],
+    "dish_type": [
+      "xao",
+      "dua_com"
+    ],
+    "diet": []
+  },
+  "difficulty": "de",
+  "time": {
+    "prep_minutes": 15,
+    "cook_minutes": 15
+  },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 298,
+    "protein_g": 10.6,
+    "carbs_g": 26.8,
+    "fat_g": 16.5,
+    "fiber_g": 3.4,
+    "sodium_mg": 545
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "trung-cut",
+      "name": "Trứng cút",
+      "quantity": 10,
+      "unit": "cai",
+      "preparation": "Luộc chín, bóc vỏ, áo nhẹ lớp bột chiên giòn rồi chiên sơ vàng mặt ngoài",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bap-non",
+      "name": "Bắp non",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "Rửa sạch, chẻ đôi",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ca-chua",
+      "name": "Cà chua",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "Rửa sạch, thái múi cau",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-chuong-do",
+      "name": "Ớt chuông đỏ",
+      "quantity": 50,
+      "unit": "g",
+      "preparation": "Rửa sạch, cắt miếng vuông",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tay",
+      "name": "Hành tây",
+      "quantity": 1,
+      "unit": "cu",
+      "preparation": "Chọn củ nhỏ (~50g), thái múi cau",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nam-meo",
+      "name": "Nấm mèo",
+      "quantity": 15,
+      "unit": "g",
+      "preparation": "Ngâm nở, rửa sạch, cắt miếng vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-chien-gion",
+      "name": "Bột chiên giòn",
+      "quantity": 15,
+      "unit": "g",
+      "preparation": "Áo mỏng bên ngoài trứng cút",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "hanh-tim",
+      "name": "Hành tím",
+      "quantity": 1,
+      "unit": "cu",
+      "preparation": "Thái lát mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 2,
+      "unit": "nhanh",
+      "preparation": "Cắt khúc",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "rau-ram",
+      "name": "Rau răm",
+      "quantity": 10,
+      "unit": "g",
+      "preparation": "Thái nhỏ",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "giam-gao",
+      "name": "Giấm gạo",
+      "quantity": 2,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tuong-ot",
+      "name": "Tương ớt",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-hao",
+      "name": "Dầu hào",
+      "quantity": 0.5,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 2,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 100,
+      "unit": "ml",
+      "preparation": "Không",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Chiên sơ trứng cút và pha xốt: Lăn trứng cút đã luộc bóc vỏ qua lớp mỏng bột chiên giòn, chiên sơ với 1 muỗng canh dầu ăn khoảng 2 phút cho lớp vỏ ngoài hơi săn vàng rồi vớt ra. Khuấy tan 1 muỗng canh đường, 2 muỗng canh giấm gạo, 1 muỗng canh tương ớt, 1/2 muỗng canh dầu hào, 1/2 muỗng cà phê hạt nêm và 100ml nước lọc.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Xào rau củ: Làm nóng 1 muỗng canh dầu ăn ở lửa lớn, phi thơm hành tím lát rồi cho cà chua, nấm mèo và ớt chuông đỏ vào xào khoảng 2 phút. Thêm bắp non và hành tây vào đảo đều 2 phút.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 3,
+      "instruction": "Rim trứng cút với xốt chua ngọt: Cho trứng cút và hỗn hợp nước xốt vào chảo, đảo đều ở lửa vừa khoảng 4 phút đến khi rau củ chín giòn và nước xốt sánh bóng bám quanh trứng. Thêm hành lá, rau răm và tiêu xay rồi tắt bếp.",
+      "duration_minutes": 5
+    }
+  ],
+  "images": [
+    {
+      "path": "images/trung-cut-xao-chua-ngot.jpg",
+      "alt": "Trứng cút xào chua ngọt cùng bắp non và ớt chuông đỏ tươi",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=1145, điều chỉnh khẩu phần 2 người, bỏ tên thương hiệu gia vị). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=1145, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2015/08/trung-cut-xao-chua-ngot-880.jpg"
+  }
+}
