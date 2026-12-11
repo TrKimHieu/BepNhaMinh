@@ -1,0 +1,177 @@
+{
+  "id": "ca-thu-nhat-kho-me",
+  "name": "Cá thu Nhật kho me",
+  "region": ["trung", "nam"],
+  "meal_slots": ["mon_chinh", "mon_kho"],
+  "tags": {
+    "taste": ["chua", "man", "ngot", "dam_da"],
+    "dish_type": ["kho", "dua_com"],
+    "diet": []
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 15, "cook_minutes": 25 },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 245,
+    "protein_g": 17.5,
+    "carbs_g": 12.6,
+    "fat_g": 13.8,
+    "fiber_g": 1.1,
+    "sodium_mg": 768
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ca-thu-nhat",
+      "name": "Cá thu Nhật",
+      "quantity": 400,
+      "unit": "g",
+      "preparation": "Làm sạch ruột và mang, rửa nước muối loãng, cắt khúc vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-cot-me",
+      "name": "Nước cốt me",
+      "quantity": 100,
+      "unit": "ml",
+      "preparation": "Lọc bỏ hạt và xác me",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-dua-tuoi",
+      "name": "Nước dừa tươi",
+      "quantity": 240,
+      "unit": "ml",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-dieu",
+      "name": "Dầu màu điều",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-mam",
+      "name": "Nước mắm",
+      "quantity": 2,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 1.5,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-ngot",
+      "name": "Bột ngọt",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "gung-tuoi",
+      "name": "Gừng tươi",
+      "quantity": 15,
+      "unit": "g",
+      "preparation": "Cạo vỏ, thái sợi mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tim",
+      "name": "Hành tím",
+      "quantity": 2,
+      "unit": "cu",
+      "preparation": "Bóc vỏ, băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "Bóc vỏ, băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-hiem",
+      "name": "Ớt hiểm",
+      "quantity": 2,
+      "unit": "qua",
+      "preparation": "Rửa sạch, đập dập",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "ot-sung",
+      "name": "Ớt sừng",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "Rửa sạch, bỏ hạt, thái sợi",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 2,
+      "unit": "nhanh",
+      "preparation": "Rửa sạch, cắt khúc ~3cm",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Sơ chế nguyên liệu: Làm sạch cá thu Nhật, cắt khúc để ráo rồi ướp sơ với 1/2 lượng nước mắm và tiêu xay trong 10 phút. Băm nhỏ hành tỏi, thái sợi gừng và ớt sừng, cắt khúc hành lá.",
+      "duration_minutes": 15
+    },
+    {
+      "step": 2,
+      "instruction": "Phi thơm và làm săn cá: Làm nóng 1 muỗng canh dầu ăn ở lửa vừa, phi thơm hành tỏi băm khoảng 1 phút rồi cho cá vào trở nhẹ hai mặt khoảng 3 phút cho cá săn lại. Rưới 1 muỗng canh dầu màu điều để tạo màu đỏ cam đẹp.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 3,
+      "instruction": "Kho cá với me và nước dừa: Đổ 240ml nước dừa tươi và 100ml nước cốt me vào nồi, nêm phần nước mắm còn lại, 1.5 muỗng canh đường, 1/2 muỗng cà phê bột ngọt và ớt hiểm. Hạ lửa nhỏ kho khoảng 16 phút cho cá thấm vị và nước rút cạn còn một nửa.",
+      "duration_minutes": 16
+    },
+    {
+      "step": 4,
+      "instruction": "Hoàn thiện: Cho gừng thái sợi, ớt sừng và hành lá cắt khúc vào nấu thêm 2 phút rồi tắt bếp. Dọn ra đĩa dùng nóng với cơm trắng.",
+      "duration_minutes": 4
+    }
+  ],
+  "images": [
+    {
+      "path": "images/ca-thu-nhat-kho-me.jpg",
+      "alt": "Cá thu Nhật kho me chua ngọt thơm gừng ớt",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=75). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=75, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2015/08/CQC8500_CaThuNhatKhoMe.png"
+  }
+}

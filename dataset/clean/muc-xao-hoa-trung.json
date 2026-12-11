@@ -1,0 +1,202 @@
+{
+  "id": "muc-xao-hoa-trung",
+  "name": "Mực xào hoa trứng",
+  "regional_name": "Mực chiên xốt trứng muối",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_chinh", "mon_chien", "mon_xao"],
+  "tags": {
+    "taste": ["man", "beo", "cay", "thom"],
+    "dish_type": ["chien", "xao"],
+    "diet": []
+  },
+  "difficulty": "trung_binh",
+  "time": { "prep_minutes": 15, "cook_minutes": 20 },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 342,
+    "protein_g": 15.2,
+    "carbs_g": 21.8,
+    "fat_g": 21.6,
+    "fiber_g": 1.6,
+    "sodium_mg": 710
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "muc-ong",
+      "name": "Mực ống",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "Làm sạch, rửa ráo, khứa vảy rồng rồi cắt miếng vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "trung-muoi",
+      "name": "Trứng muối",
+      "quantity": 3,
+      "unit": "cai",
+      "preparation": "Lấy lòng đỏ, hấp chín 10 phút rồi tán nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "trung-ga",
+      "name": "Trứng gà",
+      "quantity": 1,
+      "unit": "cai",
+      "preparation": "Đánh tan cùng bột mì",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-mi",
+      "name": "Bột mì",
+      "quantity": 40,
+      "unit": "g",
+      "preparation": "Pha với trứng gà và chút nước tạo hỗn hợp sệt",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-chien-xu",
+      "name": "Bột chiên xù",
+      "quantity": 50,
+      "unit": "g",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-chuong-xanh",
+      "name": "Ớt chuông xanh",
+      "quantity": 50,
+      "unit": "g",
+      "preparation": "Rửa sạch, bỏ hạt, cắt miếng vuông vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "can-tay",
+      "name": "Cần tây",
+      "quantity": 50,
+      "unit": "g",
+      "preparation": "Rửa sạch, cắt khúc ~4cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-sung",
+      "name": "Ớt sừng",
+      "quantity": 2,
+      "unit": "qua",
+      "preparation": "Rửa sạch, bỏ hạt, thái lát xéo",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "hanh-tim",
+      "name": "Hành tím",
+      "quantity": 3,
+      "unit": "cu",
+      "preparation": "Bóc vỏ, thái lát mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "Bóc vỏ, băm nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 3,
+      "unit": "nhanh",
+      "preparation": "Rửa sạch, cắt nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 4,
+      "unit": "muong_canh",
+      "preparation": "Dùng chiên mực và xào trứng muối",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-dieu",
+      "name": "Dầu màu điều",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-me",
+      "name": "Dầu mè",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-hao",
+      "name": "Dầu hào",
+      "quantity": 0.5,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tuong-ot",
+      "name": "Tương ớt",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Tẩm bột và chiên mực: Đánh tan trứng gà với 40g bột mì và ít nước thành hỗn hợp sệt. Nhúng từng miếng mực qua bột ướt rồi lăn đều qua bột chiên xù. Chiên mực trong dầu nóng ở lửa vừa khoảng 4–5 phút đến khi vàng giòn rồi vớt ra giấy thấm dầu.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Xào rau củ: Làm nóng 1/2 muỗng canh dầu ăn ở lửa lớn, phi thơm tỏi băm rồi cho ớt chuông xanh, cần tây và ớt sừng vào xào nhanh 2 phút với 1/2 muỗng canh dầu hào, trút ra đĩa.",
+      "duration_minutes": 4
+    },
+    {
+      "step": 3,
+      "instruction": "Đánh bông xốt trứng muối: Làm nóng 1.5 muỗng canh dầu ăn cùng 1 muỗng canh dầu màu điều ở lửa nhỏ, phi thơm hành tím lát rồi cho lòng đỏ trứng muối tán nhuyễn vào đảo đều khoảng 3 phút cho trứng nổi bọt tơi bông. Nêm 1 muỗng cà phê dầu mè, 1/2 muỗng cà phê tương ớt, 1/2 muỗng cà phê đường và hành lá cắt nhỏ.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 4,
+      "instruction": "Áo xốt và hoàn thiện: Cho mực chiên giòn và rau củ đã xào vào chảo xốt trứng muối, xóc nhanh tay 1–2 phút cho xốt trứng muối bám đều quanh từng miếng mực rồi tắt bếp. Rắc tiêu xay và dùng nóng.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/muc-xao-hoa-trung.jpg",
+      "alt": "Mực chiên giòn áo xốt trứng muối vàng óng bắt mắt",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=120). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=120, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2020/04/muc-xao-hoa-trung-500.jpg"
+  }
+}
