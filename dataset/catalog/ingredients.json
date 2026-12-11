@@ -1933,5 +1933,196 @@
     "aliases": [
       "muc trung tuoi"
     ]
+  },
+  {
+    "ingredient_id": "ca-dong",
+    "name_canonical": "Cá đổng",
+    "category": "hai_san",
+    "default_unit": "g",
+    "aliases": [
+      "ca huong bien",
+      "ca dong bien"
+    ]
+  },
+  {
+    "ingredient_id": "ca-chuon",
+    "name_canonical": "Cá chuồn",
+    "category": "hai_san",
+    "default_unit": "g",
+    "aliases": [
+      "ca chuon tuoi",
+      "ca chuon bien"
+    ]
+  },
+  {
+    "ingredient_id": "mit-non",
+    "name_canonical": "Mít non",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "mit xanh"
+    ]
+  },
+  {
+    "ingredient_id": "nuoc-mia",
+    "name_canonical": "Nước mía",
+    "category": "khac",
+    "default_unit": "ml",
+    "aliases": [
+      "nuoc mia tuoi"
+    ]
+  },
+  {
+    "ingredient_id": "ca-com",
+    "name_canonical": "Cá cơm",
+    "category": "hai_san",
+    "default_unit": "g",
+    "aliases": [
+      "ca com than",
+      "ca com tuoi"
+    ]
+  },
+  {
+    "ingredient_id": "xoai-xanh",
+    "name_canonical": "Xoài xanh",
+    "category": "trai_cay",
+    "default_unit": "qua",
+    "aliases": [
+      "xoai keo",
+      "xoai chua"
+    ]
+  },
+  {
+    "ingredient_id": "ca-na",
+    "name_canonical": "Cà na",
+    "category": "trai_cay",
+    "default_unit": "g",
+    "aliases": [
+      "ca na muoi xoi",
+      "trai ca na"
+    ]
+  },
+  {
+    "ingredient_id": "xa-lach",
+    "name_canonical": "Xà lách",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "rau xa lach",
+      "xa lach cuon"
+    ]
+  },
+  {
+    "ingredient_id": "bap-cai-tim",
+    "name_canonical": "Bắp cải tím",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "cai bap tim"
+    ]
+  },
+  {
+    "ingredient_id": "khoai-tay",
+    "name_canonical": "Khoai tây",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "cu khoai tay"
+    ]
+  },
+  {
+    "ingredient_id": "coc-non",
+    "name_canonical": "Cóc non",
+    "category": "trai_cay",
+    "default_unit": "g",
+    "aliases": [
+      "coc bao tu",
+      "trai coc"
+    ]
+  },
+  {
+    "ingredient_id": "sua-tuoi",
+    "name_canonical": "Sữa tươi không đường",
+    "category": "trung_sua",
+    "default_unit": "ml",
+    "aliases": [
+      "sua tuoi"
+    ]
+  },
+  {
+    "ingredient_id": "ruou-vang-trang",
+    "name_canonical": "Rượu vang trắng",
+    "category": "gia_vi",
+    "default_unit": "ml",
+    "aliases": [
+      "vang trang"
+    ]
+  },
+  {
+    "ingredient_id": "cua-bien",
+    "name_canonical": "Cua biển",
+    "category": "hai_san",
+    "default_unit": "g",
+    "aliases": [
+      "cua thit",
+      "cua gach"
+    ]
+  },
+  {
+    "ingredient_id": "bi-ngoi",
+    "name_canonical": "Bí ngòi",
+    "category": "rau_cu",
+    "default_unit": "qua",
+    "aliases": [
+      "bi ngoi vang",
+      "bi ngoi xanh"
+    ]
+  },
+  {
+    "ingredient_id": "tep-bac",
+    "name_canonical": "Tép bạc",
+    "category": "hai_san",
+    "default_unit": "g",
+    "aliases": [
+      "tep ruong",
+      "tep dong"
+    ]
+  },
+  {
+    "ingredient_id": "bong-dien-dien",
+    "name_canonical": "Bông điên điển",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "hoa dien dien"
+    ]
+  },
+  {
+    "ingredient_id": "khe-chua",
+    "name_canonical": "Khế chua",
+    "category": "trai_cay",
+    "default_unit": "qua",
+    "aliases": [
+      "trai khe"
+    ]
+  },
+  {
+    "ingredient_id": "bong-so-dua",
+    "name_canonical": "Bông so đũa",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "hoa so dua"
+    ]
+  },
+  {
+    "ingredient_id": "cai-be-xanh",
+    "name_canonical": "Cải bẹ xanh",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "la cai xanh",
+      "cai xanh"
+    ]
   }
 ]
