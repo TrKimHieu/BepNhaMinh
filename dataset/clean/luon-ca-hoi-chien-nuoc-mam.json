@@ -1,0 +1,172 @@
+{
+  "id": "luon-ca-hoi-chien-nuoc-mam",
+  "name": "Lườn cá hồi chiên nước mắm",
+  "region": [
+    "quoc_gia"
+  ],
+  "meal_slots": [
+    "mon_chinh",
+    "mon_chien"
+  ],
+  "tags": {
+    "taste": [
+      "beo",
+      "man",
+      "ngot",
+      "cay"
+    ],
+    "dish_type": [
+      "chien",
+      "dua_com"
+    ],
+    "diet": []
+  },
+  "difficulty": "de",
+  "time": {
+    "prep_minutes": 15,
+    "cook_minutes": 15
+  },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 342,
+    "protein_g": 22.4,
+    "carbs_g": 11.8,
+    "fat_g": 22.8,
+    "fiber_g": 0.9,
+    "sodium_mg": 980
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ca-hoi",
+      "name": "Cá hồi",
+      "quantity": 400,
+      "unit": "g",
+      "preparation": "Dùng phần lườn cá hồi, rửa sạch với chanh muối, cắt khúc 4cm, thấm khô",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-chien-gion",
+      "name": "Bột chiên giòn",
+      "quantity": 30,
+      "unit": "g",
+      "preparation": "Tẩm khô mỏng quanh miếng cá",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tay",
+      "name": "Hành tây",
+      "quantity": 60,
+      "unit": "g",
+      "preparation": "Thái múi cau mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 3,
+      "unit": "nhanh",
+      "preparation": "Cắt khúc 3cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-sung",
+      "name": "Ớt sừng",
+      "quantity": 2,
+      "unit": "qua",
+      "preparation": "Thái lát xéo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ngo-ri",
+      "name": "Ngò rí",
+      "quantity": 10,
+      "unit": "g",
+      "preparation": "Cắt nhỏ trang trí",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "chanh-tuoi",
+      "name": "Chanh tươi",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "Vắt lấy 1 muỗng canh nước cốt",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-mam",
+      "name": "Nước mắm",
+      "quantity": 2.5,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 2,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-ngot",
+      "name": "Bột ngọt",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 2,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Ướp và chiên lườn cá hồi: Ướp lườn cá hồi với 1/2 muỗng cà phê muối, 1/2 muỗng cà phê tiêu rồi áo mỏng bột chiên giòn khô. Chiên cá trong 2 muỗng canh dầu ăn ở lửa vừa đến khi hai mặt vàng rám giòn thì vớt ra đĩa, chắt bớt dầu thừa.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Pha xốt nước mắm chanh: Khuấy đều 2.5 muỗng canh nước mắm, 2 muỗng canh đường, 1 muỗng canh nước cốt chanh và 1/2 muỗng cà phê bột ngọt trong chén.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Áo xốt nước mắm: Cho hành tây và ớt sừng vào chảo đảo nhanh 1 phút, đổ chén xốt nước mắm vào nấu sôi hơi sánh rồi trút lườn cá hồi chiên và hành lá vào xóc đều cho xốt bám bóng. Gắp ra đĩa, rắc ngò rí và dùng nóng với cơm trắng.",
+      "duration_minutes": 5
+    }
+  ],
+  "images": [
+    {
+      "path": "images/luon-ca-hoi-chien-nuoc-mam.jpg",
+      "alt": "Lườn cá hồi chiên vàng giòn áo xốt nước mắm hành tây ớt sừng bóng đẹp",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=935, bỏ tên thương hiệu gia vị). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=935, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2022/06/luon-ca-hoi-chien-nuoc-mam-880.jpg"
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "id": "cha-ngheu-hung-que",
+  "name": "Chả nghêu húng quế",
+  "region": [
+    "nam"
+  ],
+  "meal_slots": [
+    "mon_chinh",
+    "mon_nuong"
+  ],
+  "tags": {
+    "taste": [
+      "thom",
+      "beo",
+      "man",
+      "ngot"
+    ],
+    "dish_type": [
+      "nuong",
+      "dai_tiec"
+    ],
+    "diet": []
+  },
+  "difficulty": "trung_binh",
+  "time": {
+    "prep_minutes": 25,
+    "cook_minutes": 15
+  },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 218,
+    "protein_g": 15.6,
+    "carbs_g": 6.8,
+    "fat_g": 14.2,
+    "fiber_g": 0.9,
+    "sodium_mg": 760
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ngheu",
+      "name": "Nghêu",
+      "quantity": 200,
+      "unit": "g",
+      "preparation": "Thịt nghêu rửa sạch, chần nhanh nước sôi 30 giây, để ráo, thái hạt lựu",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "gio-song",
+      "name": "Giò sống",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "thit-heo-xay",
+      "name": "Thịt heo xay",
+      "quantity": 50,
+      "unit": "g",
+      "preparation": "Thịt nạc dăm xay nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "mo-chai",
+      "name": "Mỡ chài",
+      "quantity": 40,
+      "unit": "g",
+      "preparation": "Rửa sạch, thấm khô, cắt miếng vuông để gói chả",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-co-ve",
+      "name": "Đậu cô ve",
+      "quantity": 50,
+      "unit": "g",
+      "preparation": "Tước xơ, chần sơ, thái hạt lựu nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "la-que",
+      "name": "Lá quế",
+      "quantity": 20,
+      "unit": "la",
+      "preparation": "Chọn lá to rửa sạch để bọc chả, một phần thái sợi",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 3,
+      "unit": "nhanh",
+      "preparation": "Thái nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "trung-ga",
+      "name": "Trứng gà",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "Lấy lòng trắng trứng tạo độ kết dính",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-nang",
+      "name": "Bột năng",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tim",
+      "name": "Hành tím",
+      "quantity": 2,
+      "unit": "cu",
+      "preparation": "1 củ băm nhuyễn, 1 củ phi vàng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 2,
+      "unit": "tep",
+      "preparation": "Băm nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "preparation": "Dùng tiêu sọ đập dập càng thơm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 1.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-ngot",
+      "name": "Bột ngọt",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "sot-ca-chua",
+      "name": "Sốt cà chua",
+      "quantity": 2,
+      "unit": "muong_canh",
+      "preparation": "Dùng chấm kèm",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Quết nhân chả nghêu: Trộn giò sống, thịt nạc dăm xay, thịt nghêu, đậu cô ve hạt lựu, hành lá, hành phi, hành tỏi băm, lòng trắng trứng, 1 muỗng canh bột năng, 1.5 muỗng cà phê hạt nêm, 1/2 muỗng cà phê bột ngọt và tiêu đập dập; quết dẻo 5 phút.",
+      "duration_minutes": 7
+    },
+    {
+      "step": 2,
+      "instruction": "Gói chả với lá húng quế và mỡ chài: Viên chả thành từng miếng tròn dẹt vừa ăn, đặt 1 lá húng quế lên mặt chả rồi bọc kín một lớp mỏng mỡ chài bên ngoài.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 3,
+      "instruction": "Nướng chả nghêu: Nướng chả trên bếp than hoa hoặc nồi chiên không dầu ở 190°C khoảng 12–14 phút, lật giữa chừng đến khi lớp mỡ chài tan bóng, chả chín vàng thơm mùi húng quế. Dọn nóng chấm tương cà hoặc tương ớt.",
+      "duration_minutes": 14
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cha-ngheu-hung-que.jpg",
+      "alt": "Chả nghêu bọc mỡ chài và lá húng quế nướng vàng thơm dẻo ngọt",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=863, bỏ tên thương hiệu gia vị). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=863, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2015/08/201507310411490000004_monngonmoingay.com-cha-ngheu-hung-que-1.jpg"
+  }
+}
