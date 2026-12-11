@@ -859,5 +859,166 @@
     "aliases": ["Tôm nõn khô"],
     "default_unit": "g",
     "category": "hai_san"
+  },
+  {
+    "ingredient_id": "ba-roi-xong-khoi",
+    "name_canonical": "Ba rọi xông khói",
+    "aliases": ["Thịt xông khói", "Bacon"],
+    "default_unit": "g",
+    "category": "thit"
+  },
+  {
+    "ingredient_id": "bap-non",
+    "name_canonical": "Bắp non",
+    "aliases": ["Ngô bao tử"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "bot-bap",
+    "name_canonical": "Bột bắp",
+    "aliases": ["Tinh bột ngô", "Bột ngô"],
+    "default_unit": "muong_canh",
+    "category": "hat"
+  },
+  {
+    "ingredient_id": "ca-dieu-hong",
+    "name_canonical": "Cá điêu hồng",
+    "aliases": ["Cá diêu hồng", "Phi lê cá điêu hồng"],
+    "default_unit": "g",
+    "category": "hai_san"
+  },
+  {
+    "ingredient_id": "ca-doi",
+    "name_canonical": "Cá đối",
+    "aliases": ["Cá đối trứng"],
+    "default_unit": "g",
+    "category": "hai_san"
+  },
+  {
+    "ingredient_id": "ca-dua-mot-nang",
+    "name_canonical": "Cá dứa một nắng",
+    "aliases": ["Cá dứa 1 nắng"],
+    "default_unit": "g",
+    "category": "hai_san"
+  },
+  {
+    "ingredient_id": "ca-trung",
+    "name_canonical": "Cá trứng",
+    "aliases": ["Cá trứng Nhật"],
+    "default_unit": "g",
+    "category": "hai_san"
+  },
+  {
+    "ingredient_id": "cai-xoong",
+    "name_canonical": "Cải xoong",
+    "aliases": ["Xà lách xoong"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "dau-ha-lan",
+    "name_canonical": "Đậu Hà Lan",
+    "aliases": ["Đậu Hà Lan trái", "Đậu tuyết"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "dau-hu-non",
+    "name_canonical": "Đậu hũ non",
+    "aliases": ["Đậu phụ non"],
+    "default_unit": "g",
+    "category": "dau_hu"
+  },
+  {
+    "ingredient_id": "dua-cai-chua",
+    "name_canonical": "Dưa cải chua",
+    "aliases": ["Cải chua", "Dưa muối"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "dua-kieu",
+    "name_canonical": "Dưa kiệu",
+    "aliases": ["Củ kiệu chua"],
+    "default_unit": "muong_canh",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "hat-dieu",
+    "name_canonical": "Hạt điều",
+    "aliases": ["Hạt điều rang"],
+    "default_unit": "g",
+    "category": "hat"
+  },
+  {
+    "ingredient_id": "hung-lui",
+    "name_canonical": "Húng lủi",
+    "aliases": ["Rau húng lủi", "Bạc hà"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "la-cach",
+    "name_canonical": "Lá cách",
+    "aliases": ["Lá cách non"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "la-dua",
+    "name_canonical": "Lá dứa",
+    "aliases": ["Lá nếp"],
+    "default_unit": "la",
+    "category": "khac"
+  },
+  {
+    "ingredient_id": "mang-luoc",
+    "name_canonical": "Măng luộc",
+    "aliases": ["Măng tươi luộc"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "mat-ong",
+    "name_canonical": "Mật ong",
+    "aliases": ["Mật ong nguyên chất"],
+    "default_unit": "muong_ca_phe",
+    "category": "gia_vi"
+  },
+  {
+    "ingredient_id": "me-den",
+    "name_canonical": "Mè đen",
+    "aliases": ["Vừng đen", "Mè đen rang"],
+    "default_unit": "muong_canh",
+    "category": "hat"
+  },
+  {
+    "ingredient_id": "muop-khia",
+    "name_canonical": "Mướp khía",
+    "aliases": ["Mướp hương", "Quả mướp"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "nam-dau-khi",
+    "name_canonical": "Nấm đầu khỉ",
+    "aliases": ["Nấm hầu thủ"],
+    "default_unit": "g",
+    "category": "nam"
+  },
+  {
+    "ingredient_id": "nghe-tuoi",
+    "name_canonical": "Nghệ tươi",
+    "aliases": ["Củ nghệ tươi", "Nghệ vàng"],
+    "default_unit": "g",
+    "category": "gia_vi"
+  },
+  {
+    "ingredient_id": "tom-cang",
+    "name_canonical": "Tôm càng xanh",
+    "aliases": ["Tôm càng"],
+    "default_unit": "g",
+    "category": "hai_san"
   }
 ]
