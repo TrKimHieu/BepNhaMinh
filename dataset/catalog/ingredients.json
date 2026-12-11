@@ -705,5 +705,159 @@
     "aliases": ["Xốt tương ớt"],
     "default_unit": "muong_ca_phe",
     "category": "nuoc_cham"
+  },
+  {
+    "ingredient_id": "bong-he",
+    "name_canonical": "Bông hẹ",
+    "aliases": ["Hẹ bông"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "bot-chien-gion",
+    "name_canonical": "Bột chiên giòn",
+    "aliases": ["Bột tẩm khô chiên giòn", "Bột chiên giòn hải sản"],
+    "default_unit": "g",
+    "category": "hat"
+  },
+  {
+    "ingredient_id": "ca-chim",
+    "name_canonical": "Cá chim",
+    "aliases": ["Cá chim trắng", "Cá chim biển"],
+    "default_unit": "g",
+    "category": "hai_san"
+  },
+  {
+    "ingredient_id": "ca-lang",
+    "name_canonical": "Cá lăng",
+    "aliases": ["Cá lăng sông", "Cá lăng tươi"],
+    "default_unit": "g",
+    "category": "hai_san"
+  },
+  {
+    "ingredient_id": "ca-ngu-dong-hop",
+    "name_canonical": "Cá ngừ đóng hộp",
+    "aliases": ["Cá ngừ ngâm dầu", "Cá ngừ hộp"],
+    "default_unit": "g",
+    "category": "hai_san"
+  },
+  {
+    "ingredient_id": "ca-tai-tuong",
+    "name_canonical": "Cá tai tượng",
+    "aliases": ["Cá tai tượng tươi"],
+    "default_unit": "g",
+    "category": "hai_san"
+  },
+  {
+    "ingredient_id": "cai-thia",
+    "name_canonical": "Cải thìa",
+    "aliases": ["Cải chíp"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "com-dua-nao",
+    "name_canonical": "Cơm dừa nạo",
+    "aliases": ["Dừa nạo", "Dừa rám nạo sợi"],
+    "default_unit": "g",
+    "category": "trai_cay"
+  },
+  {
+    "ingredient_id": "cu-dau",
+    "name_canonical": "Củ đậu",
+    "aliases": ["Củ sắn", "Củ sắn nước"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "dau-hu-trang",
+    "name_canonical": "Đậu hũ trắng",
+    "aliases": ["Đậu phụ trắng", "Đậu khuôn"],
+    "default_unit": "mieng",
+    "category": "dau_hu"
+  },
+  {
+    "ingredient_id": "mut-phuc-bon-tu",
+    "name_canonical": "Mứt phúc bồn tử",
+    "aliases": ["Mứt mâm xôi đỏ"],
+    "default_unit": "muong_canh",
+    "category": "gia_vi"
+  },
+  {
+    "ingredient_id": "ngu-vi-huong",
+    "name_canonical": "Ngũ vị hương",
+    "aliases": ["Bột ngũ vị hương"],
+    "default_unit": "muong_ca_phe",
+    "category": "gia_vi"
+  },
+  {
+    "ingredient_id": "oc-giac",
+    "name_canonical": "Ốc giác",
+    "aliases": ["Thịt ốc giác"],
+    "default_unit": "g",
+    "category": "hai_san"
+  },
+  {
+    "ingredient_id": "ot-chuong-do",
+    "name_canonical": "Ớt chuông đỏ",
+    "aliases": ["Ớt Đà Lạt đỏ"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "ot-chuong-vang",
+    "name_canonical": "Ớt chuông vàng",
+    "aliases": ["Ớt Đà Lạt vàng"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "sa-te",
+    "name_canonical": "Sa tế",
+    "aliases": ["Dầu ớt sa tế", "Ớt sa tế"],
+    "default_unit": "muong_ca_phe",
+    "category": "gia_vi"
+  },
+  {
+    "ingredient_id": "sot-sambal",
+    "name_canonical": "Xốt ớt sambal",
+    "aliases": ["Tương ớt sambal", "Ớt sambal"],
+    "default_unit": "muong_canh",
+    "category": "nuoc_cham"
+  },
+  {
+    "ingredient_id": "suon-non",
+    "name_canonical": "Sườn non",
+    "aliases": ["Sườn heo non", "Sườn lợn non"],
+    "default_unit": "g",
+    "category": "thit"
+  },
+  {
+    "ingredient_id": "tac",
+    "name_canonical": "Tắc",
+    "aliases": ["Quất", "Trái tắc", "Quả quất"],
+    "default_unit": "qua",
+    "category": "trai_cay"
+  },
+  {
+    "ingredient_id": "tau-hu-ky",
+    "name_canonical": "Tàu hũ ky",
+    "aliases": ["Váng đậu", "Phù trúc"],
+    "default_unit": "la",
+    "category": "dau_hu"
+  },
+  {
+    "ingredient_id": "thi-la",
+    "name_canonical": "Thì là",
+    "aliases": ["Rau thì là", "Thìa là"],
+    "default_unit": "nhanh",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "tom-kho",
+    "name_canonical": "Tôm khô",
+    "aliases": ["Tôm nõn khô"],
+    "default_unit": "g",
+    "category": "hai_san"
   }
 ]
