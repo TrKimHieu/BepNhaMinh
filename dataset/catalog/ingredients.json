@@ -2728,5 +2728,115 @@
     "aliases": [
       "nam bao ngu nhat"
     ]
+  },
+  {
+    "ingredient_id": "nguu-bang",
+    "name_canonical": "Ngưu bàng",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "cu nguu bang",
+      "re nguu bang"
+    ]
+  },
+  {
+    "ingredient_id": "ca-cam",
+    "name_canonical": "Cá cam",
+    "category": "hai_san",
+    "default_unit": "g",
+    "aliases": [
+      "phi le ca cam",
+      "ca cam bien"
+    ]
+  },
+  {
+    "ingredient_id": "banh-phong-tom",
+    "name_canonical": "Bánh phồng tôm",
+    "category": "khac",
+    "default_unit": "g",
+    "aliases": [
+      "phong tom"
+    ]
+  },
+  {
+    "ingredient_id": "dau-xanh-ca-vo",
+    "name_canonical": "Đậu xanh cà vỏ",
+    "category": "hat",
+    "default_unit": "g",
+    "aliases": [
+      "dau xanh khong vo",
+      "dau xanh tach vo"
+    ]
+  },
+  {
+    "ingredient_id": "bo-sap",
+    "name_canonical": "Bơ sáp",
+    "category": "trai_cay",
+    "default_unit": "qua",
+    "aliases": [
+      "trai bo",
+      "qua bo",
+      "bo chin"
+    ]
+  },
+  {
+    "ingredient_id": "banh-trang",
+    "name_canonical": "Bánh tráng",
+    "category": "khac",
+    "default_unit": "cai",
+    "aliases": [
+      "banh trang deo",
+      "vo ram banh trang",
+      "banh trang cuon"
+    ]
+  },
+  {
+    "ingredient_id": "mang-truc",
+    "name_canonical": "Măng trúc",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "mang truc tuoi"
+    ]
+  },
+  {
+    "ingredient_id": "jambon",
+    "name_canonical": "Jambon",
+    "category": "thit",
+    "default_unit": "g",
+    "aliases": [
+      "thit nguoi jambon",
+      "jambon lat"
+    ]
+  },
+  {
+    "ingredient_id": "xoai-chin",
+    "name_canonical": "Xoài chín",
+    "category": "trai_cay",
+    "default_unit": "g",
+    "aliases": [
+      "xoai cat chin",
+      "xoai ngot"
+    ]
+  },
+  {
+    "ingredient_id": "gao-luc",
+    "name_canonical": "Gạo lức",
+    "category": "hat",
+    "default_unit": "g",
+    "aliases": [
+      "gao lut",
+      "gao luc do"
+    ]
+  },
+  {
+    "ingredient_id": "hen-thit",
+    "name_canonical": "Hến thịt",
+    "category": "hai_san",
+    "default_unit": "g",
+    "aliases": [
+      "ruot hen",
+      "thit hen"
+    ]
   }
 ]
