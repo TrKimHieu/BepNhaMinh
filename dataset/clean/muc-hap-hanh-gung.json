@@ -1,0 +1,117 @@
+{
+  "id": "muc-hap-hanh-gung",
+  "name": "Mực hấp hành gừng",
+  "region": [
+    "quoc_gia"
+  ],
+  "meal_slots": [
+    "mon_chinh",
+    "mon_hap"
+  ],
+  "tags": {
+    "taste": [
+      "ngot",
+      "thanh",
+      "thom"
+    ],
+    "dish_type": [
+      "hap"
+    ],
+    "diet": [
+      "eat_clean",
+      "khong_gluten"
+    ]
+  },
+  "difficulty": "de",
+  "time": {
+    "prep_minutes": 15,
+    "cook_minutes": 15
+  },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 190,
+    "protein_g": 29.0,
+    "carbs_g": 11.0,
+    "fat_g": 2.7,
+    "fiber_g": 1.0,
+    "sodium_mg": 528
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "muc-ong",
+      "name": "Mực ống",
+      "quantity": 400,
+      "unit": "g",
+      "preparation": "Rút túi mực, bỏ mắt và mai mực, rửa sạch với nước muối loãng, cắt khoanh dày ~1.5cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "gung-tuoi",
+      "name": "Gừng tươi",
+      "quantity": 30,
+      "unit": "g",
+      "preparation": "Cạo vỏ, rửa sạch, thái sợi mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 5,
+      "unit": "nhanh",
+      "preparation": "Rửa sạch, chẻ dọc đầu hành, cắt khúc ~4cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-hiem",
+      "name": "Ớt hiểm",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "Rửa sạch, thái lát mỏng",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-ngot",
+      "name": "Bột ngọt",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Sơ chế nguyên liệu: Làm sạch mực ống, rửa nhanh với nước pha chút gừng đập dập cho hết mùi tanh, để ráo rồi cắt khoanh dày ~1.5cm. Thái sợi gừng tươi và cắt khúc hành lá.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 2,
+      "instruction": "Ướp mực: Trộn mực với 1 muỗng cà phê hạt nêm và 1/2 muỗng cà phê bột ngọt trong 10 phút. Sau đó xếp một lớp gừng sợi và hành lá dưới đĩa sâu lòng, đặt mực lên trên rồi phủ phần hành gừng còn lại và ớt thái lát.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 3,
+      "instruction": "Hấp cách thủy: Đun sôi nước trong nồi hấp, đặt đĩa mực vào xửng và hấp ở lửa lớn trong khoảng 10–12 phút cho mực vừa chín giòn, không hấp quá lâu để tránh mực bị dai. Lấy ra dùng nóng kèm nước mắm gừng.",
+      "duration_minutes": 12
+    }
+  ],
+  "images": [
+    {
+      "path": "images/muc-hap-hanh-gung.jpg",
+      "alt": "Đĩa mực hấp hành gừng giòn ngọt tự nhiên",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=2683). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=0, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2022/08/muc-ong-hap-cu-dau.jpg"
+  }
+}

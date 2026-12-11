@@ -1,0 +1,109 @@
+{
+  "id": "trung-kho-nuoc-tuong",
+  "name": "Trứng kho nước tương",
+  "regional_name": "Trứng kho xì dầu (Miền Bắc)",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_chinh", "mon_kho"],
+  "tags": {
+    "taste": ["man", "ngot", "beo", "dam_da"],
+    "dish_type": ["kho", "dua_com"],
+    "diet": []
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 20 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 195,
+    "protein_g": 14.5,
+    "carbs_g": 9.8,
+    "fat_g": 9.6,
+    "fiber_g": 0.6,
+    "sodium_mg": 1370
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "trung-ga",
+      "name": "Trứng gà",
+      "quantity": 4,
+      "unit": "cai",
+      "preparation": "Rửa sạch vỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 2,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-mam",
+      "name": "Nước mắm",
+      "quantity": 0.5,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-dua-tuoi",
+      "name": "Nước dừa tươi",
+      "quantity": 100,
+      "unit": "ml",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ruou-trang",
+      "name": "Rượu trắng",
+      "quantity": 0.5,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "ot-hiem",
+      "name": "Ớt hiểm",
+      "quantity": 2,
+      "unit": "qua",
+      "preparation": "Rửa sạch, để nguyên trái",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Luộc trứng: Cho 4 quả trứng gà vào nồi nước lạnh, đun sôi ở lửa vừa khoảng 8–9 phút cho trứng chín hẳn. Vớt trứng ngâm nước lạnh 2 phút rồi bóc sạch vỏ.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 2,
+      "instruction": "Pha nước kho: Cho 2 muỗng canh nước tương, 1/2 muỗng canh nước mắm, 100ml nước dừa tươi, 1 muỗng canh đường, 1/2 muỗng canh rượu trắng và 2 trái ớt hiểm vào nồi đất, khuấy tan đường rồi đun sôi ở lửa vừa.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 3,
+      "instruction": "Kho trứng: Thả trứng đã bóc vỏ vào nồi nước kho đang sôi, hạ lửa nhỏ kho khoảng 10 phút và thỉnh thoảng trở đều cho trứng lên màu nâu cánh gián bóng đẹp, nước kho sánh nhẹ thì tắt bếp. Cắt đôi trứng bày ra đĩa dùng nóng với cơm trắng.",
+      "duration_minutes": 10
+    }
+  ],
+  "images": [
+    {
+      "path": "images/trung-kho-nuoc-tuong.jpg",
+      "alt": "Trứng gà kho nước tương màu nâu bóng đậm đà",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=3886, điều chỉnh cân bằng lượng nước tương/nước mắm). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: CNEcija12345 (CC BY-SA 4.0), https://commons.wikimedia.org/wiki/File:Korean_Braised_or_sauna_EggsCNE.jpg"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "id": "tom-xao-bong-cai",
+  "name": "Tôm xào bông cải",
+  "regional_name": "Tôm xào súp lơ (Miền Bắc)",
+  "region": [
+    "quoc_gia"
+  ],
+  "meal_slots": [
+    "mon_chinh",
+    "mon_xao"
+  ],
+  "tags": {
+    "taste": [
+      "ngot",
+      "thanh",
+      "thom"
+    ],
+    "dish_type": [
+      "xao",
+      "dua_com"
+    ],
+    "diet": [
+      "eat_clean"
+    ]
+  },
+  "difficulty": "de",
+  "time": {
+    "prep_minutes": 15,
+    "cook_minutes": 15
+  },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 156,
+    "protein_g": 14.2,
+    "carbs_g": 13.2,
+    "fat_g": 6.0,
+    "fiber_g": 3.4,
+    "sodium_mg": 377
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "tom-su",
+      "name": "Tôm sú",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "Rửa sạch, bóc vỏ, rút chỉ lưng, để ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bong-cai-xanh",
+      "name": "Bông cải xanh",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "Tách nhánh vừa ăn, rửa sạch nước muối loãng, chần sơ 1 phút",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bong-cai-trang",
+      "name": "Bông cải trắng",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "Tách nhánh vừa ăn, rửa sạch nước muối loãng, chần sơ 1 phút",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ca-rot",
+      "name": "Cà rốt",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "Gọt vỏ, rửa sạch, thái lát mỏng vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tay",
+      "name": "Hành tây",
+      "quantity": 1,
+      "unit": "cu",
+      "preparation": "Chọn củ vừa (~100g), bóc vỏ, cắt múi cau",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-dua-tuoi",
+      "name": "Nước dừa tươi",
+      "quantity": 100,
+      "unit": "ml",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1.5,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 1.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "bot-nang",
+      "name": "Bột năng",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "preparation": "Hòa tan với 20ml nước lọc",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "Bóc vỏ, băm nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tim",
+      "name": "Hành tím",
+      "quantity": 1,
+      "unit": "cu",
+      "preparation": "Bóc vỏ, băm nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 2,
+      "unit": "nhanh",
+      "preparation": "Rửa sạch, cắt khúc ~3cm",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Sơ chế nguyên liệu: Bóc vỏ, rút chỉ lưng tôm sú. Tách nhánh bông cải xanh, bông cải trắng và thái lát cà rốt, sau đó chần sơ qua nước sôi khoảng 1 phút rồi vớt ra ngâm nước lạnh để giữ màu xanh giòn.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 2,
+      "instruction": "Xào tôm: Làm nóng 1/2 muỗng canh dầu ăn ở lửa lớn, phi thơm 1/2 lượng tỏi và hành tím băm rồi cho tôm vào xào nhanh tay khoảng 2 phút cùng 2 muỗng canh nước dừa tươi. Khi tôm vừa chuyển đỏ săn lại thì trút ra đĩa riêng.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 3,
+      "instruction": "Xào rau củ: Thêm 1 muỗng canh dầu ăn vào chảo ở lửa lớn, phi thơm phần tỏi hành còn lại rồi cho bông cải và cà rốt vào đảo đều 3 phút. Nêm 1.5 muỗng cà phê hạt nêm, 1/2 muỗng cà phê đường, 1/2 muỗng cà phê tiêu và phần nước dừa tươi còn lại.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 4,
+      "instruction": "Hoàn thiện: Khi rau củ vừa chín giòn, cho hành tây và tôm đã xào vào đảo đều 2 phút. Rưới nước bột năng pha loãng vào đảo nhanh cho sốt bám bóng, thêm hành lá cắt khúc rồi tắt bếp.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/tom-xao-bong-cai.jpg",
+      "alt": "Đĩa tôm xào bông cải xanh tươi giòn ngọt",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=1011). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=1011, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2015/08/IMG-1286-tom-xao-bong-cai.png"
+  }
+}
