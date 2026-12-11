@@ -1,0 +1,165 @@
+{
+  "id": "rong-bien-cuon-dau-hu",
+  "name": "Rong biển cuộn đậu hũ",
+  "region": [
+    "nam"
+  ],
+  "meal_slots": [
+    "mon_chinh",
+    "mon_hap"
+  ],
+  "tags": {
+    "taste": [
+      "thanh",
+      "ngot",
+      "dam_da",
+      "thom"
+    ],
+    "dish_type": [
+      "hap"
+    ],
+    "diet": [
+      "chay"
+    ]
+  },
+  "difficulty": "de",
+  "time": {
+    "prep_minutes": 15,
+    "cook_minutes": 20
+  },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 178,
+    "protein_g": 15.4,
+    "carbs_g": 13.8,
+    "fat_g": 6.8,
+    "fiber_g": 2.5,
+    "sodium_mg": 640
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "rong-bien-kho",
+      "name": "Rong biển khô",
+      "quantity": 15,
+      "unit": "g",
+      "preparation": "3 lá lớn dùng để cuộn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "gio-song-chay",
+      "name": "Giò sống chay",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "Quết sơ cho dẻo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-hu-trang",
+      "name": "Đậu hũ trắng",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "Bóp nhuyễn, vắt ráo nước",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ca-rot",
+      "name": "Cà rốt",
+      "quantity": 30,
+      "unit": "g",
+      "preparation": "Thái hạt lựu nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nam-dong-co",
+      "name": "Nấm đông cô",
+      "quantity": 30,
+      "unit": "g",
+      "preparation": "Ngâm nở, thái hạt lựu nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xanh",
+      "name": "Tiêu xanh",
+      "quantity": 1,
+      "unit": "nhanh",
+      "preparation": "Tách hạt, đập dập nhẹ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-gao",
+      "name": "Bột gạo",
+      "quantity": 15,
+      "unit": "g",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 2,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-ngot",
+      "name": "Bột ngọt",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "tuong-ot",
+      "name": "Tương ớt",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Chấm kèm",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Trộn nhân đậu hũ: Cho giò sống chay, đậu hũ trắng vắt ráo, cà rốt, nấm đông cô, hạt tiêu xanh và 15g bột gạo vào tô. Nêm 2 muỗng cà phê hạt nêm, 1 muỗng cà phê đường, 1/4 muỗng cà phê muối và 1/2 muỗng cà phê bột ngọt rồi quết đều cho hỗn hợp dẻo mịn.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Cuộn rong biển: Trải lá rong biển lên thớt, phết đều hỗn hợp nhân đậu hũ lên bề mặt rồi cuộn tròn thật chặt tay, bọc kín bằng màng bọc thực phẩm chịu nhiệt.",
+      "duration_minutes": 7
+    },
+    {
+      "step": 3,
+      "instruction": "Hấp chín: Xếp các cuộn rong biển vào xửng hấp cách thủy ở lửa vừa khoảng 18–20 phút đến khi chín chắc. Lấy ra để nguội bớt, cắt khoanh dày 1.5cm và dùng kèm tương ớt.",
+      "duration_minutes": 20
+    }
+  ],
+  "images": [
+    {
+      "path": "images/rong-bien-cuon-dau-hu.jpg",
+      "alt": "Rong biển cuộn đậu hũ và nấm hương hấp cắt khoanh tròn đẹp mắt",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=328, bỏ tên thương hiệu gia vị). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=328, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2018/07/rong-bien-cuon-dau-hu-500-min.jpg"
+  }
+}

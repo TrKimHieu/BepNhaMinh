@@ -1,0 +1,182 @@
+{
+  "id": "tau-hu-ky-chien-sa-ot",
+  "name": "Tàu hũ ky chiên sả ớt",
+  "region": [
+    "nam"
+  ],
+  "meal_slots": [
+    "mon_chinh",
+    "mon_chien"
+  ],
+  "tags": {
+    "taste": [
+      "cay",
+      "beo",
+      "man",
+      "thom"
+    ],
+    "dish_type": [
+      "chien",
+      "dua_com"
+    ],
+    "diet": [
+      "chay"
+    ]
+  },
+  "difficulty": "de",
+  "time": {
+    "prep_minutes": 15,
+    "cook_minutes": 15
+  },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 258,
+    "protein_g": 11.4,
+    "carbs_g": 21.8,
+    "fat_g": 14.2,
+    "fiber_g": 2.4,
+    "sodium_mg": 685
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "tau-hu-ky",
+      "name": "Tàu hũ ky",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "Lau khăn ẩm cho mềm, xếp nhiều lớp rồi cắt miếng chữ nhật vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "chao-trang",
+      "name": "Chao trắng",
+      "quantity": 3,
+      "unit": "mieng",
+      "preparation": "Tán nhuyễn cùng 1 muỗng canh nước chao",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-mi",
+      "name": "Bột mì",
+      "quantity": 60,
+      "unit": "g",
+      "preparation": "Pha với 80ml nước lọc thành bột sệt để kết dính các lớp tàu hũ ky",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "me-trang",
+      "name": "Mè trắng",
+      "quantity": 10,
+      "unit": "g",
+      "preparation": "Rang vàng thơm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "sa-cay",
+      "name": "Sả cây",
+      "quantity": 3,
+      "unit": "nhanh",
+      "preparation": "Băm nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-hiem",
+      "name": "Ớt hiểm",
+      "quantity": 2,
+      "unit": "qua",
+      "preparation": "Băm nhuyễn",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "hanh-boaro",
+      "name": "Hành boa rô",
+      "quantity": 1,
+      "unit": "nhanh",
+      "preparation": "Phần trắng băm nhỏ phi thơm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ngo-ri",
+      "name": "Ngò rí",
+      "quantity": 10,
+      "unit": "g",
+      "preparation": "Rửa sạch, trang trí",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dua-leo",
+      "name": "Dưa leo",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "Thái lát ăn kèm",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "ca-chua",
+      "name": "Cà chua",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "Thái lát ăn kèm",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 3,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 80,
+      "unit": "ml",
+      "preparation": "Không",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Xếp và hấp sơ tàu hũ ky: Pha 60g bột mì với 80ml nước lọc thành hỗn hợp sệt. Phết bột giữa các lá tàu hũ ky rồi xếp chồng 3–4 lớp, ép chặt và cắt miếng chữ nhật khoảng 4x6cm.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 2,
+      "instruction": "Làm xốt chao sả ớt: Làm nóng 1 muỗng canh dầu ăn ở lửa vừa, phi thơm hành boaro, sả và ớt băm. Cho chao trắng tán nhuyễn, 1 muỗng canh nước tương và 1 muỗng canh đường vào đảo đều 2 phút cho xốt sánh thơm rồi tắt bếp.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 3,
+      "instruction": "Chiên giòn và phết xốt: Đun nóng 2 muỗng canh dầu ăn ở lửa vừa, chiên miếng tàu hũ ky khoảng 4–5 phút cho vàng giòn hai mặt, vớt ra giấy thấm dầu. Dùng cọ phết xốt chao sả ớt lên bề mặt, rắc mè trắng rang và bày kèm dưa leo, cà chua.",
+      "duration_minutes": 8
+    }
+  ],
+  "images": [
+    {
+      "path": "images/tau-hu-ky-chien-sa-ot.jpg",
+      "alt": "Tàu hũ ky chiên vàng giòn phết xốt chao sả ớt rắc mè rang",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=3, bỏ tên thương hiệu gia vị). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=3, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2015/08/IMG-6253-tau-hu-ky-chien-sa-ot.png"
+  }
+}
