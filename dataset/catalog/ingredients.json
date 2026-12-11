@@ -2669,5 +2669,64 @@
       "dau khe",
       "trai dau rong"
     ]
+  },
+  {
+    "ingredient_id": "chanh-muoi",
+    "name_canonical": "Chanh muối",
+    "category": "gia_vi",
+    "default_unit": "muong_canh",
+    "aliases": [
+      "chanh muoi bam",
+      "nuoc chanh muoi"
+    ]
+  },
+  {
+    "ingredient_id": "mach-nha",
+    "name_canonical": "Mạch nha",
+    "category": "gia_vi",
+    "default_unit": "muong_canh",
+    "aliases": [
+      "duong mach nha",
+      "mat mach nha"
+    ]
+  },
+  {
+    "ingredient_id": "banh-mi-sandwich",
+    "name_canonical": "Bánh mì sandwich",
+    "category": "khac",
+    "default_unit": "mieng",
+    "aliases": [
+      "banh mi lat",
+      "sandwich lat"
+    ]
+  },
+  {
+    "ingredient_id": "bon-bon",
+    "name_canonical": "Dưa bồn bồn muối chua",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "bon bon",
+      "dua bon bon"
+    ]
+  },
+  {
+    "ingredient_id": "keo-neo",
+    "name_canonical": "Rau kèo nèo",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "keo neo",
+      "cu neo"
+    ]
+  },
+  {
+    "ingredient_id": "nam-dui-ga",
+    "name_canonical": "Nấm đùi gà",
+    "category": "nam",
+    "default_unit": "g",
+    "aliases": [
+      "nam bao ngu nhat"
+    ]
   }
 ]
