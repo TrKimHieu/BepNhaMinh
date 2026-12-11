@@ -1,0 +1,132 @@
+{
+  "id": "ca-hoi-chien-mam-dua",
+  "name": "Cá hồi chiên mắm dừa",
+  "region": ["nam"],
+  "meal_slots": ["mon_chinh", "mon_chien"],
+  "tags": {
+    "taste": ["beo", "man", "ngot", "cay"],
+    "dish_type": ["chien", "dua_com"],
+    "diet": []
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 15, "cook_minutes": 15 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 565,
+    "protein_g": 34.8,
+    "carbs_g": 34.0,
+    "fat_g": 32.5,
+    "fiber_g": 1.6,
+    "sodium_mg": 1890
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ca-hoi",
+      "name": "Cá hồi",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "Rửa sạch, thấm khô bằng giấy ăn, cắt miếng vuông dày ~2.5cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-chien-gion",
+      "name": "Bột chiên giòn",
+      "quantity": 40,
+      "unit": "g",
+      "preparation": "Dùng áo khô bên ngoài miếng cá",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-dua-tuoi",
+      "name": "Nước dừa tươi",
+      "quantity": 200,
+      "unit": "ml",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-mam",
+      "name": "Nước mắm",
+      "quantity": 2.5,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 2.5,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "chanh-tuoi",
+      "name": "Chanh tươi",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "Vắt lấy 1.5 muỗng canh nước cốt chanh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 2,
+      "unit": "tep",
+      "preparation": "Bóc vỏ, băm nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-sung",
+      "name": "Ớt sừng",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "Bỏ hạt, băm nhuyễn",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "ngo-ri",
+      "name": "Ngò rí",
+      "quantity": 2,
+      "unit": "nhanh",
+      "preparation": "Rửa sạch, băm nhỏ phần cọng ngò",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 2,
+      "unit": "muong_canh",
+      "preparation": "Dùng chiên cá",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Nấu nước mắm dừa: Cho 200ml nước dừa tươi, 2.5 muỗng canh nước mắm và 2.5 muỗng canh đường vào nồi nhỏ, khuấy tan rồi đun sôi ở lửa nhỏ khoảng 8 phút cho nước mắm hơi sánh lại. Tắt bếp để nguội hẳn rồi thêm 1.5 muỗng canh nước cốt chanh, tỏi băm, ớt băm và cọng ngò băm.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 2,
+      "instruction": "Tẩm bột cá hồi: Thấm khô hoàn toàn các miếng phi lê cá hồi rồi lăn đều qua 40g bột chiên giòn khô, giũ nhẹ bỏ bột thừa.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 3,
+      "instruction": "Chiên giòn cá hồi: Làm nóng dầu ăn trên chảo ở lửa lớn vừa, cho cá hồi vào chiên khoảng 4–5 phút đến khi lớp vỏ bên ngoài vàng giòn mà bên trong thịt cá vẫn mềm ngọt. Vớt cá ra giấy thấm dầu, bày đĩa dùng nóng kèm chén nước mắm dừa.",
+      "duration_minutes": 6
+    }
+  ],
+  "images": [
+    {
+      "path": "images/ca-hoi-chien-mam-dua.jpg",
+      "alt": "Cá hồi chiên giòn vàng rộm ăn kèm nước mắm dừa chua ngọt",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=118, điều chỉnh khẩu phần 2 người và bỏ tên thương hiệu). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=118, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2017/10/ca-hoi-chien-mam-dua-500.jpg"
+  }
+}

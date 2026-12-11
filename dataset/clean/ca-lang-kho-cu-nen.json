@@ -1,0 +1,178 @@
+{
+  "id": "ca-lang-kho-cu-nen",
+  "name": "Cá lăng kho củ nén",
+  "regional_name": "Cá lăng kho hành tăm (Miền Trung)",
+  "region": ["trung"],
+  "meal_slots": ["mon_chinh", "mon_kho"],
+  "tags": {
+    "taste": ["man", "beo", "cay", "thom"],
+    "dish_type": ["kho", "mon_truyen_thong", "dua_com"],
+    "diet": []
+  },
+  "difficulty": "trung_binh",
+  "time": { "prep_minutes": 15, "cook_minutes": 35 },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 318,
+    "protein_g": 21.8,
+    "carbs_g": 11.2,
+    "fat_g": 20.6,
+    "fiber_g": 1.1,
+    "sodium_mg": 1095
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ca-lang",
+      "name": "Cá lăng",
+      "quantity": 500,
+      "unit": "g",
+      "preparation": "Rửa sạch nhớt với nước muối loãng và chanh, cắt khúc dày ~2.5cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "thit-ba-chi",
+      "name": "Thịt ba chỉ",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "Rửa sạch, thái miếng dày ~1cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "thom",
+      "name": "Thơm",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "Gọt vỏ, bỏ mắt, thái lát dày ~1cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "cu-nen",
+      "name": "Củ nén",
+      "quantity": 30,
+      "unit": "g",
+      "preparation": "Rửa sạch, đập dập",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-dua-tuoi",
+      "name": "Nước dừa tươi",
+      "quantity": 150,
+      "unit": "ml",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-mam",
+      "name": "Nước mắm",
+      "quantity": 2.5,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 2,
+      "unit": "muong_ca_phe",
+      "preparation": "Dùng thắng caramel",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-ngot",
+      "name": "Bột ngọt",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-dieu",
+      "name": "Dầu màu điều",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "ot-hiem",
+      "name": "Ớt hiểm",
+      "quantity": 2,
+      "unit": "qua",
+      "preparation": "Rửa sạch, đập dập",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "ot-sung",
+      "name": "Ớt sừng",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "Rửa sạch, thái lát hình thoi",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 2,
+      "unit": "nhanh",
+      "preparation": "Rửa sạch, cắt nhỏ",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Sơ chế và ướp cá: Rửa sạch nhớt cá lăng, để ráo rồi ướp với 1/2 lượng củ nén đập dập, 2.5 muỗng canh nước mắm, 1/2 muỗng cà phê muối, 1/2 muỗng cà phê bột ngọt và 1/2 muỗng cà phê tiêu xay trong 15 phút.",
+      "duration_minutes": 15
+    },
+    {
+      "step": 2,
+      "instruction": "Thắng caramel và làm săn cá thịt: Bắc nồi đất ở lửa nhỏ với 1 muỗng canh dầu ăn, 1 muỗng cà phê dầu màu điều và 2 muỗng cà phê đường đến khi đường chuyển màu cánh gián. Cho phần củ nén còn lại vào phi thơm 1 phút rồi xếp cá lăng và thịt ba chỉ vào đảo nhẹ ở lửa vừa khoảng 5 phút cho săn lại.",
+      "duration_minutes": 7
+    },
+    {
+      "step": 3,
+      "instruction": "Kho cá với thơm và nước dừa: Cho thơm thái lát, ớt hiểm, 1/2 muỗng cà phê tiêu còn lại và 150ml nước dừa tươi vào nồi. Hạ lửa nhỏ kho mở nắp liu riu khoảng 25 phút, thỉnh thoảng trở nhẹ mặt cá đến khi nước kho sánh bóng.",
+      "duration_minutes": 25
+    },
+    {
+      "step": 4,
+      "instruction": "Hoàn thiện: Tắt bếp, rắc hành lá cắt nhỏ và ớt sừng thái lát lên trên rồi dùng nóng với cơm trắng.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/ca-lang-kho-cu-nen.jpg",
+      "alt": "Cá lăng kho củ nén và thơm đậm đà chuẩn vị miền Trung",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=124). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=124, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2015/08/2_CaLangKhoCuNen_CQC3180.png"
+  }
+}
