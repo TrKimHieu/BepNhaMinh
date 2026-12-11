@@ -1,0 +1,164 @@
+{
+  "id": "ca-dieu-hong-chien-sot-tac",
+  "name": "Cá điêu hồng chiên xốt tắc",
+  "region": [
+    "nam"
+  ],
+  "meal_slots": [
+    "mon_chinh",
+    "mon_chien"
+  ],
+  "tags": {
+    "taste": [
+      "chua",
+      "ngot",
+      "man",
+      "thom"
+    ],
+    "dish_type": [
+      "chien",
+      "dua_com"
+    ],
+    "diet": []
+  },
+  "difficulty": "de",
+  "time": {
+    "prep_minutes": 15,
+    "cook_minutes": 18
+  },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 304,
+    "protein_g": 28.4,
+    "carbs_g": 21.6,
+    "fat_g": 11.6,
+    "fiber_g": 1.6,
+    "sodium_mg": 895
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ca-dieu-hong",
+      "name": "Cá điêu hồng",
+      "quantity": 700,
+      "unit": "g",
+      "preparation": "1 con làm sạch, khứa xéo hai bên thân, thấm khô",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-chien-gion",
+      "name": "Bột chiên giòn",
+      "quantity": 40,
+      "unit": "g",
+      "preparation": "Áo lớp mỏng khô đều thân cá",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tac",
+      "name": "Tắc",
+      "quantity": 4,
+      "unit": "qua",
+      "preparation": "Vắt 2 muỗng canh nước cốt, cắt sợi nhuyễn 1 muỗng canh vỏ tắc",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "xa-lach",
+      "name": "Xà lách",
+      "quantity": 80,
+      "unit": "g",
+      "preparation": "Rửa sạch, lót đĩa",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "bap-cai-tim",
+      "name": "Bắp cải tím",
+      "quantity": 20,
+      "unit": "g",
+      "preparation": "Thái sợi ăn kèm",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "ca-rot",
+      "name": "Cà rốt",
+      "quantity": 40,
+      "unit": "g",
+      "preparation": "Bào sợi ăn kèm",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dua-leo",
+      "name": "Dưa leo",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "Thái lát ăn kèm",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "ngo-ri",
+      "name": "Ngò rí",
+      "quantity": 10,
+      "unit": "g",
+      "preparation": "Trang trí",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "ot-hiem",
+      "name": "Ớt hiểm",
+      "quantity": 2,
+      "unit": "qua",
+      "preparation": "Băm nhuyễn",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "nuoc-mam",
+      "name": "Nước mắm",
+      "quantity": 3,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 3,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 3,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Nấu xốt mắm tắc: Đun sôi 3 muỗng canh nước mắm với 3 muỗng canh đường ở lửa nhỏ cho đường tan và hơi sánh nhẹ, tắt bếp để nguội rồi trộn 2 muỗng canh nước cốt tắc, vỏ tắc cắt nhuyễn và ớt băm vào.",
+      "duration_minutes": 6
+    },
+    {
+      "step": 2,
+      "instruction": "Chiên cá giòn đều: Áo lớp mỏng bột chiên giòn lên cá điêu hồng. Đun nóng dầu ăn ở lửa vừa, chiên cá khoảng 6–7 phút mỗi mặt đến khi da vàng giòn rụm và thịt chín đều, vớt ra giấy thấm dầu.",
+      "duration_minutes": 14
+    },
+    {
+      "step": 3,
+      "instruction": "Bày đĩa và rưới xốt: Lót xà lách, bắp cải tím, cà rốt và dưa leo lên đĩa, đặt cá chiên lên trên, rưới xốt mắm tắc chua ngọt thơm dịu hoặc để chén chấm riêng.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/ca-dieu-hong-chien-sot-tac.jpg",
+      "alt": "Cá điêu hồng nguyên con chiên vàng giòn rưới xốt mắm tắc chua ngọt",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=372, bỏ tên thương hiệu gia vị). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=372, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2018/02/ca-dieu-hong-chien-xot-tac-500.jpg"
+  }
+}

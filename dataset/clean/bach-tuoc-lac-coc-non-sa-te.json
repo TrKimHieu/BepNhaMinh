@@ -1,0 +1,186 @@
+{
+  "id": "bach-tuoc-lac-coc-non-sa-te",
+  "name": "Bạch tuộc lắc cóc non sa tế cay",
+  "region": [
+    "nam"
+  ],
+  "meal_slots": [
+    "mon_chinh"
+  ],
+  "tags": {
+    "taste": [
+      "chua",
+      "cay",
+      "ngot",
+      "dam_da"
+    ],
+    "dish_type": [
+      "tron"
+    ],
+    "diet": []
+  },
+  "difficulty": "de",
+  "time": {
+    "prep_minutes": 15,
+    "cook_minutes": 10
+  },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 172,
+    "protein_g": 19.6,
+    "carbs_g": 11.4,
+    "fat_g": 5.2,
+    "fiber_g": 1.6,
+    "sodium_mg": 890
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bach-tuoc",
+      "name": "Bạch tuộc",
+      "quantity": 500,
+      "unit": "g",
+      "preparation": "Làm sạch, chần nước sôi có gừng 2 phút rồi ngâm nước đá cho giòn, cắt miếng vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "coc-non",
+      "name": "Cóc non",
+      "quantity": 120,
+      "unit": "g",
+      "preparation": "Gọt vỏ, bổ đôi hoặc lát dày",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tac",
+      "name": "Tắc",
+      "quantity": 5,
+      "unit": "qua",
+      "preparation": "Thái lát mỏng, bỏ hạt",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "sa-cay",
+      "name": "Sả cây",
+      "quantity": 3,
+      "unit": "nhanh",
+      "preparation": "2 nhánh cắt lát mỏng, 1 nhánh băm nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "rau-ram",
+      "name": "Rau răm",
+      "quantity": 15,
+      "unit": "g",
+      "preparation": "Rửa sạch, thái rối",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "gung-tuoi",
+      "name": "Gừng tươi",
+      "quantity": 15,
+      "unit": "g",
+      "preparation": "Đập dập luộc bạch tuộc",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tim",
+      "name": "Hành tím",
+      "quantity": 2,
+      "unit": "cu",
+      "preparation": "Băm nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "Băm nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-sung",
+      "name": "Ớt sừng",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "Thái lát",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "sa-te",
+      "name": "Sa tế",
+      "quantity": 1.5,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-mam",
+      "name": "Nước mắm",
+      "quantity": 2,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tuong-ot",
+      "name": "Tương ớt",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "giam-gao",
+      "name": "Giấm gạo",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 1.5,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Luộc giòn bạch tuộc: Đun sôi nồi nước cùng gừng đập dập, thả bạch tuộc vào chần nhanh 2 phút rồi vớt ngay sang tô nước đá lạnh 5 phút cho giòn sần sật, vớt ra để ráo và cắt miếng vừa ăn.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Nấu xốt sa tế chua cay: Làm nóng 1 muỗng canh dầu ăn ở lửa vừa, phi thơm sả, hành tím và tỏi băm. Cho 1.5 muỗng canh sa tế, 2 muỗng canh nước mắm, 1 muỗng canh tương ớt, 1 muỗng canh giấm gạo và 1.5 muỗng canh đường vào đun sôi 2 phút cho sánh rồi để nguội.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 3,
+      "instruction": "Lắc đều và thưởng thức: Cho bạch tuộc, cóc non, tắc thái lát, sả lát, ớt sừng và rau răm vào tô lớn, rưới xốt sa tế nguội vào lắc đều tay cho thấm vị rồi bày ra đĩa dùng ngay.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bach-tuoc-lac-coc-non-sa-te.jpg",
+      "alt": "Bạch tuộc giòn sần sật lắc cóc non, tắc và xốt sa tế chua cay bắt mắt",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=211, chuẩn hoá xốt sa tế chua cay bỏ gói gia vị pha sẵn, bỏ tên thương hiệu gia vị). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=211, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2023/06/bach-tuoc-lac-coc-non-sa-te-cay.png"
+  }
+}
