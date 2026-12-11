@@ -2375,5 +2375,140 @@
     "aliases": [
       "muc kho muoi"
     ]
+  },
+  {
+    "ingredient_id": "ca-bong-lau",
+    "name_canonical": "Cá bông lau",
+    "category": "hai_san",
+    "default_unit": "g",
+    "aliases": [
+      "ca bong lau cat khuc",
+      "ca ba sa song"
+    ]
+  },
+  {
+    "ingredient_id": "can-nuoc",
+    "name_canonical": "Rau cần nước",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "can nuoc",
+      "rau can ta"
+    ]
+  },
+  {
+    "ingredient_id": "ca-ho",
+    "name_canonical": "Cá hố",
+    "category": "hai_san",
+    "default_unit": "g",
+    "aliases": [
+      "ca ho cat lat",
+      "ca ho tuoi"
+    ]
+  },
+  {
+    "ingredient_id": "ot-xiem-xanh",
+    "name_canonical": "Ớt xiêm xanh",
+    "category": "gia_vi",
+    "default_unit": "g",
+    "aliases": [
+      "ot xiem",
+      "ot hiem xanh"
+    ]
+  },
+  {
+    "ingredient_id": "mam-nem",
+    "name_canonical": "Mắm nêm",
+    "category": "nuoc_cham",
+    "default_unit": "muong_canh",
+    "aliases": [
+      "mam nem pha san",
+      "mam cai"
+    ]
+  },
+  {
+    "ingredient_id": "dau-dau-phong",
+    "name_canonical": "Dầu đậu phộng",
+    "category": "gia_vi",
+    "default_unit": "muong_canh",
+    "aliases": [
+      "dau lac"
+    ]
+  },
+  {
+    "ingredient_id": "ca-duc",
+    "name_canonical": "Cá đục",
+    "category": "hai_san",
+    "default_unit": "g",
+    "aliases": [
+      "ca duc bien",
+      "ca duc tuoi"
+    ]
+  },
+  {
+    "ingredient_id": "ca-bong-mu",
+    "name_canonical": "Cá bống mú",
+    "category": "hai_san",
+    "default_unit": "g",
+    "aliases": [
+      "ca mu",
+      "ca bong mu tuoi"
+    ]
+  },
+  {
+    "ingredient_id": "cai-thao",
+    "name_canonical": "Cải thảo",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "bap cai thao"
+    ]
+  },
+  {
+    "ingredient_id": "tom-bac",
+    "name_canonical": "Tôm bạc",
+    "category": "hai_san",
+    "default_unit": "g",
+    "aliases": [
+      "tom bac the",
+      "tom the"
+    ]
+  },
+  {
+    "ingredient_id": "oc-mo",
+    "name_canonical": "Ốc mỡ",
+    "category": "hai_san",
+    "default_unit": "g",
+    "aliases": [
+      "oc mo tuoi"
+    ]
+  },
+  {
+    "ingredient_id": "hung-chanh",
+    "name_canonical": "Lá húng chanh",
+    "category": "rau_cu",
+    "default_unit": "la",
+    "aliases": [
+      "tan day la",
+      "rau tan day la"
+    ]
+  },
+  {
+    "ingredient_id": "muoi-tom",
+    "name_canonical": "Muối tôm",
+    "category": "gia_vi",
+    "default_unit": "muong_ca_phe",
+    "aliases": [
+      "muoi tom tay ninh"
+    ]
+  },
+  {
+    "ingredient_id": "oc-ca-na",
+    "name_canonical": "Ốc cà na",
+    "category": "hai_san",
+    "default_unit": "g",
+    "aliases": [
+      "oc ca na tuoi"
+    ]
   }
 ]
