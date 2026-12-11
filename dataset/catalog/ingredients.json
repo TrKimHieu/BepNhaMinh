@@ -2580,5 +2580,63 @@
       "muop ngot",
       "trai muop"
     ]
+  },
+  {
+    "ingredient_id": "thinh-gao",
+    "name_canonical": "Thính gạo rang",
+    "category": "khac",
+    "default_unit": "muong_canh",
+    "aliases": [
+      "thinh gao",
+      "gao rang gia nho"
+    ]
+  },
+  {
+    "ingredient_id": "tuong-ban",
+    "name_canonical": "Tương bần",
+    "category": "nuoc_cham",
+    "default_unit": "muong_canh",
+    "aliases": [
+      "tuong ban hung yen",
+      "tuong nep"
+    ]
+  },
+  {
+    "ingredient_id": "rau-lang",
+    "name_canonical": "Đọt rau lang",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "rau lang",
+      "rau khoai lang"
+    ]
+  },
+  {
+    "ingredient_id": "dau-dua",
+    "name_canonical": "Đậu đũa",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "dau dua xanh"
+    ]
+  },
+  {
+    "ingredient_id": "gia-do",
+    "name_canonical": "Giá đỗ",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "gia song",
+      "gia dau xanh"
+    ]
+  },
+  {
+    "ingredient_id": "so-huyet",
+    "name_canonical": "Sò huyết",
+    "category": "hai_san",
+    "default_unit": "g",
+    "aliases": [
+      "so huyet tuoi"
+    ]
   }
 ]
