@@ -1,0 +1,190 @@
+{
+  "id": "ca-bong-mu-hap-cay",
+  "name": "Cá bống mú hấp cay",
+  "region": [
+    "nam"
+  ],
+  "meal_slots": [
+    "mon_chinh",
+    "mon_hap"
+  ],
+  "tags": {
+    "taste": [
+      "cay",
+      "man",
+      "thom",
+      "ngot"
+    ],
+    "dish_type": [
+      "hap",
+      "dai_tiec"
+    ],
+    "diet": [
+      "de_tieu_hoa"
+    ]
+  },
+  "difficulty": "trung_binh",
+  "time": {
+    "prep_minutes": 20,
+    "cook_minutes": 20
+  },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 298,
+    "protein_g": 42.6,
+    "carbs_g": 10.4,
+    "fat_g": 9.2,
+    "fiber_g": 2.4,
+    "sodium_mg": 1060
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ca-bong-mu",
+      "name": "Cá bống mú",
+      "quantity": 900,
+      "unit": "g",
+      "preparation": "Làm sạch vảy và ruột, khứa xéo hai bên thân cá",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "cai-thao",
+      "name": "Cải thảo",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "Lấy phần thân cọng, cắt khúc dài lót đĩa hấp",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tay",
+      "name": "Hành tây",
+      "quantity": 1,
+      "unit": "cu",
+      "preparation": "Thái múi cau mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tim",
+      "name": "Hành tím",
+      "quantity": 5,
+      "unit": "cu",
+      "preparation": "Thái lát",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 4,
+      "unit": "nhanh",
+      "preparation": "Đầu hành cắt khúc, lá chẻ sợi",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "gung-tuoi",
+      "name": "Gừng tươi",
+      "quantity": 60,
+      "unit": "g",
+      "preparation": "40g thái sợi, 20g mài nhuyễn lấy nước",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-hiem",
+      "name": "Ớt hiểm",
+      "quantity": 3,
+      "unit": "qua",
+      "preparation": "Băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xanh",
+      "name": "Tiêu xanh",
+      "quantity": 2,
+      "unit": "nhanh",
+      "preparation": "Đập dập nhẹ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-sung",
+      "name": "Ớt sừng",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "Thái sợi",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 3,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-ngot",
+      "name": "Bột ngọt",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 2,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Ướp cá và pha xốt hấp: Xoa nước gừng mài, 1/2 muỗng cà phê muối và 1/2 muỗng cà phê tiêu xay lên mình cá bống mú, ướp 10 phút. Pha xốt gồm 3 muỗng canh nước tương, 1 muỗng canh đường, 1/2 muỗng cà phê bột ngọt, ớt hiểm băm và tiêu xanh đập dập.",
+      "duration_minutes": 7
+    },
+    {
+      "step": 2,
+      "instruction": "Hấp cá: Lót thân cải thảo, hành tây, hành tím và đầu hành xuống đáy đĩa sâu lòng, đặt cá lên trên rồi rưới đều chén xốt cay. Hấp cách thủy lửa lớn khoảng 15–18 phút cho thịt cá vừa chín tới, săn ngọt không bị nát.",
+      "duration_minutes": 18
+    },
+    {
+      "step": 3,
+      "instruction": "Rưới dầu nóng và hoàn thiện: Phi thơm 2 muỗng canh dầu ăn với một phần gừng sợi cho vàng giòn, rải hành lá chẻ sợi, ớt sừng sợi và gừng chiên lên mình cá rồi rưới dầu nóng cho dậy mùi thơm, dọn nóng với cơm trắng.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/ca-bong-mu-hap-cay.jpg",
+      "alt": "Cá bống mú hấp cay nước tương tiêu xanh và gừng chiên giòn hấp dẫn",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=960, bỏ tên thương hiệu gia vị). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=960, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2022/04/ca-bong-mu-hap-cay-880.jpg"
+  }
+}
