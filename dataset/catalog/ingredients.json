@@ -2937,5 +2937,56 @@
       "yaourt khong duong",
       "sua chua"
     ]
+  },
+  {
+    "ingredient_id": "ngoc-ke",
+    "name_canonical": "Ngọc kê",
+    "category": "thit",
+    "default_unit": "g",
+    "aliases": [
+      "ke ga",
+      "ngoc ke ga"
+    ]
+  },
+  {
+    "ingredient_id": "bap-cai-trang",
+    "name_canonical": "Bắp cải trắng",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "bap cai",
+      "bap cai trai tim",
+      "cai bap"
+    ]
+  },
+  {
+    "ingredient_id": "ca-tuyet",
+    "name_canonical": "Cá tuyết",
+    "category": "hai_san",
+    "default_unit": "g",
+    "aliases": [
+      "phi le ca tuyet",
+      "ca tuyet bac cuc"
+    ]
+  },
+  {
+    "ingredient_id": "rau-mam",
+    "name_canonical": "Rau mầm",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "mam cai",
+      "rau mam cu cai"
+    ]
+  },
+  {
+    "ingredient_id": "dau-tay",
+    "name_canonical": "Dâu tây",
+    "category": "trai_cay",
+    "default_unit": "qua",
+    "aliases": [
+      "trai dau tay",
+      "dau tay tuoi"
+    ]
   }
 ]
