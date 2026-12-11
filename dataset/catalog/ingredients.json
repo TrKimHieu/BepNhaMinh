@@ -2638,5 +2638,36 @@
     "aliases": [
       "so huyet tuoi"
     ]
+  },
+  {
+    "ingredient_id": "ca-long-tong",
+    "name_canonical": "Cá lòng tong",
+    "category": "hai_san",
+    "default_unit": "g",
+    "aliases": [
+      "ca long tong dong",
+      "ca long tong tuoi"
+    ]
+  },
+  {
+    "ingredient_id": "thit-nac-heo",
+    "name_canonical": "Thịt nạc heo",
+    "category": "thit",
+    "default_unit": "g",
+    "aliases": [
+      "thit nac lung",
+      "thit nac than",
+      "thit heo nac"
+    ]
+  },
+  {
+    "ingredient_id": "dau-rong",
+    "name_canonical": "Đậu rồng",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "dau khe",
+      "trai dau rong"
+    ]
   }
 ]
