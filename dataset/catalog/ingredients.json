@@ -2838,5 +2838,104 @@
       "ruot hen",
       "thit hen"
     ]
+  },
+  {
+    "ingredient_id": "wasabi",
+    "name_canonical": "Wasabi (mù tạt xanh)",
+    "category": "nuoc_cham",
+    "default_unit": "muong_ca_phe",
+    "aliases": [
+      "mu tat xanh",
+      "wasabi tuyp"
+    ]
+  },
+  {
+    "ingredient_id": "pho-mai-bot",
+    "name_canonical": "Phô mai bột",
+    "category": "trung_sua",
+    "default_unit": "g",
+    "aliases": [
+      "bot pho mai",
+      "pho mai parmesan bot"
+    ]
+  },
+  {
+    "ingredient_id": "tuong-den",
+    "name_canonical": "Tương đen",
+    "category": "nuoc_cham",
+    "default_unit": "muong_canh",
+    "aliases": [
+      "tuong den an pho",
+      "tuong hoisin"
+    ]
+  },
+  {
+    "ingredient_id": "ruoc-bien-tuoi",
+    "name_canonical": "Ruốc biển tươi",
+    "category": "hai_san",
+    "default_unit": "g",
+    "aliases": [
+      "con ruoc tuoi",
+      "tep ruoc bien"
+    ]
+  },
+  {
+    "ingredient_id": "nu-bach-hoa",
+    "name_canonical": "Nụ bạch hoa ngâm giấm",
+    "category": "gia_vi",
+    "default_unit": "muong_canh",
+    "aliases": [
+      "nu bach hoa",
+      "capers"
+    ]
+  },
+  {
+    "ingredient_id": "la-huong-thao",
+    "name_canonical": "Lá hương thảo",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "huong thao",
+      "rosemary"
+    ]
+  },
+  {
+    "ingredient_id": "cang-cua",
+    "name_canonical": "Càng cua",
+    "category": "hai_san",
+    "default_unit": "cai",
+    "aliases": [
+      "cang cua bien",
+      "cang cua luoc"
+    ]
+  },
+  {
+    "ingredient_id": "bi-do",
+    "name_canonical": "Bí đỏ",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "bi ngo",
+      "trai bi do"
+    ]
+  },
+  {
+    "ingredient_id": "chom-chom",
+    "name_canonical": "Chôm chôm",
+    "category": "trai_cay",
+    "default_unit": "qua",
+    "aliases": [
+      "trai chom chom"
+    ]
+  },
+  {
+    "ingredient_id": "sua-chua",
+    "name_canonical": "Sữa chua không đường",
+    "category": "trung_sua",
+    "default_unit": "muong_canh",
+    "aliases": [
+      "yaourt khong duong",
+      "sua chua"
+    ]
   }
 ]
