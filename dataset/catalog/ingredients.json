@@ -2124,5 +2124,111 @@
       "la cai xanh",
       "cai xanh"
     ]
+  },
+  {
+    "ingredient_id": "chanh-day",
+    "name_canonical": "Chanh dây",
+    "category": "trai_cay",
+    "default_unit": "qua",
+    "aliases": [
+      "chanh leo",
+      "nuoc cot chanh day"
+    ]
+  },
+  {
+    "ingredient_id": "ca-ro-phi",
+    "name_canonical": "Cá rô phi",
+    "category": "hai_san",
+    "default_unit": "g",
+    "aliases": [
+      "ca ro phi tuoi"
+    ]
+  },
+  {
+    "ingredient_id": "bac-ha",
+    "name_canonical": "Bạc hà",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "doc mung",
+      "cay bac ha"
+    ]
+  },
+  {
+    "ingredient_id": "du-du-xanh",
+    "name_canonical": "Đu đủ xanh",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "du du huong",
+      "du du non"
+    ]
+  },
+  {
+    "ingredient_id": "cua-lot",
+    "name_canonical": "Cua lột",
+    "category": "hai_san",
+    "default_unit": "g",
+    "aliases": [
+      "cua bien lot vo"
+    ]
+  },
+  {
+    "ingredient_id": "cam-vang",
+    "name_canonical": "Cam vàng",
+    "category": "trai_cay",
+    "default_unit": "qua",
+    "aliases": [
+      "cam tuoi",
+      "nuoc cam"
+    ]
+  },
+  {
+    "ingredient_id": "tom-dat",
+    "name_canonical": "Tôm đất",
+    "category": "hai_san",
+    "default_unit": "g",
+    "aliases": [
+      "tom dat tuoi",
+      "tom the"
+    ]
+  },
+  {
+    "ingredient_id": "pho-mai-mozzarella",
+    "name_canonical": "Phô mai mozzarella",
+    "category": "trung_sua",
+    "default_unit": "g",
+    "aliases": [
+      "pho mai soi",
+      "pho mai keo soi"
+    ]
+  },
+  {
+    "ingredient_id": "muc-la",
+    "name_canonical": "Mực lá",
+    "category": "hai_san",
+    "default_unit": "g",
+    "aliases": [
+      "muc la tuoi"
+    ]
+  },
+  {
+    "ingredient_id": "ngo-tay",
+    "name_canonical": "Ngò tây",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "mui tay",
+      "parsley"
+    ]
+  },
+  {
+    "ingredient_id": "so-long",
+    "name_canonical": "Sò lông",
+    "category": "hai_san",
+    "default_unit": "g",
+    "aliases": [
+      "so long tuoi"
+    ]
   }
 ]
