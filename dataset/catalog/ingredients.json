@@ -271,5 +271,68 @@
     "aliases": [],
     "default_unit": "g",
     "category": "hai_san"
+  },
+  {
+    "ingredient_id": "bong-he",
+    "name_canonical": "Bông hẹ",
+    "aliases": ["Hẹ bông"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "cai-ngot",
+    "name_canonical": "Cải ngọt",
+    "aliases": ["Rau cải ngọt"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "cai-ro",
+    "name_canonical": "Cải rổ",
+    "aliases": ["Cải làn"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "cai-thao",
+    "name_canonical": "Cải thảo",
+    "aliases": ["Cải bắp thảo"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "dau-co-ve",
+    "name_canonical": "Đậu cô ve",
+    "aliases": ["Đậu que", "Đậu ve"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "gia-do",
+    "name_canonical": "Giá đỗ",
+    "aliases": ["Giá sống", "Giá đậu xanh"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "muop-huong",
+    "name_canonical": "Mướp hương",
+    "aliases": ["Mướp ngọt", "Trái mướp"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "nam-dong-co",
+    "name_canonical": "Nấm đông cô",
+    "aliases": ["Nấm hương"],
+    "default_unit": "g",
+    "category": "nam"
+  },
+  {
+    "ingredient_id": "trung-ga",
+    "name_canonical": "Trứng gà",
+    "aliases": ["Hột gà"],
+    "default_unit": "qua",
+    "category": "trung_sua"
   }
 ]
