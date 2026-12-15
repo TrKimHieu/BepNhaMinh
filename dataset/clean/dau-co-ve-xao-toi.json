@@ -1,0 +1,114 @@
+{
+  "id": "dau-co-ve-xao-toi",
+  "name": "Đậu cô ve xào tỏi",
+  "regional_name": "Đậu que xào tỏi (Miền Bắc)",
+  "region": ["trung", "nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "man", "thom"],
+    "dish_type": ["xao", "com_gia_dinh", "mon_nhanh"],
+    "diet": ["it_duong"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 7 },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 106,
+    "protein_g": 2.5,
+    "carbs_g": 9.4,
+    "fat_g": 7.2,
+    "fiber_g": 2.8,
+    "sodium_mg": 357
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "dau-co-ve",
+      "name": "Đậu cô ve",
+      "quantity": 400,
+      "unit": "g",
+      "preparation": "Tước bỏ hai đầu và đường xơ dọc thân, rửa sạch, bẻ khúc 5–6cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 6,
+      "unit": "tep",
+      "preparation": "Bóc vỏ, băm nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 2,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-mam",
+      "name": "Nước mắm",
+      "quantity": 0.5,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 800,
+      "unit": "ml",
+      "preparation": "Dùng chần sơ đậu cho xanh giòn",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Chần sơ đậu cô ve: Đun sôi 800ml nước ở lửa lớn, cho đậu cô ve vào chần khoảng 1 phút rồi vớt ngay ra thau nước lạnh, để ráo.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 2,
+      "instruction": "Phi thơm tỏi: Làm nóng 2 muỗng canh dầu ăn trong chảo ở lửa vừa, cho tỏi băm vào phi khoảng 1 phút đến khi dậy mùi thơm.",
+      "duration_minutes": 1
+    },
+    {
+      "step": 3,
+      "instruction": "Xào đậu ở lửa lớn: Cho đậu cô ve vào chảo đảo đều trên lửa lớn trong 2–3 phút, nêm 1 muỗng cà phê hạt nêm và 0.5 muỗng canh nước mắm cho thấm đều.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 4,
+      "instruction": "Hoàn thiện: Tắt bếp khi vỏ đậu bóng xanh và còn độ giòn ngọt, rắc chút tiêu xay và gắp ra đĩa dùng nóng.",
+      "duration_minutes": 1
+    }
+  ],
+  "images": [
+    {
+      "path": "images/dau-co-ve-xao-toi.jpg",
+      "alt": "Đĩa đậu cô ve xào tỏi xanh bóng",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Sauteed_Garlic_Green_Beans_1_2017-02-22.jpg",
+    "note": "Công thức gia đình phổ biến. Dinh dưỡng ước tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: FASTILY (CC BY-SA 4.0), https://commons.wikimedia.org/wiki/File:Sauteed_Garlic_Green_Beans_1_2017-02-22.jpg"
+  }
+}

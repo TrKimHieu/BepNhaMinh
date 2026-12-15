@@ -1,0 +1,108 @@
+{
+  "id": "muop-huong-xao-trung",
+  "name": "Mướp hương xào trứng",
+  "region": ["bac", "trung"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["xao", "com_gia_dinh", "mon_nhanh"],
+    "diet": ["de_tieu_hoa", "it_duong"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 6 },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 117,
+    "protein_g": 5.3,
+    "carbs_g": 7.2,
+    "fat_g": 7.9,
+    "fiber_g": 1.3,
+    "sodium_mg": 539
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "muop-huong",
+      "name": "Mướp hương",
+      "quantity": 500,
+      "unit": "g",
+      "preparation": "Gọt bỏ vỏ ngoài, rửa sạch, thái vát miếng dày 1cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "trung-ga",
+      "name": "Trứng gà",
+      "quantity": 2,
+      "unit": "qua",
+      "preparation": "Đập ra chén, đánh tan với chút hạt nêm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tim",
+      "name": "Hành tím",
+      "quantity": 2,
+      "unit": "cu",
+      "preparation": "Bóc vỏ, băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1.5,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-mam",
+      "name": "Nước mắm",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Sơ chế nguyên liệu: Mướp hương gọt vỏ, rửa sạch và thái vát miếng vừa ăn; đánh tan 2 quả trứng gà trong chén với 0.5 muỗng cà phê hạt nêm.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Phi hành và xào mướp: Làm nóng 1.5 muỗng canh dầu ăn ở lửa vừa, phi thơm hành tím băm 1 phút rồi cho mướp vào đảo ở lửa lớn khoảng 2–3 phút đến khi mướp vừa mềm ra nước ngọt.",
+      "duration_minutes": 4
+    },
+    {
+      "step": 3,
+      "instruction": "Đổ trứng và hoàn thiện: Nêm 1 muỗng canh nước mắm và 0.5 muỗng cà phê hạt nêm còn lại, rót đều trứng đã đánh vào chảo đảo nhẹ tay thêm 1–2 phút cho trứng chín tơi quyện cùng mướp, tắt bếp rắc tiêu.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/muop-huong-xao-trung.jpg",
+      "alt": "Đĩa mướp hương xào trứng mềm ngọt",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:2013_Phat_Buap.jpg",
+    "note": "Công thức gia đình phổ biến. Dinh dưỡng ước tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: Takeaway (CC BY-SA 3.0), https://commons.wikimedia.org/wiki/File:2013_Phat_Buap.jpg"
+  }
+}

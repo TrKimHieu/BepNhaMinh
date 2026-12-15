@@ -1,0 +1,106 @@
+{
+  "id": "cai-thia-xao-toi",
+  "name": "Cải thìa xào tỏi",
+  "regional_name": "Cải chíp xào tỏi (Miền Bắc)",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["thanh", "man", "thom"],
+    "dish_type": ["xao", "com_gia_dinh", "mon_nhanh"],
+    "diet": ["eat_clean", "it_duong"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 5 },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 89,
+    "protein_g": 2.3,
+    "carbs_g": 4.8,
+    "fat_g": 7.3,
+    "fiber_g": 1.4,
+    "sodium_mg": 427
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "cai-thia",
+      "name": "Cải thìa",
+      "quantity": 500,
+      "unit": "g",
+      "preparation": "Cắt gốc, tách bẹ rửa sạch, thái khúc vừa ăn 4–5cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 5,
+      "unit": "tep",
+      "preparation": "Bóc vỏ, đập dập rồi băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 2,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Sơ chế rau cải: Tách rời từng bẹ cải thìa, rửa sạch bùn đất ở phần gốc, thái khúc dài khoảng 4–5cm (để riêng phần cọng trắng và phần lá xanh) rồi để ráo.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Phi thơm tỏi: Làm nóng 2 muỗng canh dầu ăn trong chảo ở lửa vừa, cho tỏi băm vào phi khoảng 1 phút đến khi dậy mùi thơm.",
+      "duration_minutes": 1
+    },
+    {
+      "step": 3,
+      "instruction": "Xào cải thìa: Vặn lửa lớn, cho phần cọng cải vào đảo trước 1.5 phút rồi cho phần lá vào đảo thêm 1.5 phút, nêm 1 muỗng cà phê hạt nêm và 0.25 muỗng cà phê muối.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 4,
+      "instruction": "Hoàn thiện: Tắt bếp ngay khi lá cải vừa chín xanh, rắc chút tiêu xay và trút ra đĩa dùng nóng.",
+      "duration_minutes": 1
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cai-thia-xao-toi.jpg",
+      "alt": "Đĩa cải thìa xào tỏi xanh mềm với tỏi phi",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Bok_choy,_sauteed_-_Massachusetts.jpg",
+    "note": "Công thức gia đình phổ biến. Dinh dưỡng ước tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: Daderot (CC0), https://commons.wikimedia.org/wiki/File:Bok_choy,_sauteed_-_Massachusetts.jpg"
+  }
+}

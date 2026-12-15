@@ -1,0 +1,110 @@
+{
+  "id": "gia-do-xao-bong-he",
+  "name": "Giá đỗ xào bông hẹ",
+  "regional_name": "Giá xào hẹ (Miền Nam)",
+  "region": ["trung", "nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["thanh", "ngot", "thom"],
+    "dish_type": ["xao", "com_gia_dinh", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "it_duong"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 4 },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 94,
+    "protein_g": 4.5,
+    "carbs_g": 8.4,
+    "fat_g": 5.7,
+    "fiber_g": 2.5,
+    "sodium_mg": 432
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "gia-do",
+      "name": "Giá đỗ",
+      "quantity": 350,
+      "unit": "g",
+      "preparation": "Rửa nhẹ tay nhiều lần nước cho sạch vỏ đỗ, để thật ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bong-he",
+      "name": "Bông hẹ",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "Nhặt bỏ phần gốc già, rửa sạch, thái khúc 4–5cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "Bóc vỏ, băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1.5,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Sơ chế nguyên liệu: Giá đỗ rửa sạch để thật ráo nước để khi xào không bị chảy nước; bông hẹ bỏ gốc già rồi thái khúc dài 4–5cm.",
+      "duration_minutes": 6
+    },
+    {
+      "step": 2,
+      "instruction": "Phi thơm tỏi và xào hẹ: Đun nóng 1.5 muỗng canh dầu ăn ở lửa vừa, phi thơm tỏi băm trong 1 phút, sau đó bật lửa lớn cho bông hẹ vào đảo nhanh 1 phút.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Xào giá đỗ và hoàn thiện: Trút giá đỗ vào đảo nhanh tay trên lửa lớn 1.5 phút, nêm 1 muỗng canh nước tương và 1 muỗng cà phê hạt nêm, trộn đều rồi tắt bếp ngay, rắc tiêu và trút ra tô.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/gia-do-xao-bong-he.jpg",
+      "alt": "Tô giá đỗ xào bông hẹ giòn ngọt",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://www.flickr.com/photos/82401372@N00/3921114211",
+    "note": "Công thức gia đình phổ biến. Dinh dưỡng ước tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: danpeng1 (CC BY 2.0), https://www.flickr.com/photos/82401372@N00/3921114211"
+  },
+  "notes": "Xào nhanh ở lửa lớn để giá đỗ giữ được độ giòn, không bị ra nhiều nước."
+}
