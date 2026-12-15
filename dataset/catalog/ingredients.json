@@ -488,5 +488,40 @@
     "aliases": ["Nấm linh chi trắng", "Nấm linh chi nâu", "Nấm hải sản"],
     "default_unit": "g",
     "category": "nam"
+  },
+  {
+    "ingredient_id": "bap-my",
+    "name_canonical": "Bắp Mỹ",
+    "aliases": ["Ngô ngọt", "Bắp ngọt"],
+    "default_unit": "g",
+    "category": "hat"
+  },
+  {
+    "ingredient_id": "bi-dao",
+    "name_canonical": "Bí đao",
+    "aliases": ["Bí xanh"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "la-bi",
+    "name_canonical": "Lá bí",
+    "aliases": ["Ngọn bí", "Rau bí"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "mang-kho",
+    "name_canonical": "Măng khô",
+    "aliases": ["Măng lưỡi lợn", "Măng xé khô"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "nam-kim-cham",
+    "name_canonical": "Nấm kim châm",
+    "aliases": ["Nấm enoki"],
+    "default_unit": "g",
+    "category": "nam"
   }
 ]
