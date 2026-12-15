@@ -523,5 +523,40 @@
     "aliases": ["Nấm enoki"],
     "default_unit": "g",
     "category": "nam"
+  },
+  {
+    "ingredient_id": "bap-cai-tim",
+    "name_canonical": "Bắp cải tím",
+    "aliases": ["Cải bắp tím"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "bap-cai-trang",
+    "name_canonical": "Bắp cải trắng",
+    "aliases": ["Bắp cải", "Cải bắp"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "bi-ngoi",
+    "name_canonical": "Bí ngòi",
+    "aliases": ["Bí ngòi xanh", "Bí ngòi vàng"],
+    "default_unit": "qua",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "cai-bo-xoi",
+    "name_canonical": "Cải bó xôi",
+    "aliases": ["Rau chân vịt", "Rau bina"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "ot-chuong-do",
+    "name_canonical": "Ớt chuông đỏ",
+    "aliases": ["Ớt Đà Lạt đỏ"],
+    "default_unit": "g",
+    "category": "rau_cu"
   }
 ]
