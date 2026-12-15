@@ -453,5 +453,40 @@
     "aliases": ["Ớt Đà Lạt xanh"],
     "default_unit": "g",
     "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "dau-nanh-nhat",
+    "name_canonical": "Đậu nành Nhật",
+    "aliases": ["Đậu edamame", "Đậu nành lông"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "me-trang",
+    "name_canonical": "Mè trắng",
+    "aliases": ["Vừng trắng", "Mè trắng rang"],
+    "default_unit": "muong_canh",
+    "category": "hat"
+  },
+  {
+    "ingredient_id": "nam-bao-ngu",
+    "name_canonical": "Nấm bào ngư",
+    "aliases": ["Nấm sò"],
+    "default_unit": "g",
+    "category": "nam"
+  },
+  {
+    "ingredient_id": "nam-dui-ga",
+    "name_canonical": "Nấm đùi gà",
+    "aliases": ["Nấm bào ngư Nhật"],
+    "default_unit": "g",
+    "category": "nam"
+  },
+  {
+    "ingredient_id": "nam-linh-chi",
+    "name_canonical": "Nấm linh chi",
+    "aliases": ["Nấm linh chi trắng", "Nấm linh chi nâu", "Nấm hải sản"],
+    "default_unit": "g",
+    "category": "nam"
   }
 ]
