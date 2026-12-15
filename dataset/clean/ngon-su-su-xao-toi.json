@@ -1,0 +1,92 @@
+{
+  "id": "ngon-su-su-xao-toi",
+  "name": "Ngọn su su xào tỏi",
+  "regional_name": "Đọt su xào tỏi (Miền Nam)",
+  "region": ["bac"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "man", "thom"],
+    "dish_type": ["xao", "com_gia_dinh", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 15, "cook_minutes": 5 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 96,
+    "protein_g": 3.4,
+    "carbs_g": 6.2,
+    "fat_g": 7.1,
+    "fiber_g": 2.9,
+    "sodium_mg": 390
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ngon-su-su",
+      "name": "Ngọn su su",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "tước bỏ xơ vỏ ở cọng, bỏ tua cuốn già, rửa sạch",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 5,
+      "unit": "tep",
+      "preparation": "đập dập",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Tước sạch lớp xơ ngoài của ngọn su su rồi bẻ khúc 5-6 cm, vò nhẹ phần lá cho mềm rồi rửa sạch, để ráo.",
+      "duration_minutes": 12
+    },
+    {
+      "step": 2,
+      "instruction": "Đun nóng dầu ăn trên lửa lớn, cho tỏi đập dập vào phi thơm.",
+      "duration_minutes": 1
+    },
+    {
+      "step": 3,
+      "instruction": "Cho ngọn su su vào đảo nhanh tay trong 3 phút, nêm muối và hạt nêm rồi xào thêm 1 phút đến khi rau chín giòn bóng mượt.",
+      "duration_minutes": 4
+    }
+  ],
+  "images": [
+    {
+      "path": "images/ngon-su-su-xao-toi.jpg",
+      "alt": "Đĩa ngọn su su xanh mướt xào tỏi đập dập",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Stir_fried_chayote_shoots_in_Taiwan.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Stir fried chayote shoots in Taiwan.jpg — LWYang, giấy phép CC BY 2.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Cần tước kỹ phần xơ ở thân để ngọn su su xào xong ăn giòn ngọt không bị dai."
+}

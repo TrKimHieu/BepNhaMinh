@@ -1,0 +1,76 @@
+{
+  "id": "mang-tay-luoc",
+  "name": "Măng tây luộc",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "thanh"],
+    "dish_type": ["luoc", "mon_chay", "mon_thanh_dam"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 5, "cook_minutes": 4 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 28,
+    "protein_g": 2.9,
+    "carbs_g": 5.0,
+    "fat_g": 0.2,
+    "fiber_g": 2.6,
+    "sodium_mg": 230
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "mang-tay",
+      "name": "Măng tây",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "cắt bỏ phần gốc già cứng, rửa sạch",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 700,
+      "unit": "ml",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Bẻ bỏ đoạn gốc già của măng tây xanh, rửa sạch lớp vỏ gần gốc.",
+      "duration_minutes": 4
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước lọc pha chút muối ăn trong nồi đứng thành cao.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Dựng đứng bó măng tây cho phần thân ngập nước sôi trước 2 phút rồi hạ phần ngọn luộc thêm 1-2 phút cho chín đều mà ngọn không nát.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/mang-tay-luoc.jpg",
+      "alt": "Măng tây xanh dựng đứng luộc chín tới trong nồi nước sôi",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Steam-boiling_green_asparagus.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Steam-boiling green asparagus.jpg — W.carter, giấy phép CC0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Luộc đứng thân giúp phần gốc chín mềm cùng lúc với phần búp non ở trên."
+}

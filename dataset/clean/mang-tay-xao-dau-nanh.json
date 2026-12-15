@@ -1,0 +1,108 @@
+{
+  "id": "mang-tay-xao-dau-nanh",
+  "name": "Măng tây xào đậu nành Nhật",
+  "region": ["nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "man", "thom"],
+    "dish_type": ["xao", "mon_chay", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 6 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 146,
+    "protein_g": 8.4,
+    "carbs_g": 10.2,
+    "fat_g": 9.1,
+    "fiber_g": 4.4,
+    "sodium_mg": 380
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "mang-tay",
+      "name": "Măng tây",
+      "quantity": 180,
+      "unit": "g",
+      "preparation": "bỏ gốc già, cắt khúc xéo 3-4 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-nanh-nhat",
+      "name": "Đậu nành Nhật",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "tách lấy hạt đậu non, rửa sạch",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-hiem",
+      "name": "Ớt hiểm",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "bỏ hạt, thái lát",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "ngo-ri",
+      "name": "Ngò rí",
+      "quantity": 2,
+      "unit": "nhanh",
+      "preparation": "rửa sạch trang trí",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Hạt đậu nành Nhật chần sơ nước sôi 2 phút rồi vớt ra để ráo; măng tây cắt vát xéo.",
+      "duration_minutes": 6
+    },
+    {
+      "step": 2,
+      "instruction": "Phi thơm tỏi băm và ớt hiểm với dầu ăn trên lửa vừa.",
+      "duration_minutes": 1
+    },
+    {
+      "step": 3,
+      "instruction": "Cho măng tây và đậu nành Nhật vào đảo trên lửa lớn, nêm nước tương và xào nhanh 3 phút. Dọn ra đĩa, trang trí thêm vài lá ngò rí.",
+      "duration_minutes": 4
+    }
+  ],
+  "images": [
+    {
+      "path": "images/mang-tay-xao-dau-nanh.jpg",
+      "alt": "Đĩa măng tây cắt xéo xào đậu nành Nhật và ngò rí tươi xanh",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Asparagus_Stir_Fry_(49765791966).jpg",
+    "note": "Ảnh Wikimedia Commons: File:Asparagus Stir Fry (49765791966).jpg — spurekar, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Món xào giàu đạm thực vật, dễ kết hợp ăn kèm cơm trắng."
+}

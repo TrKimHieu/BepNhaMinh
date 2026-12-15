@@ -1,0 +1,85 @@
+{
+  "id": "bong-cai-trang-hap",
+  "name": "Bông cải trắng hấp ngò",
+  "regional_name": "Súp lơ trắng hấp (Miền Bắc)",
+  "region": ["bac", "trung"],
+  "meal_slots": ["mon_hap", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["hap", "mon_chay", "mon_thanh_dam"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 7, "cook_minutes": 8 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 44,
+    "protein_g": 2.9,
+    "carbs_g": 7.6,
+    "fat_g": 0.4,
+    "fiber_g": 3.0,
+    "sodium_mg": 230
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bong-cai-trang",
+      "name": "Bông cải trắng",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "tách miếng vừa ăn, rửa sạch",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ngo-ri",
+      "name": "Ngò rí",
+      "quantity": 3,
+      "unit": "nhanh",
+      "preparation": "rửa sạch, thái nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-me",
+      "name": "Dầu mè",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Bông cải trắng tách nhánh đều nhau, ngâm nước muối loãng 5 phút rồi vớt ra để ráo.",
+      "duration_minutes": 6
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước trong nồi hấp, xếp bông cải lên xửng, rắc nhẹ muối ăn và hấp lửa vừa 6-7 phút đến khi chín mềm giòn.",
+      "duration_minutes": 7
+    },
+    {
+      "step": 3,
+      "instruction": "Gắp ra đĩa, rưới thêm vài giọt dầu mè nếu thích và rắc ngò rí băm nhỏ lên trên.",
+      "duration_minutes": 1
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bong-cai-trang-hap.jpg",
+      "alt": "Đĩa bông cải trắng hấp chín mềm rắc ngò rí thơm",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Steamed_cauliflower_with_green_sauce_-_Coliflor_al_vapor_con_salsa_verde_(5398414094).jpg",
+    "note": "Ảnh Wikimedia Commons: File:Steamed cauliflower with green sauce (5398414094).jpg — Lablascovegmenu from London, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Canh thời gian vừa đủ để bông cải trắng không bị bở nát."
+}

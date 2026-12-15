@@ -1,0 +1,100 @@
+{
+  "id": "kho-qua-xao-nam",
+  "name": "Khổ qua xào nấm",
+  "regional_name": "Mướp đắng xào nấm (Miền Bắc)",
+  "region": ["trung", "nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["dang", "man", "thanh", "thom"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 12, "cook_minutes": 7 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 105,
+    "protein_g": 3.4,
+    "carbs_g": 9.1,
+    "fat_g": 7.2,
+    "fiber_g": 4.2,
+    "sodium_mg": 400
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "kho-qua",
+      "name": "Khổ qua",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "bổ đôi, nạo bỏ ruột, thái lát mỏng vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nam-linh-chi",
+      "name": "Nấm linh chi",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "cắt gốc, tách sợi, rửa sạch",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Khổ qua cạo sạch màng trắng bên trong để bớt đắng, thái lát mỏng rồi ngâm nước muối loãng 5 phút, vớt ra để ráo.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Phi thơm tỏi băm với dầu ăn trên lửa lớn, cho nấm linh chi vào xào săn khoảng 2 phút.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Cho khổ qua vào đảo đều trên lửa lớn, nêm nước tương và hạt nêm rồi xào thêm 3 phút đến khi khổ qua chín xanh giòn.",
+      "duration_minutes": 4
+    }
+  ],
+  "images": [
+    {
+      "path": "images/kho-qua-xao-nam.jpg",
+      "alt": "Tô khổ qua thái lát xanh xào cùng nấm linh chi nâu",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Spicy_stir-fried_bitter_gourd_and_mushrooms_(3781575600).jpg",
+    "note": "Ảnh Wikimedia Commons: File:Spicy stir-fried bitter gourd and mushrooms (3781575600).jpg — pelican from Tokyo, Japan, giấy phép CC BY-SA 2.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Nếu thích ít đắng, có thể chần khổ qua qua nước sôi 30 giây trước khi xào."
+}

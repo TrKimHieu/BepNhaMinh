@@ -1,0 +1,84 @@
+{
+  "id": "dau-bap-luoc",
+  "name": "Đậu bắp luộc",
+  "region": ["nam"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "thanh"],
+    "dish_type": ["luoc", "mon_chay", "mon_thanh_dam"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 5, "cook_minutes": 4 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 49,
+    "protein_g": 2.9,
+    "carbs_g": 11.1,
+    "fat_g": 0.3,
+    "fiber_g": 4.8,
+    "sodium_mg": 210
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "dau-bap",
+      "name": "Đậu bắp",
+      "quantity": 18,
+      "unit": "qua",
+      "preparation": "rửa nhẹ tay cho sạch lớp lông tơ, giữ nguyên cuống",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 700,
+      "unit": "ml",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": true,
+      "note": "nhỏ vào nồi nước luộc để đậu bắp xanh bóng"
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Chọn trái đậu bắp non vừa, rửa sạch nhẹ nhàng và để nguyên cuống để khi luộc không bị nước thấm vào gây nhớt.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước lọc cùng muối ăn và vài giọt dầu ăn.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Cho đậu bắp vào luộc nhanh 3 phút đến khi vừa chín xanh tới, vớt ra ngâm nước nguội 30 giây rồi xếp ra đĩa.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/dau-bap-luoc.jpg",
+      "alt": "Đậu bắp nguyên trái luộc chín xanh tươi trong nồi",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:BOILED_OR_STEAMED_OKRA_FROM_GARDEN_TO_TABLE.jpg",
+    "note": "Ảnh Wikimedia Commons: File:BOILED OR STEAMED OKRA FROM GARDEN TO TABLE.jpg — Elmer Centeno Guevarra, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Thường chấm chao trắng hoặc nước tương tỏi ớt trong mâm cơm miền Nam."
+}

@@ -1,0 +1,101 @@
+{
+  "id": "cai-thia-xao-nam-dui-ga",
+  "name": "Cải thìa xào nấm đùi gà",
+  "regional_name": "Cải chíp xào nấm đùi gà (Miền Bắc)",
+  "region": ["nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 6 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 108,
+    "protein_g": 4.2,
+    "carbs_g": 8.4,
+    "fat_g": 7.2,
+    "fiber_g": 2.8,
+    "sodium_mg": 430
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "cai-thia",
+      "name": "Cải thìa",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "rửa sạch từng bẹ, tách đôi hoặc để nguyên cây nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nam-dui-ga",
+      "name": "Nấm đùi gà",
+      "quantity": 120,
+      "unit": "g",
+      "preparation": "rửa sạch, thái lát mỏng theo chiều dọc",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "gung-tuoi",
+      "name": "Gừng tươi",
+      "quantity": 5,
+      "unit": "g",
+      "preparation": "gọt vỏ, thái lát mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-hao",
+      "name": "Dầu hào",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false,
+      "note": "dùng dầu hào chay nếu ăn thuần chay"
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Cải thìa rửa sạch, để ráo; nấm đùi gà thái lát mỏng, gừng thái lát.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Làm nóng dầu ăn, phi thơm gừng thái lát rồi cho nấm đùi gà vào xào săn khoảng 2 phút.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Cho cải thìa vào đảo nhanh tay trên lửa lớn, nêm dầu hào và hạt nêm rồi xào thêm 2-3 phút đến khi cải xanh bóng vừa chín tới.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cai-thia-xao-nam-dui-ga.jpg",
+      "alt": "Đĩa cải thìa xanh bóng xào cùng nấm đùi gà thái lát và gừng",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Bok_choy,_trumpet_mushroom,_and_a_little_ginger_-_Massachusetts.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Bok choy, trumpet mushroom, and a little ginger - Massachusetts.jpg — Daderot, giấy phép CC0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Xào lửa lớn giúp cải thìa giữ màu xanh mướt và không bị ra nước."
+}
