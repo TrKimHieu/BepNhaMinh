@@ -1,0 +1,77 @@
+{
+  "id": "bap-my-luoc",
+  "name": "Bắp Mỹ luộc",
+  "regional_name": "Ngô ngọt luộc (Miền Bắc)",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "thanh"],
+    "dish_type": ["luoc", "mon_chay", "mon_phu"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 5, "cook_minutes": 15 },
+  "servings": 3,
+  "nutrition_per_serving": {
+    "calories_kcal": 129,
+    "protein_g": 4.9,
+    "carbs_g": 28.5,
+    "fat_g": 2.0,
+    "fiber_g": 3.0,
+    "sodium_mg": 140
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bap-my",
+      "name": "Bắp Mỹ",
+      "quantity": 450,
+      "unit": "g",
+      "preparation": "bóc vỏ, nhặt sạch râu bắp và rửa sơ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 1200,
+      "unit": "ml",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Bóc lớp vỏ ngoài của bắp Mỹ, nhặt sạch râu bắp và giữ lại vài lá non lót đáy nồi để dậy mùi thơm.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 2,
+      "instruction": "Xếp bắp vào nồi, đổ nước ngập mặt bắp cùng muối ăn và đun sôi trên lửa lớn.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 3,
+      "instruction": "Hạ lửa vừa luộc thêm khoảng 10 phút đến khi hạt bắp căng mọng chín mềm ngọt, vớt ra rổ để ráo.",
+      "duration_minutes": 10
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bap-my-luoc.jpg",
+      "alt": "Những trái bắp Mỹ vàng ươm căng hạt đã luộc chín",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Boiled_sweet_corn_on_the_cob_in_Indonesia.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Boiled sweet corn on the cob in Indonesia.jpg — Undeka 11, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Không nên luộc quá lâu khiến hạt bắp bị teo và mất độ giòn ngọt."
+}

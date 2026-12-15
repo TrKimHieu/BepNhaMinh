@@ -1,0 +1,116 @@
+{
+  "id": "ca-tim-xao-toi",
+  "name": "Cà tím xào tỏi hành lá",
+  "regional_name": "Cà tím xào tỏi ớt",
+  "region": ["bac", "trung"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["man", "dam_da", "thom"],
+    "dish_type": ["xao", "com_gia_dinh", "mon_chay"],
+    "diet": ["chay", "thuan_chay", "it_duong"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 8 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 136,
+    "protein_g": 2.4,
+    "carbs_g": 14.8,
+    "fat_g": 7.7,
+    "fiber_g": 4.9,
+    "sodium_mg": 470
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ca-tim",
+      "name": "Cà tím",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "rửa sạch, cắt miếng xéo vừa ăn, ngâm nước muối loãng chống thâm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 5,
+      "unit": "tep",
+      "preparation": "băm nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 2,
+      "unit": "nhanh",
+      "preparation": "rửa sạch, thái nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-hiem",
+      "name": "Ớt hiểm",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "băm nhỏ",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1.5,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-nang",
+      "name": "Bột năng",
+      "quantity": 0.5,
+      "unit": "muong_canh",
+      "preparation": "hòa tan với 2 muỗng canh nước lọc",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Cà tím cắt vát rồi ngâm nước muối loãng 5 phút, vớt ra thấm khô để không bị bắn dầu và không thâm đen.",
+      "duration_minutes": 6
+    },
+    {
+      "step": 2,
+      "instruction": "Áp chảo cà tím với dầu ăn trên lửa lớn cho cạnh cà hơi xém mềm, giữ được màu tím tươi.",
+      "duration_minutes": 4
+    },
+    {
+      "step": 3,
+      "instruction": "Cho tỏi băm, ớt băm vào đảo thơm cùng nước tương và đường, rưới nước bột năng pha loãng đảo cho xốt sánh bám đều lên cà tím, rắc hành lá tắt bếp.",
+      "duration_minutes": 4
+    }
+  ],
+  "images": [
+    {
+      "path": "images/ca-tim-xao-toi.jpg",
+      "alt": "Đĩa cà tím vỏ tím óng ánh xào xốt tỏi rắc hành lá thái nhỏ",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:DalianClubHouse_StirFriedEggplantWithGarlicSauce_(50146119442).jpg",
+    "note": "Ảnh Wikimedia Commons: File:DalianClubHouse StirFriedEggplantWithGarlicSauce (50146119442).jpg — Jose Nicdao, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Xào nhanh ở nhiệt độ cao để lớp vỏ tím không bị thâm sỉn."
+}

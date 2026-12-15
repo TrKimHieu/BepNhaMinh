@@ -1,0 +1,78 @@
+{
+  "id": "bap-my-hat-hap",
+  "name": "Bắp Mỹ tách hạt hấp",
+  "regional_name": "Ngô ngọt tách hạt hấp (Miền Bắc)",
+  "region": ["nam"],
+  "meal_slots": ["mon_hap", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["hap", "mon_chay", "mon_phu"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 10 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 129,
+    "protein_g": 4.9,
+    "carbs_g": 28.5,
+    "fat_g": 2.0,
+    "fiber_g": 3.0,
+    "sodium_mg": 150
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bap-my",
+      "name": "Bắp Mỹ",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "tách lấy hạt, rửa sạch để ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 500,
+      "unit": "ml",
+      "is_optional": false,
+      "note": "nước dùng để hấp"
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Tách hạt bắp Mỹ ra khỏi lõi, rửa nhẹ qua nước lạnh rồi để ráo.",
+      "duration_minutes": 6
+    },
+    {
+      "step": 2,
+      "instruction": "Trộn nhẹ hạt bắp với chút muối ăn cho vị ngọt đậm đà hơn.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Đun sôi nước trong nồi hấp, rải đều hạt bắp lên xửng và hấp lửa vừa khoảng 8-10 phút đến khi hạt bắp chín bóng căng mẩy.",
+      "duration_minutes": 10
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bap-my-hat-hap.jpg",
+      "alt": "Nồi hạt bắp Mỹ vàng tươi hấp chín đều căng mẩy",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Pot_of_Steamed_Sweet_Corn_Kernels_at_Davao_City.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Pot of Steamed Sweet Corn Kernels at Davao City.jpg — PAULIX04, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Hạt bắp hấp giữ trọn độ ngọt và dễ ăn cho trẻ nhỏ hoặc người lớn tuổi."
+}

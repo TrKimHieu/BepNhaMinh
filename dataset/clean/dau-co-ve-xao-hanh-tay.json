@@ -1,0 +1,109 @@
+{
+  "id": "dau-co-ve-xao-hanh-tay",
+  "name": "Đậu cô ve xào hành tây",
+  "regional_name": "Đậu que xào hành tây",
+  "region": ["trung", "nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "man", "dam_da", "thom"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 8 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 152,
+    "protein_g": 4.1,
+    "carbs_g": 15.8,
+    "fat_g": 8.6,
+    "fiber_g": 4.9,
+    "sodium_mg": 460
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "dau-co-ve",
+      "name": "Đậu cô ve",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "tước xơ hai bên, rửa sạch để ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tay",
+      "name": "Hành tây",
+      "quantity": 1,
+      "unit": "cu",
+      "preparation": "bóc vỏ, thái múi mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "me-trang",
+      "name": "Mè trắng",
+      "quantity": 0.5,
+      "unit": "muong_canh",
+      "preparation": "rang thơm",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-hao",
+      "name": "Dầu hào",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false,
+      "note": "dùng dầu hào chay nếu ăn thuần chay"
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Tước xơ đậu cô ve, để nguyên trái hoặc cắt đôi; hành tây thái múi mỏng.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Làm nóng dầu ăn, cho hành tây và tỏi vào đảo đến khi hành tây hơi xém vàng cạnh và dậy mùi ngọt thơm.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 3,
+      "instruction": "Cho đậu cô ve vào xào trên lửa lớn, nêm nước tương và dầu hào rồi đảo đều thêm 4 phút cho đậu chín mềm giòn, rắc mè trắng rang rồi tắt bếp.",
+      "duration_minutes": 5
+    }
+  ],
+  "images": [
+    {
+      "path": "images/dau-co-ve-xao-hanh-tay.jpg",
+      "alt": "Đậu cô ve xanh xào hành tây vàng nâu bóng dầu hào và mè trắng",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Saut%C3%A9ed_Green_Beans_with_Onions.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Liat Portal for Foodie Disorder - Sautéed Green Beans with Onions.jpg — HaJunkiyada, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Phi hành tây hơi ngả vàng caramen trước giúp tạo vị ngọt đậm cho đậu cô ve."
+}

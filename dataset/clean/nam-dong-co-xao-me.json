@@ -1,0 +1,107 @@
+{
+  "id": "nam-dong-co-xao-me",
+  "name": "Nấm đông cô xào mè",
+  "regional_name": "Nấm hương xào vừng (Miền Bắc)",
+  "region": ["bac", "trung"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["man", "ngot", "thom", "dam_da"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 15, "cook_minutes": 7 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 148,
+    "protein_g": 4.1,
+    "carbs_g": 11.4,
+    "fat_g": 10.6,
+    "fiber_g": 3.4,
+    "sodium_mg": 420
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "nam-dong-co",
+      "name": "Nấm đông cô",
+      "quantity": 220,
+      "unit": "g",
+      "preparation": "rửa sạch, cắt bỏ chân cứng, thái lát dày 0.5 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "me-trang",
+      "name": "Mè trắng",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "rang chín vàng thơm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-me",
+      "name": "Dầu mè",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Nấm đông cô tươi cắt bỏ gốc, rửa sạch thấm khô rồi thái lát vừa ăn. Nếu dùng nấm khô thì ngâm nở mềm trước 20 phút và vắt ráo.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 2,
+      "instruction": "Phi thơm tỏi với dầu ăn, cho nấm đông cô vào xào lửa lớn khoảng 3-4 phút đến khi nấm săn lại.",
+      "duration_minutes": 4
+    },
+    {
+      "step": 3,
+      "instruction": "Nêm nước tương, đường cát trắng và dầu mè đảo đều thêm 2 phút cho thấm gia vị, tắt bếp rồi rắc mè trắng rang thơm.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/nam-dong-co-xao-me.jpg",
+      "alt": "Đĩa nấm đông cô thái lát xào xì dầu rắc mè trắng rang trên nền trắng",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Pyogobokkeum.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Pyogobokkeum.jpg — Hyeon-Jeong Suk, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Món xào chay thơm đậm mùi nấm và mè rang, rất đưa cơm."
+}

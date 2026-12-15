@@ -1,0 +1,78 @@
+{
+  "id": "la-bi-hap",
+  "name": "Lá bí hấp",
+  "regional_name": "Ngọn bí hấp (Miền Bắc)",
+  "region": ["bac", "trung"],
+  "meal_slots": ["mon_hap", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh"],
+    "dish_type": ["hap", "mon_chay", "mon_thanh_dam"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 6 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 24,
+    "protein_g": 3.1,
+    "carbs_g": 3.4,
+    "fat_g": 0.4,
+    "fiber_g": 2.4,
+    "sodium_mg": 180
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "la-bi",
+      "name": "Lá bí",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "tước sạch lớp lông tơ trên cuống và gân lá, rửa sạch",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 500,
+      "unit": "ml",
+      "is_optional": false,
+      "note": "dùng để hấp"
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Nhặt bỏ phần cuống già và tước sạch lớp tơ xơ dọc theo sống lá bí, vò thật nhẹ rồi rửa sạch và để ráo.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước trong nồi hấp, xếp lá bí thành từng lớp tơi trên xửng hấp để hơi nước tỏa đều.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 3,
+      "instruction": "Đậy nắp hấp khoảng 4-5 phút đến khi lá bí chín mềm nhưng vẫn giữ màu xanh tươi, gắp ra đĩa thưởng thức cùng nước tương tỏi ớt hoặc kho quẹt.",
+      "duration_minutes": 5
+    }
+  ],
+  "images": [
+    {
+      "path": "images/la-bi-hap.jpg",
+      "alt": "Lá bí tước sạch xơ xếp gọn trong xửng hấp chín mềm xanh tươi",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Steaming_pumpkin_leaves.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Steaming pumpkin leaves.jpg — 백합이, giấy phép CC BY 4.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Hấp giúp lá bí giữ vị ngọt tự nhiên, thích hợp cuốn ăn kèm hoặc chấm mắm tỏi."
+}

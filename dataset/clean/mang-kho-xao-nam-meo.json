@@ -1,0 +1,116 @@
+{
+  "id": "mang-kho-xao-nam-meo",
+  "name": "Măng khô xào nấm mèo ớt chuông",
+  "regional_name": "Măng xé xào mộc nhĩ (Miền Bắc)",
+  "region": ["bac"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["man", "ngot", "thom"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "it_duong"]
+  },
+  "difficulty": "trung_binh",
+  "time": { "prep_minutes": 20, "cook_minutes": 10 },
+  "servings": 3,
+  "nutrition_per_serving": {
+    "calories_kcal": 98,
+    "protein_g": 2.9,
+    "carbs_g": 10.6,
+    "fat_g": 5.1,
+    "fiber_g": 4.5,
+    "sodium_mg": 410
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "mang-kho",
+      "name": "Măng khô",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "ngâm nở mềm, luộc kỹ 2 lần nước rồi xé sợi",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nam-meo",
+      "name": "Nấm mèo",
+      "quantity": 25,
+      "unit": "g",
+      "preparation": "ngâm nở, cắt chân, thái sợi",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nam-dong-co",
+      "name": "Nấm đông cô",
+      "quantity": 50,
+      "unit": "g",
+      "preparation": "ngâm nở mềm, thái lát",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-chuong-xanh",
+      "name": "Ớt chuông xanh",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "bỏ hạt, thái sợi dài",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1.5,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Măng khô ngâm nước qua đêm rồi luộc kỹ và rửa lại nhiều lần cho hết vị hăng, xé sợi vừa ăn. Nấm mèo và nấm đông cô ngâm nở, thái sợi.",
+      "duration_minutes": 15
+    },
+    {
+      "step": 2,
+      "instruction": "Phi thơm tỏi băm với dầu ăn, cho măng xé, nấm mèo và nấm đông cô vào xào săn khoảng 5 phút, nêm nước tương và hạt nêm cho ngấm.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 3,
+      "instruction": "Cho ớt chuông xanh thái sợi vào đảo nhanh trên lửa lớn thêm 3 phút cho ớt chín giòn, tắt bếp.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/mang-kho-xao-nam-meo.jpg",
+      "alt": "Đĩa măng khô xé sợi xào cùng nấm mèo, nấm đông cô và ớt chuông xanh",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:6%E6%9C%8823%E6%97%A5_%E9%9D%92%E6%A4%92%E7%AD%8D%E4%B9%BE%E7%82%92%E6%9C%A8%E8%80%B3%E9%A6%99%E8%8F%87.jpg",
+    "note": "Ảnh Wikimedia Commons: File:6月23日 青椒筍乾炒木耳香菇.jpg — Singzy, giấy phép CC BY 2.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Măng khô giòn sần sật kết hợp nấm mèo và ớt chuông xanh rất hài hòa."
+}

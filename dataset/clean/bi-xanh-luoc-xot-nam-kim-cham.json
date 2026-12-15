@@ -1,0 +1,107 @@
+{
+  "id": "bi-xanh-luoc-xot-nam-kim-cham",
+  "name": "Bí đao luộc xốt nấm kim châm",
+  "regional_name": "Bí xanh luộc xốt nấm kim châm",
+  "region": ["bac"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["thanh", "ngot", "man"],
+    "dish_type": ["luoc", "mon_chay", "mon_thanh_dam"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 10 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 64,
+    "protein_g": 2.4,
+    "carbs_g": 11.4,
+    "fat_g": 1.3,
+    "fiber_g": 2.8,
+    "sodium_mg": 380
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bi-dao",
+      "name": "Bí đao",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "gọt vỏ, bỏ ruột, cắt miếng vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nam-kim-cham",
+      "name": "Nấm kim châm",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "cắt gốc, rửa sạch, cắt khúc 2-3 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 250,
+      "unit": "ml",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-nang",
+      "name": "Bột năng",
+      "quantity": 0.5,
+      "unit": "muong_canh",
+      "preparation": "hòa với 2 muỗng canh nước lọc",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-me",
+      "name": "Dầu mè",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Bí đao gọt vỏ xanh bên ngoài, bỏ phần ruột hạt rồi cắt miếng vừa ăn; luộc sơ với nước lọc khoảng 5 phút cho bí chín tới trong màu xanh dịu.",
+      "duration_minutes": 6
+    },
+    {
+      "step": 2,
+      "instruction": "Dùng phần nước luộc bí đao (khoảng 200 ml), nêm nước tương và hạt nêm rồi cho nấm kim châm cắt khúc vào đun sôi 2 phút.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 3,
+      "instruction": "Rưới từ từ nước bột năng vào khuấy cho nước xốt sánh nhẹ, thêm chút dầu mè rồi xếp bí ra bát, chan xốt nấm kim châm lên trên.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bi-xanh-luoc-xot-nam-kim-cham.jpg",
+      "alt": "Bát bí đao luộc xanh mướt chan xốt nấm kim châm sánh nhẹ",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Boiled_Kaga_giant_cucumber_with_enoki_mushroom_thick_sauce_(7472292060).jpg",
+    "note": "Ảnh Wikimedia Commons: File:Boiled Kaga giant cucumber with enoki mushroom thick sauce (7472292060).jpg — pelican from Tokyo, Japan, giấy phép CC BY-SA 2.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Nước xốt thanh nhẹ giúp miếng bí đao luộc thêm đậm vị mà vẫn rất mát."
+}
