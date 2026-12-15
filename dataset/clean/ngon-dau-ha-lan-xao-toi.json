@@ -1,0 +1,95 @@
+{
+  "id": "ngon-dau-ha-lan-xao-toi",
+  "name": "Ngọn đậu Hà Lan xào tỏi",
+  "regional_name": "Đọt đậu Hà Lan xào tỏi",
+  "region": ["bac", "trung"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["xao", "com_gia_dinh", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": {
+    "prep_minutes": 8,
+    "cook_minutes": 4
+  },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 102,
+    "protein_g": 4.1,
+    "carbs_g": 6.4,
+    "fat_g": 7.1,
+    "fiber_g": 3.0,
+    "sodium_mg": 360
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ngon-dau-ha-lan",
+      "name": "Ngọn đậu Hà Lan",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "nhặt bỏ cọng già, rửa sạch và để thật ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 5,
+      "unit": "tep",
+      "preparation": "thái lát mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Ngọn đậu Hà Lan nhặt lấy phần đọt non, rửa nhẹ tránh dập nát rồi vẩy ráo nước. Tỏi thái lát mỏng.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 2,
+      "instruction": "Đun nóng dầu ăn trên lửa lớn, phi tỏi thái lát đến khi dậy mùi thơm.",
+      "duration_minutes": 1
+    },
+    {
+      "step": 3,
+      "instruction": "Cho ngọn đậu Hà Lan vào đảo nhanh tay khoảng 2 phút, nêm muối và hạt nêm rồi trút ngay ra đĩa để rau giữ màu xanh bóng.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/ngon-dau-ha-lan-xao-toi.jpg",
+      "alt": "Đĩa ngọn đậu Hà Lan xào tỏi thái lát xanh bóng trên đĩa trắng",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Snow_pea_stems,_stir_fried_-_Cambridge,_MA.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Snow pea stems, stir fried - Cambridge, MA.jpg — Daderot, giấy phép CC0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Ngọn đậu Hà Lan rất nhanh chín, chỉ xào nhanh trên lửa lớn để không bị nhũn."
+}

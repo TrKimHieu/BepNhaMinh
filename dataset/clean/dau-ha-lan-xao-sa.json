@@ -1,0 +1,119 @@
+{
+  "id": "dau-ha-lan-xao-sa",
+  "name": "Đậu Hà Lan xào sả",
+  "regional_name": "Đậu Hà Lan trái xào sả",
+  "region": ["trung", "nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "man", "thom", "dam_da"],
+    "dish_type": ["xao", "com_gia_dinh", "mon_chay"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": {
+    "prep_minutes": 10,
+    "cook_minutes": 6
+  },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 124,
+    "protein_g": 4.4,
+    "carbs_g": 11.4,
+    "fat_g": 7.1,
+    "fiber_g": 3.8,
+    "sodium_mg": 410
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "dau-ha-lan",
+      "name": "Đậu Hà Lan",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "tước xơ hai bên mép, rửa sạch để ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "sa-cay",
+      "name": "Sả cây",
+      "quantity": 2,
+      "unit": "nhanh",
+      "preparation": "bào khoanh mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tim",
+      "name": "Hành tím",
+      "quantity": 2,
+      "unit": "cu",
+      "preparation": "thái lát mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "la-que",
+      "name": "Lá quế",
+      "quantity": 10,
+      "unit": "g",
+      "preparation": "nhặt lá, rửa sạch",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "ngo-ri",
+      "name": "Ngò rí",
+      "quantity": 2,
+      "unit": "nhanh",
+      "preparation": "nhặt rễ, rửa sạch",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Tước bỏ đầu và hai đường chỉ xơ dọc trái đậu Hà Lan, rửa sạch để ráo. Sả thái khoanh mỏng, hành tím thái lát.",
+      "duration_minutes": 6
+    },
+    {
+      "step": 2,
+      "instruction": "Phi thơm hành tím và sả bào với dầu ăn đến khi dậy mùi thơm dịu.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Cho đậu Hà Lan vào đảo trên lửa lớn, nêm nước tương và hạt nêm. Xào khoảng 3 phút cho đậu chín giòn rồi cho lá quế và ngò rí vào đảo nhanh rồi tắt bếp.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/dau-ha-lan-xao-sa.jpg",
+      "alt": "Đậu Hà Lan trái xào sả khoanh, hành tím, lá quế và ngò rí trong chảo",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Stir_Fried_Snow_Peas.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Liat Portal for Foodie Disorder - Stir Fried Snow Peas.jpg — HaJunkiyada, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Chỉ cho lá quế và ngò rí vào lúc vừa tắt bếp để giữ trọn hương thơm."
+}

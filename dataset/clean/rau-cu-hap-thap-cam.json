@@ -1,0 +1,112 @@
+{
+  "id": "rau-cu-hap-thap-cam",
+  "name": "Rau củ hấp thập cẩm",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_hap", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh"],
+    "dish_type": ["hap", "mon_chay", "mon_thanh_dam"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": {
+    "prep_minutes": 10,
+    "cook_minutes": 8
+  },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 68,
+    "protein_g": 4.2,
+    "carbs_g": 13.8,
+    "fat_g": 0.4,
+    "fiber_g": 5.3,
+    "sodium_mg": 235
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bong-cai-xanh",
+      "name": "Bông cải xanh",
+      "quantity": 120,
+      "unit": "g",
+      "preparation": "tách miếng vừa ăn, rửa sạch",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bong-cai-trang",
+      "name": "Bông cải trắng",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "tách miếng vừa ăn, rửa sạch",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ca-rot",
+      "name": "Cà rốt",
+      "quantity": 80,
+      "unit": "g",
+      "preparation": "gọt vỏ, cắt miếng dày 1 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-co-ve",
+      "name": "Đậu cô ve",
+      "quantity": 80,
+      "unit": "g",
+      "preparation": "tước xơ, bẻ khúc",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-chuong-xanh",
+      "name": "Ớt chuông xanh",
+      "quantity": 50,
+      "unit": "g",
+      "preparation": "bỏ hạt, cắt múi vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 2,
+      "unit": "nhanh",
+      "preparation": "cắt khúc lấy phần đầu hành",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Sơ chế sạch bông cải xanh, bông cải trắng, cà rốt, đậu cô ve, ớt chuông xanh và hành lá; cắt miếng tương đồng kích thước.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước trong nồi hấp. Xếp cà rốt vào xửng hấp trước 3 phút vì lâu chín hơn.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 3,
+      "instruction": "Cho tiếp bông cải, đậu cô ve, ớt chuông và đầu hành vào rắc nhẹ muối, đậy nắp hấp thêm 4-5 phút đến khi rau củ chín tới giòn ngọt.",
+      "duration_minutes": 5
+    }
+  ],
+  "images": [
+    {
+      "path": "images/rau-cu-hap-thap-cam.jpg",
+      "alt": "Rau củ thập cẩm gồm bông cải xanh, súp lơ trắng, cà rốt, đậu cô ve và ớt chuông trong xửng hấp",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://www.flickr.com/photos/60417477@N00/3764259630",
+    "note": "Ảnh Flickr/Openverse: STEAMED — whologwhy, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Hấp theo thứ tự củ cứng trước, rau xanh sau giúp giữ được màu sắc tươi sáng và độ giòn."
+}

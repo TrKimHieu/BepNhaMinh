@@ -1,0 +1,117 @@
+{
+  "id": "khoai-tay-xao-ca-rot",
+  "name": "Khoai tây xào cà rốt ớt xanh",
+  "region": ["bac"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["man", "ngot", "cay", "thom"],
+    "dish_type": ["xao", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong"]
+  },
+  "difficulty": "de",
+  "time": {
+    "prep_minutes": 12,
+    "cook_minutes": 8
+  },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 210,
+    "protein_g": 3.8,
+    "carbs_g": 33.4,
+    "fat_g": 7.3,
+    "fiber_g": 4.7,
+    "sodium_mg": 420
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "khoai-tay",
+      "name": "Khoai tây",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "gọt vỏ, thái sợi, ngâm nước lạnh rửa bớt tinh bột",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ca-rot",
+      "name": "Cà rốt",
+      "quantity": 80,
+      "unit": "g",
+      "preparation": "gọt vỏ, thái sợi cùng cỡ khoai tây",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-chuong-xanh",
+      "name": "Ớt chuông xanh",
+      "quantity": 60,
+      "unit": "g",
+      "preparation": "bỏ hạt, thái sợi",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Khoai tây thái sợi xong ngâm nước sạch khoảng 5 phút rồi vớt ra để ráo nhằm giúp sợi khoai giòn và không bị dính chảo.",
+      "duration_minutes": 6
+    },
+    {
+      "step": 2,
+      "instruction": "Làm nóng dầu ăn, phi thơm tỏi băm rồi cho khoai tây và cà rốt vào đảo đều trên lửa lớn khoảng 4 phút.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 3,
+      "instruction": "Thêm ớt chuông xanh, nêm nước tương, muối ăn và tiêu xay rồi đảo thêm 2 phút cho rau củ chín giòn, tắt bếp.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/khoai-tay-xao-ca-rot.jpg",
+      "alt": "Khoai tây thái sợi xào cùng cà rốt và ớt xanh bóng dầu",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Tudou_Si.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Tudou_Si.jpg — Erated8, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Xả kỹ tinh bột bên ngoài sợi khoai tây giúp món xào ráo dầu, sợi khoai tơi và giòn ngon hơn."
+}

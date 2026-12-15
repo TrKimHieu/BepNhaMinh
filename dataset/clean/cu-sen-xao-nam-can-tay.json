@@ -1,0 +1,119 @@
+{
+  "id": "cu-sen-xao-nam-can-tay",
+  "name": "Củ sen xào nấm cần tây",
+  "region": ["trung", "nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["thanh", "man", "ngot", "thom"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": {
+    "prep_minutes": 15,
+    "cook_minutes": 7
+  },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 135,
+    "protein_g": 4.4,
+    "carbs_g": 15.2,
+    "fat_g": 7.1,
+    "fiber_g": 4.8,
+    "sodium_mg": 440
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "cu-sen",
+      "name": "Củ sen",
+      "quantity": 180,
+      "unit": "g",
+      "preparation": "gọt vỏ, thái lát mỏng, ngâm nước pha chút giấm hoặc chanh cho trắng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "can-tay",
+      "name": "Cần tây",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "rửa sạch, cắt khúc 4 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nam-meo",
+      "name": "Nấm mèo",
+      "quantity": 20,
+      "unit": "g",
+      "preparation": "ngâm nở mềm, rửa sạch, xé miếng vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nam-dong-co",
+      "name": "Nấm đông cô",
+      "quantity": 60,
+      "unit": "g",
+      "preparation": "rửa sạch, cắt lát",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 2,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-hao",
+      "name": "Dầu hào",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false,
+      "note": "dùng dầu hào chay cho món thuần chay"
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Củ sen thái lát mỏng, chần qua nước sôi 1 phút rồi xả nước lạnh để giữ độ giòn sần sật và không bị thâm.",
+      "duration_minutes": 4
+    },
+    {
+      "step": 2,
+      "instruction": "Làm nóng dầu ăn, phi thơm tỏi rồi cho nấm đông cô và nấm mèo vào xào thơm khoảng 2 phút.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Cho củ sen và cần tây vào đảo nhanh tay trên lửa lớn, nêm dầu hào và hạt nêm rồi xào thêm 2-3 phút, tắt bếp.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cu-sen-xao-nam-can-tay.jpg",
+      "alt": "Đĩa củ sen thái lát xào cùng nấm mèo, nấm đông cô và cần tây giòn ngon",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Lotus_root_dish,_Karlsfeld.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Lotus root dish, Karlsfeld.jpg — Gerda Arendt, giấy phép CC0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Chần củ sen trước giúp món xào giòn đều và không bị sượng."
+}
