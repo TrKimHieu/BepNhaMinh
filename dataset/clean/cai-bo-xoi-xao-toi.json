@@ -1,0 +1,92 @@
+{
+  "id": "cai-bo-xoi-xao-toi",
+  "name": "Cải bó xôi xào tỏi",
+  "regional_name": "Rau chân vịt xào tỏi (Miền Bắc)",
+  "region": ["bac", "trung"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["xao", "mon_chay", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 4 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 98,
+    "protein_g": 4.4,
+    "carbs_g": 6.1,
+    "fat_g": 7.4,
+    "fiber_g": 3.3,
+    "sodium_mg": 380
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "cai-bo-xoi",
+      "name": "Cải bó xôi",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "cắt gốc, rửa kỹ từng bẹ lá để sạch cát rồi để ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 4,
+      "unit": "tep",
+      "preparation": "thái lát mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Cải bó xôi nhặt bỏ rễ và lá úa, rửa sạch nhiều lần rồi vẩy thật ráo nước, cắt làm đôi.",
+      "duration_minutes": 6
+    },
+    {
+      "step": 2,
+      "instruction": "Làm nóng chảo với dầu ăn, phi tỏi thái lát đến khi dậy mùi thơm.",
+      "duration_minutes": 1
+    },
+    {
+      "step": 3,
+      "instruction": "Cho cải bó xôi vào đảo nhanh tay trên lửa lớn khoảng 2 phút đến khi rau vừa xẹp xuống xanh mướt, nêm nước tương và hạt nêm rồi tắt bếp ngay.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cai-bo-xoi-xao-toi.jpg",
+      "alt": "Đĩa cải bó xôi xanh mướt xào tỏi thái lát",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://www.flickr.com/photos/56116120@N00/3156087968",
+    "note": "Ảnh Flickr/Openverse: Sauteed spinach with garlic — koishikawagirl, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Cải bó xôi rất nhanh chín, tránh xào quá lâu làm rau bị nát và sẫm màu."
+}

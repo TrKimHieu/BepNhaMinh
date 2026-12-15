@@ -1,0 +1,85 @@
+{
+  "id": "bong-cai-xanh-bap-cai-tim-hap",
+  "name": "Bông cải xanh bắp cải tím hấp",
+  "region": ["nam"],
+  "meal_slots": ["mon_hap", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh"],
+    "dish_type": ["hap", "mon_chay", "mon_thanh_dam"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 7 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 51,
+    "protein_g": 3.3,
+    "carbs_g": 10.1,
+    "fat_g": 0.4,
+    "fiber_g": 3.8,
+    "sodium_mg": 210
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bong-cai-xanh",
+      "name": "Bông cải xanh",
+      "quantity": 180,
+      "unit": "g",
+      "preparation": "tách miếng vừa ăn, rửa sạch",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bap-cai-tim",
+      "name": "Bắp cải tím",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "rửa sạch, cắt miếng vuông vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 500,
+      "unit": "ml",
+      "is_optional": false,
+      "note": "nước dùng để hấp"
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Tách bông cải xanh thành từng cụm đều nhau; bắp cải tím cắt miếng vuông nhỏ, rửa sạch để ráo.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước trong nồi hấp, xếp bông cải xanh và bắp cải tím lên xửng (có thể tách riêng hai góc để màu tím không lem qua bông cải).",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Rắc nhẹ chút muối, đậy nắp hấp khoảng 5 phút đến khi rau vừa chín mềm ngọt, dọn nóng cùng nước tương hoặc muối vừng.",
+      "duration_minutes": 5
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bong-cai-xanh-bap-cai-tim-hap.jpg",
+      "alt": "Đĩa bông cải xanh và bắp cải tím hấp chín giữ màu tươi sáng",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Steamed_broccoli_and_red_cabbage_-_Col_roja_y_br%C3%A9col_al_vapor_(4817782946).jpg",
+    "note": "Ảnh Wikimedia Commons: File:Steamed broccoli and red cabbage - Col roja y brécol al vapor (4817782946).jpg — Lablascovegmenu from London, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Hấp không ngập nước giúp bắp cải tím giữ sắc tím tự nhiên và chất chống oxy hóa."
+}

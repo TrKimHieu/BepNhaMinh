@@ -1,0 +1,77 @@
+{
+  "id": "mang-tay-hap",
+  "name": "Măng tây hấp",
+  "region": ["bac", "trung"],
+  "meal_slots": ["mon_hap", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh"],
+    "dish_type": ["hap", "mon_chay", "mon_thanh_dam"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 5, "cook_minutes": 5 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 26,
+    "protein_g": 2.8,
+    "carbs_g": 4.9,
+    "fat_g": 0.2,
+    "fiber_g": 2.6,
+    "sodium_mg": 180
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "mang-tay",
+      "name": "Măng tây",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "bẻ bỏ phần gốc già, cắt đôi khúc vừa đĩa",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 500,
+      "unit": "ml",
+      "is_optional": false,
+      "note": "dùng để hấp"
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Rửa sạch măng tây, bẻ bỏ đoạn gốc già xơ rồi cắt khúc bằng nhau cho dễ xếp vào xửng.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước trong nồi hấp, xếp măng tây thưa đều trên xửng và rắc nhẹ chút muối.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Hấp cách thủy khoảng 3-4 phút đến khi măng tây chuyển màu xanh tươi và mềm giòn vừa phải, dọn kèm chén muối hoặc nước chấm.",
+      "duration_minutes": 4
+    }
+  ],
+  "images": [
+    {
+      "path": "images/mang-tay-hap.jpg",
+      "alt": "Đĩa măng tây xanh cắt khúc hấp chín xếp gọn kèm muối chấm",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Steamed_vegetable_set_in_Sapporo,_Japan_(27).jpg",
+    "note": "Ảnh Wikimedia Commons: File:Steamed vegetable set in Sapporo, Japan (27).jpg — Savannah Rivka, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Hấp nhanh giữ được vị ngọt thanh và độ giòn nhẹ ở đầu búp măng tây."
+}

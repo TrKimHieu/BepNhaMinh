@@ -1,0 +1,99 @@
+{
+  "id": "nam-xao-ot-toi",
+  "name": "Nấm mỡ xào ớt tỏi",
+  "region": ["trung"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["man", "cay", "ngot", "thom"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 6 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 112,
+    "protein_g": 4.4,
+    "carbs_g": 6.9,
+    "fat_g": 7.4,
+    "fiber_g": 2.1,
+    "sodium_mg": 430
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "nam-mo",
+      "name": "Nấm mỡ",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "lau sạch đất, rửa nhanh, thái lát dày 0.5 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-sung",
+      "name": "Ớt sừng",
+      "quantity": 2,
+      "unit": "qua",
+      "preparation": "bỏ hạt, thái lát xéo (kết hợp ớt đỏ và ớt xanh)",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 4,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Nấm mỡ rửa nhanh dưới vòi nước rồi thấm khô, thái lát dày vừa ăn; ớt sừng bỏ hạt, thái xéo.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Làm nóng chảo với dầu ăn, phi thơm tỏi băm rồi cho nấm mỡ vào xào trên lửa lớn khoảng 3 phút cho nấm săn lại.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 3,
+      "instruction": "Cho ớt sừng thái lát vào đảo đều, nêm nước tương và hạt nêm rồi xào thêm 2 phút cho ớt chín dịu và quyện vị.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/nam-xao-ot-toi.jpg",
+      "alt": "Đĩa nấm mỡ thái lát xào cùng ớt sừng đỏ xanh và tỏi thơm",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:%E7%82%92%E9%9D%92%E5%A4%B4%E8%8F%8C-%E4%BA%91%E5%8D%97%E5%89%91%E5%B7%9D_2024-08-07.jpg",
+    "note": "Ảnh Wikimedia Commons: File:炒青头菌-云南剑川 2024-08-07.jpg — Kcx36, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Ớt sừng ít cay nhưng thơm nồng, tạo màu đỏ xanh nổi bật cho món nấm."
+}

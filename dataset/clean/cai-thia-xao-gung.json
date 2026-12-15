@@ -1,0 +1,100 @@
+{
+  "id": "cai-thia-xao-gung",
+  "name": "Cải thìa xào gừng tỏi",
+  "regional_name": "Cải chíp xào gừng (Miền Bắc)",
+  "region": ["bac", "trung"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["xao", "mon_chay", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 5 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 91,
+    "protein_g": 2.4,
+    "carbs_g": 4.9,
+    "fat_g": 7.1,
+    "fiber_g": 1.7,
+    "sodium_mg": 380
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "cai-thia",
+      "name": "Cải thìa",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "tách bẹ rửa sạch, cắt vát làm đôi hoặc ba cho nhanh chín",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "gung-tuoi",
+      "name": "Gừng tươi",
+      "quantity": 10,
+      "unit": "g",
+      "preparation": "gọt vỏ, thái sợi mảnh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 2,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Cải thìa rửa sạch từng bẹ, cắt vát vừa ăn và để thật ráo nước; gừng thái sợi chỉ.",
+      "duration_minutes": 7
+    },
+    {
+      "step": 2,
+      "instruction": "Làm nóng chảo với dầu ăn, cho gừng sợi và tỏi băm vào phi thơm.",
+      "duration_minutes": 1
+    },
+    {
+      "step": 3,
+      "instruction": "Vặn lửa lớn, cho phần cọng cải vào đảo trước 1 phút rồi thêm phần lá cùng nước tương và hạt nêm, xào nhanh 2 phút và dọn ra bát.",
+      "duration_minutes": 4
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cai-thia-xao-gung.jpg",
+      "alt": "Bát cải thìa cắt miếng xanh bóng xào cùng gừng sợi và tỏi",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Bok_choy,_sauteed_-_Massachusetts.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Bok choy, sauteed - Massachusetts.jpg — Daderot, giấy phép CC0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Gừng ấm giúp cân bằng tính mát của cải thìa, rất hợp ăn vào ngày mưa hoặc trời lạnh."
+}

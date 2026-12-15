@@ -1,0 +1,106 @@
+{
+  "id": "bap-cai-xao-tom-kho",
+  "name": "Bắp cải xào tôm khô",
+  "region": ["nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "man", "dam_da", "thom"],
+    "dish_type": ["xao", "com_gia_dinh"],
+    "diet": ["it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 12, "cook_minutes": 6 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 135,
+    "protein_g": 7.6,
+    "carbs_g": 11.4,
+    "fat_g": 7.2,
+    "fiber_g": 3.8,
+    "sodium_mg": 490
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bap-cai-trang",
+      "name": "Bắp cải trắng",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "tách lá, rửa sạch, thái miếng vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tom-kho",
+      "name": "Tôm khô",
+      "quantity": 20,
+      "unit": "g",
+      "preparation": "ngâm nước ấm 10 phút cho mềm rồi rửa sạch",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-mam",
+      "name": "Nước mắm",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Tôm khô ngâm nước ấm cho mềm rồi để ráo; bắp cải trắng rửa sạch, thái sợi to vừa ăn.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 2,
+      "instruction": "Phi thơm tỏi băm với dầu ăn, cho tôm khô vào đảo thơm khoảng 1 phút.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Tăng lửa lớn, cho bắp cải vào đảo đều 3-4 phút đến khi bắp cải chín tái giòn ngọt, nêm nước mắm, hạt nêm và rắc tiêu xay trước khi tắt bếp.",
+      "duration_minutes": 4
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bap-cai-xao-tom-kho.jpg",
+      "alt": "Đĩa bắp cải trắng thái miếng xào cùng tôm khô và tiêu xay",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://www.flickr.com/photos/36075285@N00/788931602",
+    "note": "Ảnh Flickr/Openverse: Stir-fried Cabbage — Food Trails, giấy phép CC BY-SA 2.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Vị ngọt thanh của bắp cải hòa quyện với vị mặn ngọt tự nhiên từ tôm khô."
+}

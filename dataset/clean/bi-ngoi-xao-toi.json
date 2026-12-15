@@ -1,0 +1,98 @@
+{
+  "id": "bi-ngoi-xao-toi",
+  "name": "Bí ngòi xào tỏi",
+  "region": ["trung", "nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["xao", "mon_chay", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 5 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 96,
+    "protein_g": 2.6,
+    "carbs_g": 7.1,
+    "fat_g": 7.2,
+    "fiber_g": 2.1,
+    "sodium_mg": 350
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bi-ngoi",
+      "name": "Bí ngòi",
+      "quantity": 2,
+      "unit": "qua",
+      "preparation": "rửa sạch, giữ nguyên vỏ, bào hoặc thái lát tròn mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Bí ngòi xanh rửa sạch, cắt bỏ hai đầu rồi thái lát tròn mỏng đều khoảng 2-3 mm.",
+      "duration_minutes": 6
+    },
+    {
+      "step": 2,
+      "instruction": "Làm nóng chảo với dầu ăn, phi thơm tỏi băm trên lửa vừa.",
+      "duration_minutes": 1
+    },
+    {
+      "step": 3,
+      "instruction": "Cho bí ngòi vào đảo nhanh trên lửa lớn khoảng 3-4 phút đến khi lát bí hơi trong giòn ngọt, nêm muối, hạt nêm và chút tiêu xay rồi tắt bếp.",
+      "duration_minutes": 4
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bi-ngoi-xao-toi.jpg",
+      "alt": "Những lát bí ngòi xanh thái tròn mỏng xào tỏi bóng dịu",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://www.flickr.com/photos/97844767@N00/4820850598",
+    "note": "Ảnh Flickr/Openverse: Sauteed zucchini — WordRidden, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Xào lửa lớn không đậy nắp để bí ngòi giữ độ giòn và không ra nhiều nước."
+}
