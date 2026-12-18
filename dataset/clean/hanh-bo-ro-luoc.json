@@ -1,0 +1,77 @@
+{
+  "id": "hanh-bo-ro-luoc",
+  "name": "Hành boa rô chần",
+  "regional_name": "Tỏi tây luộc",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["luoc", "mon_chay", "mon_thanh_dam"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 5 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 48,
+    "protein_g": 1.2,
+    "carbs_g": 11.1,
+    "fat_g": 0.2,
+    "fiber_g": 1.4,
+    "sodium_mg": 210
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "hanh-boaro",
+      "name": "Hành boa rô",
+      "quantity": 4,
+      "unit": "nhanh",
+      "preparation": "cắt rễ, bỏ lá úa, rửa sạch kỹ kẽ lá, cắt khúc 10 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 800,
+      "unit": "ml",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Hành boa rô non cắt bỏ gốc rễ và phần đầu lá già, rửa thật kỹ để loại bỏ cát giữa các lớp bẹ.",
+      "duration_minutes": 7
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước lọc pha muối ăn trong nồi rộng.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Thả hành boa rô vào chần luộc 3-4 phút đến khi phần thân trắng mềm ngọt, vớt ra ngâm nước đá 30 giây rồi xếp ráo nước lên đĩa.",
+      "duration_minutes": 4
+    }
+  ],
+  "images": [
+    {
+      "path": "images/hanh-bo-ro-luoc.jpg",
+      "alt": "Những đoạn hành boa rô non chần luộc xanh mướt xếp ngay ngắn",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:BlanchedYoungLeeks_(8324507691).jpg",
+    "note": "Ảnh Wikimedia Commons: File:BlanchedYoungLeeks (8324507691).jpg — H. Alexander Talbot, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Ngâm nước đá sau khi chần giúp hành boa rô giữ được màu xanh tươi và vị ngọt giòn."
+}

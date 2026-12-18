@@ -1,0 +1,90 @@
+{
+  "id": "ca-rot-xao-bo",
+  "name": "Cà rốt xào bơ mật ong",
+  "region": ["bac", "trung"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "beo", "thom"],
+    "dish_type": ["xao", "mon_chay", "mon_phu"],
+    "diet": ["chay", "khong_gluten", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 8 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 116,
+    "protein_g": 1.2,
+    "carbs_g": 16.5,
+    "fat_g": 5.8,
+    "fiber_g": 3.5,
+    "sodium_mg": 180
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ca-rot",
+      "name": "Cà rốt",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "gọt vỏ, cắt khoanh tròn dày 1.5 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bo-lat",
+      "name": "Bơ lạt",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "mat-ong",
+      "name": "Mật ong",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Cà rốt gọt vỏ, cắt khúc tròn dày khoảng 1.5 cm rồi chần qua nước sôi 3 phút cho nhanh chín.",
+      "duration_minutes": 6
+    },
+    {
+      "step": 2,
+      "instruction": "Đun chảy bơ lạt trên lửa vừa, cho cà rốt vào xào đảo nhẹ 3-4 phút đến khi thấm đều bơ.",
+      "duration_minutes": 4
+    },
+    {
+      "step": 3,
+      "instruction": "Rưới mật ong, rắc muối ăn và tiêu xay rồi đảo thêm 2 phút cho lớp xốt áo bóng mượt quanh khoanh cà rốt.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/ca-rot-xao-bo.jpg",
+      "alt": "Đĩa cà rốt cắt khoanh xào bơ lạt mật ong bóng đẹp thơm lừng",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://www.flickr.com/photos/90155432@N02/8624681400",
+    "note": "Ảnh Flickr/Openverse: Honey-Glazed Carrots with Fresh Thyme — Thriving Vegetarian, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Chần cà rốt trước giúp bên trong mềm ngọt đều mà bơ bên ngoài không bị cháy khét."
+}

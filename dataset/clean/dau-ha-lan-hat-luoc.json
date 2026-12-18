@@ -1,0 +1,76 @@
+{
+  "id": "dau-ha-lan-hat-luoc",
+  "name": "Đậu Hà Lan hạt luộc",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "thanh", "beo"],
+    "dish_type": ["luoc", "mon_chay", "mon_thanh_dam"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 5, "cook_minutes": 6 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 102,
+    "protein_g": 6.7,
+    "carbs_g": 18.1,
+    "fat_g": 0.5,
+    "fiber_g": 6.4,
+    "sodium_mg": 195
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "dau-ha-lan-hat",
+      "name": "Đậu Hà Lan hạt",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "tách hạt, nhặt bỏ hạt sâu rồi rửa sạch",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 700,
+      "unit": "ml",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Rửa sạch hạt đậu Hà Lan tươi (hoặc rã đông sơ nếu dùng hạt đông lạnh).",
+      "duration_minutes": 4
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước lọc cùng muối ăn trong nồi.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Thả hạt đậu vào luộc mở nắp khoảng 4-5 phút đến khi hạt mềm bùi mà vẫn giữ màu xanh tươi, vớt ra bát cho ráo nước.",
+      "duration_minutes": 5
+    }
+  ],
+  "images": [
+    {
+      "path": "images/dau-ha-lan-hat-luoc.jpg",
+      "alt": "Nồi hạt đậu Hà Lan xanh tròn luộc chín mềm trong nước",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Boiled_green_peas.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Boiled green peas.jpg — Nana Pearls, giấy phép CC0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Hạt đậu Hà Lan giàu đạm thực vật và chất xơ, thích hợp làm món ăn kèm thanh đạm."
+}

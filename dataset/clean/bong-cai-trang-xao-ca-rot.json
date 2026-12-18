@@ -1,0 +1,100 @@
+{
+  "id": "bong-cai-trang-xao-ca-rot",
+  "name": "Bông cải trắng xào cà rốt",
+  "regional_name": "Súp lơ trắng xào cà rốt (Miền Bắc)",
+  "region": ["bac", "trung"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "man"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 6 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 108,
+    "protein_g": 3.0,
+    "carbs_g": 10.4,
+    "fat_g": 7.1,
+    "fiber_g": 3.6,
+    "sodium_mg": 380
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bong-cai-trang",
+      "name": "Bông cải trắng",
+      "quantity": 280,
+      "unit": "g",
+      "preparation": "tách nhánh nhỏ vừa ăn, rửa sạch",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ca-rot",
+      "name": "Cà rốt",
+      "quantity": 50,
+      "unit": "g",
+      "preparation": "gọt vỏ, thái lát mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Tách bông cải trắng thành nhánh vừa ăn, ngâm nước muối 5 phút rồi vớt ráo; thái lát mỏng cà rốt.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Làm nóng dầu ăn, phi thơm tỏi băm rồi cho cà rốt và bông cải trắng vào đảo đều trên lửa lớn.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 3,
+      "instruction": "Thêm 2 muỗng canh nước lọc, nêm muối và hạt nêm rồi xào tiếp 3 phút đến khi bông cải chín tới giòn ngọt, tắt bếp.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bong-cai-trang-xao-ca-rot.jpg",
+      "alt": "Đĩa bông cải trắng xào chín giòn điểm vài lát cà rốt cam tươi",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Stir-fried_Cauliflower.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Stir-fried Cauliflower.jpg — Tbatb, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Xào bông cải vừa chín tới sẽ giữ được độ giòn ngọt và màu trắng ngà đẹp mắt."
+}

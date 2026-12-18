@@ -1,0 +1,93 @@
+{
+  "id": "cu-cai-trang-hap-tuong",
+  "name": "Củ cải trắng hấp xốt tương hột",
+  "region": ["trung"],
+  "meal_slots": ["mon_hap", "mon_rau"],
+  "tags": {
+    "taste": ["thanh", "ngot", "man", "dam_da"],
+    "dish_type": ["hap", "mon_chay", "mon_thanh_dam"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 20 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 62,
+    "protein_g": 2.9,
+    "carbs_g": 10.1,
+    "fat_g": 1.1,
+    "fiber_g": 2.8,
+    "sodium_mg": 490
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "cu-cai-trang",
+      "name": "Củ cải trắng",
+      "quantity": 350,
+      "unit": "g",
+      "preparation": "gọt vỏ dày cho hết xơ, cắt khoanh tròn dày 3 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tuong-hot",
+      "name": "Tương hột",
+      "quantity": 1.5,
+      "unit": "muong_canh",
+      "preparation": "giã nhuyễn nhẹ để làm xốt phủ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 1,
+      "unit": "nhanh",
+      "preparation": "rửa sạch, thái nhuyễn rắc mặt",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 500,
+      "unit": "ml",
+      "is_optional": false,
+      "note": "dùng để hấp"
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Củ cải trắng gọt sạch vỏ, cắt khoanh tròn dày khoảng 3 cm và khía nhẹ chữ thập một mặt cho nhanh chín và ngấm vị.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước trong nồi hấp, xếp củ cải vào xửng hấp lửa vừa 18-20 phút đến khi dùng đũa xiên qua thấy củ cải trong mềm.",
+      "duration_minutes": 20
+    },
+    {
+      "step": 3,
+      "instruction": "Trộn tương hột giã nhuyễn với đường cát trắng và 1 muỗng canh nước ấm đun sệt nhẹ, múc rưới lên từng khoanh củ cải và rắc thêm chút hành lá.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cu-cai-trang-hap-tuong.jpg",
+      "alt": "Khoanh củ cải trắng hấp chín trong phủ xốt tương đậu vàng nâu",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:SimmeredRadishWithYuzuMizo_FurofukiDaikon.jpg",
+    "note": "Ảnh Wikimedia Commons: File:SimmeredRadishWithYuzuMizo FurofukiDaikon.jpg — サフィル, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Hấp chín mềm củ cải trước khi rưới tương hột giúp giữ trọn vị ngọt thanh."
+}

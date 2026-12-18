@@ -1,0 +1,106 @@
+{
+  "id": "ca-rot-dau-ha-lan-xao",
+  "name": "Cà rốt đậu Hà Lan xốt cà",
+  "region": ["nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "chua", "man", "thanh"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 8 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 144,
+    "protein_g": 4.9,
+    "carbs_g": 17.6,
+    "fat_g": 7.1,
+    "fiber_g": 4.6,
+    "sodium_mg": 390
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ca-rot",
+      "name": "Cà rốt",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "gọt vỏ, thái hạt lựu",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-ha-lan-hat",
+      "name": "Đậu Hà Lan hạt",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "rửa sạch, chần sơ nước sôi 2 phút",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "sot-ca-chua",
+      "name": "Sốt cà chua",
+      "quantity": 40,
+      "unit": "g",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 2,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Cà rốt thái hạt lựu đều cạnh; hạt đậu Hà Lan chần qua nước sôi 2 phút cho mềm xanh rồi vớt ra để ráo.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Phi thơm tỏi băm với dầu ăn, cho cà rốt vào đảo 3 phút trên lửa vừa.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 3,
+      "instruction": "Thêm đậu Hà Lan hạt, sốt cà chua, 2 muỗng canh nước lọc, hạt nêm và chút đường; đảo đều 3-4 phút cho xốt quyện sánh sệt bám đều rau củ.",
+      "duration_minutes": 4
+    }
+  ],
+  "images": [
+    {
+      "path": "images/ca-rot-dau-ha-lan-xao.jpg",
+      "alt": "Bát cà rốt thái hạt lựu và hạt đậu Hà Lan xanh xào quyện sốt cà chua",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Boiled_peas_and_carrots_in_bowl.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Boiled peas and carrots in bowl.jpg — Kapsuglan, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Món xào màu sắc bắt mắt, mềm ngọt dễ ăn cho cả trẻ em."
+}

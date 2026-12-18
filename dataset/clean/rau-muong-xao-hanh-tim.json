@@ -1,0 +1,99 @@
+{
+  "id": "rau-muong-xao-hanh-tim",
+  "name": "Rau muống xào hành tím",
+  "region": ["nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "man", "thom"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 4 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 98,
+    "protein_g": 4.0,
+    "carbs_g": 6.4,
+    "fat_g": 7.1,
+    "fiber_g": 3.2,
+    "sodium_mg": 410
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "rau-muong",
+      "name": "Rau muống",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "nhặt ngọn non, cắt khúc 6 cm, rửa sạch để ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tim",
+      "name": "Hành tím",
+      "quantity": 3,
+      "unit": "cu",
+      "preparation": "bóc vỏ, thái lát vừa",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Nhặt rau muống khúc vừa ăn, rửa sạch và để ráo hoàn toàn.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Làm nóng chảo với dầu ăn, cho hành tím thái lát và tỏi băm vào phi thơm trên lửa vừa.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Bật lửa lớn, cho rau muống vào đảo nhanh tay cùng nước tương và hạt nêm khoảng 2-3 phút đến khi rau chín xanh bóng, tắt bếp.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/rau-muong-xao-hanh-tim.jpg",
+      "alt": "Đĩa rau muống xanh bóng xào thơm cùng hành tím thái lát và tỏi",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Cah_kangkung.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Cah kangkung.jpg — Helito, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Hành tím tạo vị ngọt dịu và hương thơm khác biệt so với cách xào tỏi truyền thống."
+}
