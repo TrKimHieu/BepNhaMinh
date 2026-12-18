@@ -1,0 +1,100 @@
+{
+  "id": "cai-xoan-xao-ca-rot",
+  "name": "Cải xoăn xào cà rốt",
+  "regional_name": "Cải kale xào cà rốt sợi",
+  "region": ["nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["xao", "mon_chay", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 5 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 119,
+    "protein_g": 4.1,
+    "carbs_g": 12.1,
+    "fat_g": 7.3,
+    "fiber_g": 4.9,
+    "sodium_mg": 360
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "cai-xoan",
+      "name": "Cải xoăn",
+      "quantity": 220,
+      "unit": "g",
+      "preparation": "bỏ sống cọng cứng, rửa sạch, thái khúc vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ca-rot",
+      "name": "Cà rốt",
+      "quantity": 70,
+      "unit": "g",
+      "preparation": "gọt vỏ, bào sợi mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Cải xoăn rửa sạch, tước bỏ gân lá cứng rồi cắt khúc; cà rốt bào sợi.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Phi thơm tỏi băm với dầu ăn trên lửa vừa, cho cải xoăn cùng 1 muỗng canh nước lọc vào đảo mềm 2 phút.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Cho cà rốt bào sợi vào đảo đều thêm 2 phút cùng muối ăn và hạt nêm rồi dọn ra tô.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cai-xoan-xao-ca-rot.jpg",
+      "alt": "Tô cải xoăn xanh xào cùng cà rốt bào sợi cam tươi",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Saut%C3%A9ed_Kale_with_Garlic_and_Shredded_Carrots_(7162154997).jpg",
+    "note": "Ảnh Wikimedia Commons: File:Sautéed Kale with Garlic and Shredded Carrots (7162154997).jpg — Jennifer from Vancouver, Canada, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Cho cà rốt bào sợi vào sau giúp sợi cà rốt giòn ngọt và giữ màu cam đẹp."
+}

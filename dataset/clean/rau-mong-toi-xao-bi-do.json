@@ -1,0 +1,99 @@
+{
+  "id": "rau-mong-toi-xao-bi-do",
+  "name": "Rau mồng tơi xào bí đỏ",
+  "region": ["nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 7 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 118,
+    "protein_g": 3.4,
+    "carbs_g": 12.6,
+    "fat_g": 7.2,
+    "fiber_g": 3.4,
+    "sodium_mg": 380
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "rau-mong-toi",
+      "name": "Rau mồng tơi",
+      "quantity": 220,
+      "unit": "g",
+      "preparation": "nhặt bỏ lá úa và cọng già, rửa sạch để ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bi-do",
+      "name": "Bí đỏ",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "gọt vỏ, bỏ ruột, cắt miếng vuông nhỏ 2 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Rau mồng tơi nhặt cọng non rửa sạch để ráo; bí đỏ cắt khối vuông nhỏ cho nhanh chín.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Phi thơm tỏi băm với dầu ăn trên lửa vừa, cho bí đỏ cùng 2 muỗng canh nước lọc vào đảo 4 phút đến khi bí vừa mềm.",
+      "duration_minutes": 4
+    },
+    {
+      "step": 3,
+      "instruction": "Tăng lửa lớn, cho rau mồng tơi vào đảo đều thêm 2-3 phút cùng muối ăn và hạt nêm rồi tắt bếp.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/rau-mong-toi-xao-bi-do.jpg",
+      "alt": "Đĩa rau mồng tơi xanh mướt xào cùng bí đỏ cắt miếng chín bùi",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Malabar_Spinach_Bengali_Recipe.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Malabar Spinach Bengali Recipe.jpg — Heliophilous, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Bí đỏ bùi ngọt giúp món rau mồng tơi xào thêm đậm vị và sánh nhẹ tự nhiên."
+}

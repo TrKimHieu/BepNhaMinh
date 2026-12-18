@@ -1,0 +1,108 @@
+{
+  "id": "bi-ngoi-xao-hanh-tay",
+  "name": "Bí ngòi xào hành tây ớt",
+  "region": ["trung", "nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "cay", "thom"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 5 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 114,
+    "protein_g": 2.9,
+    "carbs_g": 9.8,
+    "fat_g": 7.8,
+    "fiber_g": 2.4,
+    "sodium_mg": 380
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bi-ngoi",
+      "name": "Bí ngòi",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "rửa sạch, bổ đôi theo chiều dọc rồi thái lát bán nguyệt dày 0.5 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tay",
+      "name": "Hành tây",
+      "quantity": 0.5,
+      "unit": "cu",
+      "preparation": "bóc vỏ, thái múi mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-sung",
+      "name": "Ớt sừng",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "bỏ hạt, thái xéo",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 2,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "me-trang",
+      "name": "Mè trắng",
+      "quantity": 0.5,
+      "unit": "muong_canh",
+      "preparation": "rang thơm",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Bí ngòi bổ đôi, thái lát bán nguyệt vừa ăn; hành tây thái múi mỏng, ớt sừng thái lát.",
+      "duration_minutes": 7
+    },
+    {
+      "step": 2,
+      "instruction": "Phi thơm tỏi băm với dầu ăn trên lửa vừa, cho hành tây vào đảo 1 phút cho dậy mùi ngọt.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Tăng lửa lớn, cho bí ngòi và ớt sừng vào đảo nhanh 3 phút cùng hạt nêm, tắt bếp rồi rắc mè trắng rang thơm.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bi-ngoi-xao-hanh-tay.jpg",
+      "alt": "Đĩa bí ngòi thái lát bán nguyệt xào hành tây, ớt sừng đỏ và mè trắng",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Aehobak-bokkeum.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Aehobak-bokkeum.jpg — 행복한 초록개구리, giấy phép CC BY 4.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Thái lát dày khoảng 0.5 cm giúp miếng bí ngòi giữ độ giòn ngọt mà không bị nát."
+}

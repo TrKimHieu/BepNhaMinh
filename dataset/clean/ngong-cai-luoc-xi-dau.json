@@ -1,0 +1,91 @@
+{
+  "id": "ngong-cai-luoc-xi-dau",
+  "name": "Ngồng cải luộc xì dầu",
+  "regional_name": "Cải ngọt chần nước tương",
+  "region": ["nam"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "man", "thanh"],
+    "dish_type": ["luoc", "mon_chay", "mon_thanh_dam", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 6, "cook_minutes": 3 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 48,
+    "protein_g": 2.9,
+    "carbs_g": 4.9,
+    "fat_g": 1.8,
+    "fiber_g": 2.4,
+    "sodium_mg": 460
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ngong-cai",
+      "name": "Ngồng cải",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "tước bớt vỏ xơ ở phần gốc cọng to, cắt khúc 8 cm, rửa sạch",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1.5,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-me",
+      "name": "Dầu mè",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 800,
+      "unit": "ml",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Tước bớt phần xơ cứng ở gốc ngồng cải, rửa sạch và chẻ đôi những cọng to để chín đều.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước lọc, thả ngồng cải vào luộc mở vung 2 phút cho cọng xanh mướt và giòn ngọt rồi vớt ra đĩa.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 3,
+      "instruction": "Pha nước tương với đường cát trắng và vài giọt dầu mè rồi rưới đều lên đĩa ngồng cải.",
+      "duration_minutes": 1
+    }
+  ],
+  "images": [
+    {
+      "path": "images/ngong-cai-luoc-xi-dau.jpg",
+      "alt": "Đĩa ngồng cải xanh mướt luộc chín rưới nước tương óng đẹp",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Choy_Sum_with_Soy_Sauce.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Choy Sum with Soy Sauce.jpg — Ceeseven, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Ngồng cải giòn ngọt kết hợp nước tương thơm nhẹ giúp món luộc đỡ ngán."
+}

@@ -1,0 +1,100 @@
+{
+  "id": "dau-co-ve-xao-ot-kho",
+  "name": "Đậu cô ve xào ớt khô",
+  "regional_name": "Đậu que xào cay",
+  "region": ["trung", "nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["man", "cay", "dam_da", "thom"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "it_duong"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 7 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 119,
+    "protein_g": 2.9,
+    "carbs_g": 12.1,
+    "fat_g": 7.6,
+    "fiber_g": 4.9,
+    "sodium_mg": 430
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "dau-co-ve",
+      "name": "Đậu cô ve",
+      "quantity": 280,
+      "unit": "g",
+      "preparation": "tước xơ, cắt khúc dài 5-6 cm, rửa sạch và để thật ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-hiem",
+      "name": "Ớt hiểm",
+      "quantity": 3,
+      "unit": "qua",
+      "preparation": "dùng ớt khô hoặc ớt tươi cắt khúc",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 4,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Đậu cô ve tước xơ hai bên mép, bẻ khúc 5-6 cm, rửa sạch rồi thấm khô hoàn toàn.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Đun nóng dầu ăn, áp chảo đậu cô ve trên lửa vừa đến khi vỏ đậu hơi nhăn xém nhẹ và chín đều bên trong.",
+      "duration_minutes": 4
+    },
+    {
+      "step": 3,
+      "instruction": "Gạt đậu sang một bên, phi thơm tỏi băm và ớt rồi đảo chung với đậu, nêm nước tương và hạt nêm thêm 2 phút cho thấm vị cay thơm.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/dau-co-ve-xao-ot-kho.jpg",
+      "alt": "Đậu cô ve xanh xào xém cạnh đậm vị cùng ớt đỏ cắt khúc",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:%E5%B9%B2%E7%85%B8%E5%9B%9B%E5%AD%A3%E8%B1%86.jpg",
+    "note": "Ảnh Wikimedia Commons: File:干煸四季豆.jpg — Yunseul1118, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Áp chảo ráo nước giúp đậu cô ve săn ngọt và không bị sũng dầu."
+}
