@@ -558,5 +558,33 @@
     "aliases": ["Ớt Đà Lạt đỏ"],
     "default_unit": "g",
     "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "bi-do",
+    "name_canonical": "Bí đỏ",
+    "aliases": ["Bí ngô", "Trái bí đỏ"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "bo-lat",
+    "name_canonical": "Bơ lạt",
+    "aliases": ["Bơ nhạt", "Bơ không muối"],
+    "default_unit": "muong_canh",
+    "category": "trung_sua"
+  },
+  {
+    "ingredient_id": "dau-do",
+    "name_canonical": "Đậu đỏ",
+    "aliases": ["Hạt đậu đỏ"],
+    "default_unit": "g",
+    "category": "hat"
+  },
+  {
+    "ingredient_id": "hoa-atiso",
+    "name_canonical": "Hoa atisô",
+    "aliases": ["Bông atisô", "Atisô"],
+    "default_unit": "cai",
+    "category": "rau_cu"
   }
 ]
