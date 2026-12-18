@@ -1,0 +1,105 @@
+{
+  "id": "dau-dua-xao-nghe",
+  "name": "Đậu đũa xào nghệ dừa",
+  "region": ["nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "beo", "man", "thom"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 8 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 168,
+    "protein_g": 4.9,
+    "carbs_g": 13.8,
+    "fat_g": 11.4,
+    "fiber_g": 5.2,
+    "sodium_mg": 380
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "dau-dua",
+      "name": "Đậu đũa",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "tước xơ, rửa sạch, thái khúc ngắn 1.5 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "com-dua-nao",
+      "name": "Cơm dừa nạo",
+      "quantity": 30,
+      "unit": "g",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-nghe",
+      "name": "Bột nghệ",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tim",
+      "name": "Hành tím",
+      "quantity": 2,
+      "unit": "cu",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Đậu đũa rửa sạch, cắt khúc ngắn 1.5 cm cho dễ thấm gia vị; hành tím băm nhỏ.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Phi thơm hành tím với dầu ăn, rắc bột nghệ đảo nhanh rồi cho đậu đũa cùng 2 muỗng canh nước lọc vào xào 5 phút đến khi đậu vừa mềm giòn.",
+      "duration_minutes": 6
+    },
+    {
+      "step": 3,
+      "instruction": "Nêm muối ăn, hạt nêm và cho cơm dừa nạo vào đảo đều thêm 2 phút rồi tắt bếp.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/dau-dua-xao-nghe.jpg",
+      "alt": "Đậu đũa cắt khúc nhỏ xào thơm nghệ vàng và cơm dừa nạo béo ngậy",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Traditional_Tulunadu_style_stir-fry_made_with_tender_yardlong_beans_-_Alatande_palya.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Traditional Tulunadu style stir-fry made with tender yardlong beans - Alatande palya.jpg — Bharathesha Alasandemajalu, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Cơm dừa nạo mang lại độ béo thơm tự nhiên rất hợp với vị bùi của đậu đũa."
+}

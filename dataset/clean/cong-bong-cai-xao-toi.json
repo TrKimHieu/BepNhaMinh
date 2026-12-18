@@ -1,0 +1,91 @@
+{
+  "id": "cong-bong-cai-xao-toi",
+  "name": "Cọng bông cải xanh xào tỏi",
+  "region": ["trung"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "man", "thom"],
+    "dish_type": ["xao", "mon_chay", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 5 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 98,
+    "protein_g": 4.0,
+    "carbs_g": 9.1,
+    "fat_g": 7.1,
+    "fiber_g": 3.8,
+    "sodium_mg": 380
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bong-cai-xanh",
+      "name": "Bông cải xanh",
+      "quantity": 260,
+      "unit": "g",
+      "preparation": "tận dụng phần cuống thân bông cải xanh, tước vỏ xơ cứng bên ngoài rồi thái lát mỏng dài",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Tước sạch lớp vỏ xơ cứng bên ngoài thân cuống bông cải xanh để lộ phần lõi xanh non, thái lát mỏng dài đều nhau.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Phi thơm tỏi băm với dầu ăn trên lửa vừa.",
+      "duration_minutes": 1
+    },
+    {
+      "step": 3,
+      "instruction": "Tăng lửa lớn, cho phần thân bông cải thái lát vào đảo nhanh 3-4 phút cùng muối ăn và hạt nêm đến khi chín giòn ngọt.",
+      "duration_minutes": 4
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cong-bong-cai-xao-toi.jpg",
+      "alt": "Bát cọng bông cải xanh tước vỏ thái lát mỏng xào tỏi giòn ngon",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Spicy_stir-fried_broccoli_stem_(4233583202).jpg",
+    "note": "Ảnh Wikimedia Commons: File:Spicy stir-fried broccoli stem (4233583202).jpg — pelican from Tokyo, Japan, giấy phép CC BY-SA 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Phần lõi cuống bông cải xanh rất ngọt và giòn, không nên bỏ phí khi sơ chế."
+}

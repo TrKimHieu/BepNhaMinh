@@ -1,0 +1,116 @@
+{
+  "id": "ca-tim-hap-nam-meo",
+  "name": "Cà tím hấp nấm mèo",
+  "region": ["bac", "trung"],
+  "meal_slots": ["mon_hap", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "man", "dam_da", "thom"],
+    "dish_type": ["hap", "mon_chay", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 15, "cook_minutes": 12 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 116,
+    "protein_g": 2.9,
+    "carbs_g": 14.8,
+    "fat_g": 5.4,
+    "fiber_g": 5.8,
+    "sodium_mg": 440
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ca-tim",
+      "name": "Cà tím",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "bổ múi cau vừa ăn, ngâm nước muối loãng chống thâm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nam-meo",
+      "name": "Nấm mèo",
+      "quantity": 20,
+      "unit": "g",
+      "preparation": "ngâm nở mềm, xé miếng vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-chuong-xanh",
+      "name": "Ớt chuông xanh",
+      "quantity": 60,
+      "unit": "g",
+      "preparation": "bỏ hạt, thái miếng vuông",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tay",
+      "name": "Hành tây",
+      "quantity": 0.5,
+      "unit": "cu",
+      "preparation": "thái múi mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-hao",
+      "name": "Dầu hào",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false,
+      "note": "dùng dầu hào chay nếu ăn thuần chay"
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 0.5,
+      "unit": "muong_canh",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Cà tím cắt múi, ngâm nước muối rồi vớt ráo; nấm mèo ngâm nở, hành tây và ớt chuông xanh cắt miếng vừa ăn.",
+      "duration_minutes": 12
+    },
+    {
+      "step": 2,
+      "instruction": "Trộn cà tím, nấm mèo, ớt chuông, hành tây và tỏi băm cùng dầu hào, nước tương và chút dầu ăn.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 3,
+      "instruction": "Xếp hỗn hợp vào giấy bạc hoặc đĩa sâu lòng, đặt vào xửng hấp cách thủy khoảng 10-12 phút đến khi cà tím chín mềm ngấm đậm gia vị.",
+      "duration_minutes": 12
+    }
+  ],
+  "images": [
+    {
+      "path": "images/ca-tim-hap-nam-meo.jpg",
+      "alt": "Cà tím vỏ tím óng hấp cùng nấm mèo, hành tây và ớt chuông xanh trong giấy bạc",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Albergina_Casa_Ru.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Albergina Casa Ru.jpg — Francesc Fort, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Hấp bọc giấy bạc giúp cà tím giữ trọn hơi nước ngọt, không bị hút nhiều dầu mỡ."
+}
