@@ -1,0 +1,85 @@
+{
+  "id": "cai-thia-hap",
+  "name": "Cải thìa hấp",
+  "regional_name": "Cải chíp hấp nguyên cây (Miền Bắc)",
+  "region": ["nam"],
+  "meal_slots": ["mon_hap", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh"],
+    "dish_type": ["hap", "mon_chay", "mon_thanh_dam"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 5 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 34,
+    "protein_g": 2.4,
+    "carbs_g": 4.2,
+    "fat_g": 0.9,
+    "fiber_g": 1.6,
+    "sodium_mg": 310
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "cai-thia",
+      "name": "Cải thìa",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "cắt bớt gốc, tách nhẹ hoặc bổ đôi từng cây, rửa sạch kẽ bẹ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-me",
+      "name": "Dầu mè",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 500,
+      "unit": "ml",
+      "is_optional": false,
+      "note": "dùng để hấp"
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Cải thìa chọn cây non đồng đều, rửa sạch cát ở phần gốc bẹ rồi để ráo.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước trong nồi hấp, xếp cải thìa lên xửng sao cho hơi nước tỏa đều.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Hấp lửa lớn khoảng 4-5 phút đến khi phần bẹ trắng hơi trong mềm và lá vẫn xanh mướt, gắp ra đĩa và phết thêm vài giọt dầu mè nếu thích.",
+      "duration_minutes": 5
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cai-thia-hap.jpg",
+      "alt": "Đĩa cải thìa nguyên cây hấp chín bẹ trắng xanh tươi bóng đẹp",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Steamed_Bok_Choy_(4233203403).jpg",
+    "note": "Ảnh Wikimedia Commons: File:Steamed Bok Choy (4233203403).jpg — Jamie from Toronto, ON, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Hấp nhanh trên lửa lớn giúp giữ trọn vị ngọt và độ giòn của bẹ cải."
+}

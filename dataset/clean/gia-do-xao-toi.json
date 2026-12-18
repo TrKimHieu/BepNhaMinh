@@ -1,0 +1,91 @@
+{
+  "id": "gia-do-xao-toi",
+  "name": "Giá đỗ xào tỏi",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["xao", "mon_chay", "mon_nhanh", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 6, "cook_minutes": 3 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 98,
+    "protein_g": 4.0,
+    "carbs_g": 7.6,
+    "fat_g": 7.1,
+    "fiber_g": 2.4,
+    "sodium_mg": 350
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "gia-do",
+      "name": "Giá đỗ",
+      "quantity": 260,
+      "unit": "g",
+      "preparation": "nhặt bỏ vỏ đậu, rửa sạch và vẩy thật ráo nước",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Giá đỗ rửa nhẹ tay cho sạch vỏ đậu xanh rồi để rổ thật ráo nước.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 2,
+      "instruction": "Đun nóng chảo với dầu ăn, phi thơm tỏi băm trên lửa lớn.",
+      "duration_minutes": 1
+    },
+    {
+      "step": 3,
+      "instruction": "Trút giá đỗ vào đảo nhanh tay khoảng 1-2 phút, nêm nước tương và hạt nêm rồi tắt bếp dọn ngay ra tô.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/gia-do-xao-toi.jpg",
+      "alt": "Tô giá đỗ trắng giòn xào tỏi phi nhanh gọn",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://www.flickr.com/photos/25802865@N08/54954118931",
+    "note": "Ảnh Flickr/Openverse: Stir-fried Bean Sprouts — chooyutshing, giấy phép Public Domain Mark 1.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Xào nhanh lửa lớn trong 90 giây giúp cọng giá giữ được độ giòn mọng."
+}

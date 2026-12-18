@@ -1,0 +1,99 @@
+{
+  "id": "can-tay-xao-hanh-tay",
+  "name": "Cần tây xào hành tây",
+  "region": ["bac"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["xao", "mon_chay", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 5 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 96,
+    "protein_g": 1.4,
+    "carbs_g": 7.6,
+    "fat_g": 7.1,
+    "fiber_g": 2.4,
+    "sodium_mg": 360
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "can-tay",
+      "name": "Cần tây",
+      "quantity": 200,
+      "unit": "g",
+      "preparation": "rửa sạch, tước xơ nhẹ, thái lát mỏng vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tay",
+      "name": "Hành tây",
+      "quantity": 1,
+      "unit": "cu",
+      "preparation": "bóc vỏ, thái hạt lựu lớn hoặc miếng vuông",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 2,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Cần tây nhặt bỏ gốc, rửa sạch cả bẹ và lá non rồi thái lát xéo mỏng; hành tây thái miếng nhỏ.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Làm nóng chảo với dầu ăn, cho hành tây và tỏi vào đảo thơm 2 phút đến khi hành tây hơi trong.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Cho cần tây vào đảo nhanh trên lửa lớn 2-3 phút, nêm hạt nêm và chút tiêu xay cho dậy mùi thơm rồi tắt bếp.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/can-tay-xao-hanh-tay.jpg",
+      "alt": "Chảo cần tây thái lát xào thơm cùng hành tây trắng thái miếng",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://www.flickr.com/photos/84335369@N00/5333358534",
+    "note": "Ảnh Flickr/Openverse: Sauteeing celery and onions — trenttsd, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Món xào thanh nhẹ, ít calo và giàu hương thơm đặc trưng của cần tây."
+}

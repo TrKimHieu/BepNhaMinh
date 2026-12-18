@@ -1,0 +1,106 @@
+{
+  "id": "bap-cai-xao-ca-rot",
+  "name": "Bắp cải xào cà rốt",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "man"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 6 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 114,
+    "protein_g": 2.4,
+    "carbs_g": 11.8,
+    "fat_g": 7.1,
+    "fiber_g": 4.1,
+    "sodium_mg": 380
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bap-cai-trang",
+      "name": "Bắp cải trắng",
+      "quantity": 280,
+      "unit": "g",
+      "preparation": "tách lá, rửa sạch, thái miếng vuông vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ca-rot",
+      "name": "Cà rốt",
+      "quantity": 70,
+      "unit": "g",
+      "preparation": "gọt vỏ, thái lát xéo mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Bắp cải thái miếng vuông cỡ 4 cm rửa sạch để ráo; cà rốt gọt vỏ thái lát xéo mỏng cho nhanh chín.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Làm nóng chảo với dầu ăn, phi thơm tỏi băm rồi cho cà rốt vào đảo 2 phút.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Cho bắp cải vào đảo nhanh trên lửa lớn 3 phút cùng nước tương, hạt nêm và chút tiêu xay rồi bày ra đĩa.",
+      "duration_minutes": 4
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bap-cai-xao-ca-rot.jpg",
+      "alt": "Đĩa bắp cải trắng xào giòn ngọt cùng cà rốt thái lát cam tươi",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/w/index.php?curid=147704895",
+    "note": "Ảnh Wikimedia Commons: Ginisang Repolyo (Sauteed Cabbage) — Ralff Nestor Nacor, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Cà rốt giúp món bắp cải thêm màu sắc và vị ngọt tự nhiên."
+}

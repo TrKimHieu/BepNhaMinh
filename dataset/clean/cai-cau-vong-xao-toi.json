@@ -1,0 +1,99 @@
+{
+  "id": "cai-cau-vong-xao-toi",
+  "name": "Cải cầu vồng xào tỏi ớt",
+  "region": ["trung", "nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "man", "cay", "thom"],
+    "dish_type": ["xao", "mon_chay", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 5 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 89,
+    "protein_g": 2.4,
+    "carbs_g": 5.4,
+    "fat_g": 7.1,
+    "fiber_g": 2.1,
+    "sodium_mg": 380
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "cai-cau-vong",
+      "name": "Cải cầu vồng",
+      "quantity": 260,
+      "unit": "g",
+      "preparation": "rửa sạch, tách cọng tím đỏ cắt khúc 3 cm riêng và lá cắt vừa ăn riêng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-hiem",
+      "name": "Ớt hiểm",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "băm nhỏ",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Cải cầu vồng rửa sạch, tách riêng phần cọng giòn màu sắc và phần lá xanh để kiểm soát độ chín.",
+      "duration_minutes": 7
+    },
+    {
+      "step": 2,
+      "instruction": "Phi thơm tỏi và ớt băm với dầu ăn trên lửa vừa, cho phần cọng cải vào đảo 2 phút.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Cho phần lá vào đảo nhanh trên lửa lớn 2 phút, nêm muối và hạt nêm rồi tắt bếp.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cai-cau-vong-xao-toi.jpg",
+      "alt": "Đĩa cải cầu vồng cọng đỏ tím xào tỏi ớt xanh bóng đẹp",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://www.flickr.com/photos/67238971@N04/6703104459",
+    "note": "Ảnh Flickr/Openverse: Rainbow chard with spicy garlic — SaucyGlo, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Xào cọng trước rồi mới cho lá giúp lá không bị nát mà cọng vẫn chín giòn."
+}

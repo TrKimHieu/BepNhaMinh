@@ -1,0 +1,92 @@
+{
+  "id": "cai-xoan-xao-toi",
+  "name": "Cải xoăn xào tỏi",
+  "regional_name": "Cải kale xào tỏi",
+  "region": ["nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "man", "thom"],
+    "dish_type": ["xao", "mon_chay", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 5 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 116,
+    "protein_g": 4.3,
+    "carbs_g": 9.8,
+    "fat_g": 7.6,
+    "fiber_g": 4.6,
+    "sodium_mg": 360
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "cai-xoan",
+      "name": "Cải xoăn",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "rửa sạch, tước bỏ bớt gân cứng giữa lá rồi cắt khúc 4 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 4,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Cải xoăn rửa sạch, tách phần lá khỏi sống cọng cứng hoặc thái mỏng phần cọng riêng để xào trước.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Phi thơm tỏi băm với dầu ăn trên lửa vừa, cho phần cọng cải xoăn vào đảo trước 2 phút.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Thêm phần lá cải xoăn cùng 2 muỗng canh nước lọc, nêm muối và hạt nêm rồi đảo đều 2-3 phút đến khi lá mềm xanh bóng.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cai-xoan-xao-toi.jpg",
+      "alt": "Đĩa cải xoăn xanh thẫm bốc khói xào tỏi băm bóng mượt",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://www.flickr.com/photos/18295242@N00/52185883",
+    "note": "Ảnh Flickr/Openverse: Garlicy Lacinato Kale — Laurel Fan, giấy phép CC BY-SA 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Cải xoăn nhiều chất xơ và vitamin K, xào thêm chút nước giúp lá mềm dễ ăn."
+}
