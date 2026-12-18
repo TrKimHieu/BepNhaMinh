@@ -586,5 +586,47 @@
     "aliases": ["Bông atisô", "Atisô"],
     "default_unit": "cai",
     "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "cu-cai-trang",
+    "name_canonical": "Củ cải trắng",
+    "aliases": ["Củ cải"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "dau-ha-lan-hat",
+    "name_canonical": "Đậu Hà Lan hạt",
+    "aliases": ["Hạt đậu Hà Lan", "Đậu Hà Lan tách hạt"],
+    "default_unit": "g",
+    "category": "hat"
+  },
+  {
+    "ingredient_id": "hanh-boaro",
+    "name_canonical": "Hành boa rô",
+    "aliases": ["Hành boaro", "Tỏi tây", "Hành poa-rô"],
+    "default_unit": "nhanh",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "mat-ong",
+    "name_canonical": "Mật ong",
+    "aliases": ["Mật ong nguyên chất"],
+    "default_unit": "muong_ca_phe",
+    "category": "gia_vi"
+  },
+  {
+    "ingredient_id": "sot-ca-chua",
+    "name_canonical": "Sốt cà chua",
+    "aliases": ["Tương cà cô đặc", "Cà chua paste"],
+    "default_unit": "g",
+    "category": "gia_vi"
+  },
+  {
+    "ingredient_id": "tuong-hot",
+    "name_canonical": "Tương hột",
+    "aliases": ["Tương đậu nành nguyên hạt"],
+    "default_unit": "muong_canh",
+    "category": "nuoc_cham"
   }
 ]
