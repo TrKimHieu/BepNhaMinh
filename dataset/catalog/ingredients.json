@@ -677,5 +677,61 @@
     "aliases": ["Rau thúi", "Đọt keo"],
     "default_unit": "g",
     "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "ca-chua-bi",
+    "name_canonical": "Cà chua bi",
+    "aliases": ["Cà bi"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "com-dua-nao",
+    "name_canonical": "Cơm dừa nạo",
+    "aliases": ["Dừa nạo", "Dừa rám nạo sợi"],
+    "default_unit": "g",
+    "category": "trai_cay"
+  },
+  {
+    "ingredient_id": "cu-cai-kho",
+    "name_canonical": "Củ cải khô",
+    "aliases": ["Củ cải sợi khô", "Xá bấu lạt"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "dau-dua",
+    "name_canonical": "Đậu đũa",
+    "aliases": ["Đậu đũa xanh"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "dau-hu-chien",
+    "name_canonical": "Đậu hũ chiên",
+    "aliases": ["Đậu phụ chiên", "Đậu phụ rán", "Đậu hũ rán"],
+    "default_unit": "mieng",
+    "category": "dau_hu"
+  },
+  {
+    "ingredient_id": "muop-khia",
+    "name_canonical": "Mướp khía",
+    "aliases": ["Mướp khía xanh", "Quả mướp khía"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "rau-don",
+    "name_canonical": "Rau dớn",
+    "aliases": ["Đọt dớn", "Rau dớn rừng"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "sa-te",
+    "name_canonical": "Sa tế",
+    "aliases": ["Dầu ớt sa tế", "Ớt sa tế"],
+    "default_unit": "muong_ca_phe",
+    "category": "gia_vi"
   }
 ]
