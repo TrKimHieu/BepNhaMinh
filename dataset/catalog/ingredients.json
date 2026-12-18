@@ -649,5 +649,33 @@
     "aliases": ["Củ dền đỏ"],
     "default_unit": "g",
     "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "bong-so-dua",
+    "name_canonical": "Bông so đũa",
+    "aliases": ["Hoa so đũa"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "cai-be-xanh",
+    "name_canonical": "Cải bẹ xanh",
+    "aliases": ["Lá cải xanh", "Cải xanh"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "ngong-cai",
+    "name_canonical": "Ngồng cải",
+    "aliases": ["Cải ngồng"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "rau-thoi",
+    "name_canonical": "Rau thối",
+    "aliases": ["Rau thúi", "Đọt keo"],
+    "default_unit": "g",
+    "category": "rau_cu"
   }
 ]
