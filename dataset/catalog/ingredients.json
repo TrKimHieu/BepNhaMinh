@@ -628,5 +628,26 @@
     "aliases": ["Tương đậu nành nguyên hạt"],
     "default_unit": "muong_canh",
     "category": "nuoc_cham"
+  },
+  {
+    "ingredient_id": "cai-cau-vong",
+    "name_canonical": "Cải cầu vồng",
+    "aliases": ["Cải Thụy Sĩ", "Swiss chard"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "cai-xoan",
+    "name_canonical": "Cải xoăn",
+    "aliases": ["Cải kale", "Cải xoăn lá xanh"],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "cu-den",
+    "name_canonical": "Củ dền",
+    "aliases": ["Củ dền đỏ"],
+    "default_unit": "g",
+    "category": "rau_cu"
   }
 ]
