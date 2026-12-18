@@ -1,0 +1,99 @@
+{
+  "id": "muop-huong-xao-nam",
+  "name": "Mướp hương xào nấm",
+  "region": ["bac", "trung"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 6 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 112,
+    "protein_g": 3.4,
+    "carbs_g": 10.6,
+    "fat_g": 7.1,
+    "fiber_g": 2.9,
+    "sodium_mg": 380
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "muop-huong",
+      "name": "Mướp hương",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "gọt vỏ, rửa sạch, cắt khúc hoặc thái miếng dài vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nam-linh-chi",
+      "name": "Nấm linh chi",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "cắt gốc, tách nhánh rửa sạch để ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 2,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Mướp hương gọt vỏ mỏng giữ lại phần xanh bên dưới để xào lên bắt mắt, cắt miếng dài vừa ăn; nấm linh chi tách nhánh rửa sạch.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Phi thơm tỏi băm với dầu ăn trên lửa lớn, cho nấm linh chi vào xào săn khoảng 2 phút.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Cho mướp hương vào đảo nhanh tay 3 phút, nêm hạt nêm và muối ăn rồi tắt bếp ngay để mướp giữ màu xanh mướt và vị ngọt thanh.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/muop-huong-xao-nam.jpg",
+      "alt": "Đĩa mướp hương xanh bóng xào cùng nấm linh chi nâu thơm ngọt",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:2016-08-20_Vegetable_dish_Fried_Loofah_with_Pholiota_Nameko_Beijing_Restaurant_anagoria.jpg",
+    "note": "Ảnh Wikimedia Commons: File:2016-08-20 Vegetable dish Fried Loofah with Pholiota Nameko Beijing Restaurant anagoria.jpg — Anagoria, giấy phép CC BY 3.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Xào nhanh ở lửa lớn để mướp không ra nước quá nhiều và không bị thâm đen."
+}

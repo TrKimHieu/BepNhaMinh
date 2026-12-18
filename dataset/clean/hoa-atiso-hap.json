@@ -1,0 +1,101 @@
+{
+  "id": "hoa-atiso-hap",
+  "name": "Hoa atisô hấp",
+  "regional_name": "Bông atisô Đà Lạt hấp",
+  "region": ["trung"],
+  "meal_slots": ["mon_hap", "mon_rau"],
+  "tags": {
+    "taste": ["thanh", "ngot", "beo", "thom"],
+    "dish_type": ["hap", "mon_chay", "mon_thanh_dam"],
+    "diet": ["chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "trung_binh",
+  "time": { "prep_minutes": 10, "cook_minutes": 25 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 118,
+    "protein_g": 4.2,
+    "carbs_g": 13.4,
+    "fat_g": 6.1,
+    "fiber_g": 6.9,
+    "sodium_mg": 240
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "hoa-atiso",
+      "name": "Hoa atisô",
+      "quantity": 2,
+      "unit": "cai",
+      "preparation": "cắt bớt đầu cánh nhọn, bổ đôi, nạo sạch phần nhụy tơ bên trong",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "chanh",
+      "name": "Chanh",
+      "quantity": 0.5,
+      "unit": "qua",
+      "preparation": "xát lên mặt cắt để atisô không bị thâm đen",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bo-lat",
+      "name": "Bơ lạt",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "đun chảy làm xốt chấm kèm",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 600,
+      "unit": "ml",
+      "is_optional": false,
+      "note": "dùng để hấp"
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Hoa atisô cắt bỏ phần cuống già và đầu gai nhọn trên các cánh ngoài, bổ đôi rồi cạo sạch lớp lông tơ ở phần nhụy; xát ngay nước cốt chanh lên mặt cắt cho khỏi thâm.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước trong nồi hấp, xếp hoa atisô lên xửng và đậy kín nắp hấp lửa vừa khoảng 22-25 phút đến khi rút thử cánh thấy mềm, phần đế hoa chín bùi.",
+      "duration_minutes": 25
+    },
+    {
+      "step": 3,
+      "instruction": "Đun chảy bơ lạt với chút muối và tiêu xay, bày hoa atisô hấp kèm lát chanh tươi để tách từng cánh chấm ăn.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/hoa-atiso-hap.jpg",
+      "alt": "Đĩa hoa atisô bổ đôi hấp chín kèm chén bơ đun chảy và lát chanh",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Steamed_artichokes_-_Flickr_-_spurekar.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Steamed artichokes - Flickr - spurekar.jpg — spurekar, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Nếu ăn thuần chay hoàn toàn có thể thay bơ chấm bằng muối tiêu chanh hoặc dầu ô liu tỏi."
+}

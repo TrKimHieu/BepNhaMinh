@@ -1,0 +1,108 @@
+{
+  "id": "rau-muong-xao-mam-ruoc",
+  "name": "Rau muống xào mắm ruốc",
+  "region": ["trung", "nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["man", "dam_da", "cay", "thom"],
+    "dish_type": ["xao", "com_gia_dinh"],
+    "diet": ["it_duong"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 5 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 118,
+    "protein_g": 4.9,
+    "carbs_g": 6.4,
+    "fat_g": 7.5,
+    "fiber_g": 3.2,
+    "sodium_mg": 680
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "rau-muong",
+      "name": "Rau muống",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "nhặt lấy phần non, rửa sạch, để ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "mam-ruoc-hue",
+      "name": "Mắm ruốc Huế",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "hòa tan với 2 muỗng canh nước lọc",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 4,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tim",
+      "name": "Hành tím",
+      "quantity": 2,
+      "unit": "cu",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-sung",
+      "name": "Ớt sừng",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "thái lát xéo",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Hòa tan mắm ruốc với 2 muỗng canh nước lọc và đường cát trắng.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 2,
+      "instruction": "Phi thơm hành tím và tỏi băm với dầu ăn trên lửa lớn, đổ chén mắm ruốc pha vào đảo sôi thơm khoảng 1 phút.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Cho rau muống và ớt sừng thái lát vào đảo thật nhanh tay trên lửa lớn khoảng 2-3 phút đến khi rau chín xanh mướt thấm đều mắm ruốc rồi tắt bếp.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/rau-muong-xao-mam-ruoc.jpg",
+      "alt": "Đĩa rau muống xào mắm ruốc đậm đà trang trí ớt sừng thái lát đỏ",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Kangkungblacan.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Kangkungblacan.jpg — Indradi Soemardjan, giấy phép CC BY 2.5. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Mắm ruốc vốn đã đậm vị nên không cần nêm thêm muối hay nước mắm."
+}
