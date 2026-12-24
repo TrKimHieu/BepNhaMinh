@@ -1,0 +1,100 @@
+{
+  "id": "cai-bo-xoi-xao-toi-ca-chua",
+  "name": "Cải bó xôi xào tỏi cà chua",
+  "regional_name": "Rau chân vịt xào tỏi cà chua (Miền Bắc)",
+  "region": ["bac", "nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 4 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 104,
+    "protein_g": 4.4,
+    "carbs_g": 7.6,
+    "fat_g": 6.8,
+    "fiber_g": 3.4,
+    "sodium_mg": 340
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "cai-bo-xoi",
+      "name": "Cải bó xôi",
+      "quantity": 280,
+      "unit": "g",
+      "preparation": "rửa sạch, cắt khúc 5 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 4,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ca-chua",
+      "name": "Cà chua",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "rửa sạch, thái lát mỏng bày viền đĩa",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Rửa sạch cải bó xôi, cắt khúc vừa ăn để ráo; cà chua thái lát bán nguyệt xếp viền đĩa.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Đun nóng dầu ăn trên lửa lớn, phi thơm tỏi băm trong 30 giây.",
+      "duration_minutes": 1
+    },
+    {
+      "step": 3,
+      "instruction": "Cho cải bó xôi vào đảo nhanh tay 2-3 phút cùng muối và hạt nêm cho rau vừa chín xanh thì trút ra đĩa có xếp cà chua.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cai-bo-xoi-xao-toi-ca-chua.jpg",
+      "alt": "Đĩa cải bó xôi xanh mướt xào tỏi băm bày kèm lát cà chua đỏ tươi",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://www.flickr.com/photos/50093642@N03/4938425293",
+    "note": "Ảnh Flickr/Openverse: Sauteed spinach — nekonomania, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Xào nhanh lửa lớn giữ cọng cải giòn ngọt, ăn kèm lát cà chua giúp cân bằng vị."
+}

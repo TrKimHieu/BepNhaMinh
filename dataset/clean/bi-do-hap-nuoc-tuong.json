@@ -1,0 +1,84 @@
+{
+  "id": "bi-do-hap-nuoc-tuong",
+  "name": "Bí đỏ hấp nước tương",
+  "regional_name": "Bí ngô hấp xì dầu (Miền Bắc)",
+  "region": ["bac", "trung"],
+  "meal_slots": ["mon_hap", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "man", "thanh"],
+    "dish_type": ["hap", "mon_chay", "mon_thanh_dam", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 15 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 62,
+    "protein_g": 2.1,
+    "carbs_g": 13.4,
+    "fat_g": 0.3,
+    "fiber_g": 1.4,
+    "sodium_mg": 380
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bi-do",
+      "name": "Bí đỏ",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "rửa sạch vỏ, bỏ ruột, giữ phần vỏ xanh mỏng rồi cắt miếng dày 2.5 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 80,
+      "unit": "ml",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Bí đỏ giữ phần vỏ xanh sạch bên ngoài, bỏ ruột và thái miếng dày đều kích thước.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 2,
+      "instruction": "Xếp bí đỏ vào tô sứ, pha nước tương, đường và 80 ml nước lọc rưới đều lên mặt bí.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Đặt tô vào xửng hấp cách thủy khoảng 14-15 phút ở lửa vừa cho bí chín mềm bùi thấm vị mặn ngọt thanh nhẹ.",
+      "duration_minutes": 15
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bi-do-hap-nuoc-tuong.jpg",
+      "alt": "Bát bí đỏ giữ vỏ hấp chín vàng mềm thấm nước tương thanh đạm",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Pumpkin_dishes_of_Japan_001.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Pumpkin dishes of Japan 001.jpg — Ocdp, giấy phép CC0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Giữ nguyên phần vỏ bí nhật non giúp miếng bí hấp không bị vỡ nát."
+}

@@ -1,0 +1,99 @@
+{
+  "id": "bap-cai-xao-nam-dong-co",
+  "name": "Bắp cải xào nấm đông cô",
+  "region": ["bac", "trung"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "man", "thom"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 6 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 110,
+    "protein_g": 3.4,
+    "carbs_g": 11.2,
+    "fat_g": 6.8,
+    "fiber_g": 3.9,
+    "sodium_mg": 410
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bap-cai-trang",
+      "name": "Bắp cải trắng",
+      "quantity": 280,
+      "unit": "g",
+      "preparation": "tách lá, xé hoặc thái miếng vuông 4 cm, rửa sạch để ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nam-dong-co",
+      "name": "Nấm đông cô",
+      "quantity": 60,
+      "unit": "g",
+      "preparation": "rửa sạch, thái lát mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Bắp cải tách lá thái miếng vuông vừa ăn, vẩy thật ráo nước; nấm đông cô thái lát mỏng.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 2,
+      "instruction": "Làm nóng dầu ăn, phi thơm tỏi băm rồi cho nấm đông cô vào xào săn trước khoảng 2 phút.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Cho bắp cải vào đảo nhanh tay trên lửa lớn cùng nước tương và hạt nêm khoảng 3-4 phút đến khi bắp cải chín giòn bóng mượt.",
+      "duration_minutes": 4
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bap-cai-xao-nam-dong-co.jpg",
+      "alt": "Đĩa bắp cải trắng xào chín giòn cùng nấm đông cô và tỏi thơm",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://www.flickr.com/photos/68147320@N02/34965377742",
+    "note": "Ảnh Flickr/Openverse: House sauteed cabbage — T.Tseng, giấy phép CC BY 2.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Xé tay bắp cải thành miếng vuông thay vì thái sợi giúp giữ độ giòn ngọt và màu xanh bóng."
+}

@@ -1,0 +1,92 @@
+{
+  "id": "bong-cai-trang-hap-ngo-tay",
+  "name": "Bông cải trắng hấp ngò tây",
+  "regional_name": "Súp lơ trắng hấp ngò tây (Miền Bắc)",
+  "region": ["bac", "nam"],
+  "meal_slots": ["mon_hap", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["hap", "mon_chay", "mon_thanh_dam", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 7 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 68,
+    "protein_g": 3.4,
+    "carbs_g": 8.6,
+    "fat_g": 2.9,
+    "fiber_g": 3.6,
+    "sodium_mg": 210
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bong-cai-trang",
+      "name": "Bông cải trắng",
+      "quantity": 320,
+      "unit": "g",
+      "preparation": "tách nhánh nhỏ vừa ăn, rửa sạch",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ngo-tay",
+      "name": "Ngò tây",
+      "quantity": 10,
+      "unit": "g",
+      "preparation": "rửa sạch, thái nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 0.5,
+      "unit": "muong_canh",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 500,
+      "unit": "ml",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Tách bông cải trắng thành các nhánh nhỏ đều nhau, rửa sạch và để ráo; ngò tây thái nhuyễn.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước trong nồi xửng, cho bông cải trắng lên khay hấp cách thủy khoảng 6-7 phút đến khi vừa chín mềm giòn.",
+      "duration_minutes": 7
+    },
+    {
+      "step": 3,
+      "instruction": "Gắp bông cải hấp ra đĩa, trộn nhẹ với muối ăn, chút dầu ăn và ngò tây thái nhuyễn cho dậy hương thanh.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bong-cai-trang-hap-ngo-tay.jpg",
+      "alt": "Đĩa bông cải trắng hấp chín mềm trộn ngò tây thái nhỏ xanh mát",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/w/index.php?curid=35764562",
+    "note": "Ảnh Wikimedia Commons: Steamed cauliflower with green sauce (curid=35764562) — Lablascovegmenu from London, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Hấp bông cải vừa chín tới giúp giữ nguyên vị ngọt tự nhiên và hàm lượng vitamin C."
+}

@@ -1,0 +1,100 @@
+{
+  "id": "cai-bo-xoi-xao-toi-chanh",
+  "name": "Cải bó xôi xào tỏi chanh",
+  "regional_name": "Rau chân vịt xào tỏi chanh (Miền Bắc)",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "chua", "thanh", "thom"],
+    "dish_type": ["xao", "mon_chay", "mon_nhanh", "mon_thanh_dam"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 4 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 98,
+    "protein_g": 4.1,
+    "carbs_g": 6.4,
+    "fat_g": 6.7,
+    "fiber_g": 3.2,
+    "sodium_mg": 320
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "cai-bo-xoi",
+      "name": "Cải bó xôi",
+      "quantity": 280,
+      "unit": "g",
+      "preparation": "nhặt sạch, cắt khúc 4 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 4,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "chanh-tuoi",
+      "name": "Chanh tươi",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "cắt múi cau để vắt lên rau khi ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Cải bó xôi rửa sạch cắt khúc vừa ăn, để ráo; chanh tươi cắt múi cau.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Làm nóng dầu ăn, cho tỏi băm vào phi thơm nhẹ trong 30 giây.",
+      "duration_minutes": 1
+    },
+    {
+      "step": 3,
+      "instruction": "Cho cải bó xôi vào đảo nhanh tay 3 phút với muối và tiêu xay, bày ra đĩa kèm múi chanh tươi để vắt trực tiếp.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cai-bo-xoi-xao-toi-chanh.jpg",
+      "alt": "Đĩa cải bó xôi xào xanh rắc tỏi băm phi và tiêu kèm múi chanh tươi",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://www.flickr.com/photos/124222897@N06/14688555082",
+    "note": "Ảnh Flickr/Openverse: Foodlander Recipe: Sauteed Spinach — FOODLANDER.COM, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Vài giọt nước cốt chanh tươi giúp cân bằng vị chát nhẹ của rau và tăng khả năng hấp thu sắt."
+}

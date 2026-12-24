@@ -1,0 +1,100 @@
+{
+  "id": "cu-den-xao-ca-rot",
+  "name": "Củ dền xào cà rốt",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "chua", "thom"],
+    "dish_type": ["xao", "mon_chay", "mon_thanh_dam"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 12, "cook_minutes": 12 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 134,
+    "protein_g": 2.9,
+    "carbs_g": 18.8,
+    "fat_g": 5.8,
+    "fiber_g": 5.4,
+    "sodium_mg": 290
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "cu-den",
+      "name": "Củ dền",
+      "quantity": 180,
+      "unit": "g",
+      "preparation": "gọt vỏ, cắt khối vuông vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ca-rot",
+      "name": "Cà rốt",
+      "quantity": 180,
+      "unit": "g",
+      "preparation": "gọt vỏ, cắt khoanh tròn dày 1.5 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "gung-tuoi",
+      "name": "Gừng tươi",
+      "quantity": 6,
+      "unit": "g",
+      "preparation": "gọt vỏ, băm nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "chanh-tuoi",
+      "name": "Chanh tươi",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "vắt lấy 1 muỗng canh nước cốt",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Củ dền và cà rốt gọt vỏ cắt khối đều nhau, hấp sơ 5 phút cho mềm bớt trước khi xào.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 2,
+      "instruction": "Đun nóng dầu ăn, phi thơm gừng băm rồi cho củ dền và cà rốt vào đảo trên lửa vừa 6 phút đến khi hơi xém cạnh.",
+      "duration_minutes": 6
+    },
+    {
+      "step": 3,
+      "instruction": "Nêm muối ăn và vắt nước cốt chanh vào đảo thêm 1 phút cho dậy hương thanh ngọt rồi bày ra đĩa.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cu-den-xao-ca-rot.jpg",
+      "alt": "Đĩa củ dền đỏ tím và cà rốt cắt khối xào bóng thơm gừng chanh",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Roasted_carrots_and_beets_in_lemon_ginger_glaze_(3805656296).jpg",
+    "note": "Ảnh Wikimedia Commons: File:Roasted carrots and beets in lemon ginger glaze (3805656296).jpg — Karen and Brad Emerson, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Hấp sơ củ dền và cà rốt trước khi áp chảo giúp phần lõi chín mềm mà không bị cháy cạnh."
+}

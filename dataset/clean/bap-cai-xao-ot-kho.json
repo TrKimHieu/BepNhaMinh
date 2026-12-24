@@ -1,0 +1,99 @@
+{
+  "id": "bap-cai-xao-ot-kho",
+  "name": "Bắp cải xào ớt khô",
+  "region": ["bac", "trung"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "cay", "man", "thom"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 5 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 102,
+    "protein_g": 2.4,
+    "carbs_g": 9.8,
+    "fat_g": 6.8,
+    "fiber_g": 3.4,
+    "sodium_mg": 380
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bap-cai-trang",
+      "name": "Bắp cải trắng",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "tách bẹ, xé miếng vuông vừa ăn rồi rửa sạch để ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-hiem",
+      "name": "Ớt hiểm",
+      "quantity": 3,
+      "unit": "qua",
+      "preparation": "dùng ớt khô cắt khúc ngắn, bỏ bớt hạt",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "đập dập",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Xé bắp cải trắng thành miếng vuông vừa ăn, bỏ phần sống gân quá cứng rồi rửa sạch, vẩy thật ráo.",
+      "duration_minutes": 9
+    },
+    {
+      "step": 2,
+      "instruction": "Đun nóng dầu ăn trên lửa vừa, phi thơm tỏi đập dập và ớt khô cắt khúc trong 30 giây.",
+      "duration_minutes": 1
+    },
+    {
+      "step": 3,
+      "instruction": "Vặn lửa lớn cho bắp cải vào xào nhanh tay 3-4 phút cùng nước tương và chút muối đến khi lá cải bóng giòn thì tắt bếp.",
+      "duration_minutes": 4
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bap-cai-xao-ot-kho.jpg",
+      "alt": "Đĩa bắp cải trắng xé miếng xào lửa lớn cùng ớt khô cắt khúc thơm cay",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://www.flickr.com/photos/68147320@N02/29586989967",
+    "note": "Ảnh Flickr/Openverse: Sauteed cabbage — T.Tseng, giấy phép CC BY 2.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Xào lửa lớn thật nhanh với ớt khô giúp bắp cải có mùi thơm cay hấp dẫn và không bị chảy nước."
+}
