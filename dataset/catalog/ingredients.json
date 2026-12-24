@@ -29,6 +29,16 @@
     "category": "hat"
   },
   {
+    "ingredient_id": "bap-nep",
+    "name_canonical": "Bắp nếp",
+    "aliases": [
+      "Ngô nếp",
+      "Bắp nếp tím trắng"
+    ],
+    "default_unit": "g",
+    "category": "hat"
+  },
+  {
     "ingredient_id": "bap-non",
     "name_canonical": "Bắp non",
     "aliases": [
@@ -139,6 +149,15 @@
       "Tinh bột sắn"
     ],
     "default_unit": "muong_canh",
+    "category": "hat"
+  },
+  {
+    "ingredient_id": "bot-nep",
+    "name_canonical": "Bột nếp",
+    "aliases": [
+      "Bột gạo nếp"
+    ],
+    "default_unit": "g",
     "category": "hat"
   },
   {
@@ -368,6 +387,16 @@
     "category": "rau_cu"
   },
   {
+    "ingredient_id": "dau-den",
+    "name_canonical": "Đậu đen",
+    "aliases": [
+      "Hạt đậu đen",
+      "Đỗ đen"
+    ],
+    "default_unit": "g",
+    "category": "hat"
+  },
+  {
     "ingredient_id": "dau-do",
     "name_canonical": "Đậu đỏ",
     "aliases": [
@@ -564,6 +593,16 @@
     "category": "gia_vi"
   },
   {
+    "ingredient_id": "hat-bi",
+    "name_canonical": "Hạt bí",
+    "aliases": [
+      "Hạt bí xanh",
+      "Hạt bí ngô"
+    ],
+    "default_unit": "g",
+    "category": "hat"
+  },
+  {
     "ingredient_id": "hat-nem",
     "name_canonical": "Hạt nêm",
     "aliases": [
@@ -572,6 +611,15 @@
     ],
     "default_unit": "muong_ca_phe",
     "category": "gia_vi"
+  },
+  {
+    "ingredient_id": "hat-oc-cho",
+    "name_canonical": "Hạt óc chó",
+    "aliases": [
+      "Nhân hạt óc chó"
+    ],
+    "default_unit": "g",
+    "category": "hat"
   },
   {
     "ingredient_id": "hat-thong",
@@ -998,6 +1046,15 @@
     ],
     "default_unit": "g",
     "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "tao-tau",
+    "name_canonical": "Táo tàu",
+    "aliases": [
+      "Táo đỏ khô"
+    ],
+    "default_unit": "qua",
+    "category": "trai_cay"
   },
   {
     "ingredient_id": "thit-ba-chi",
