@@ -1087,6 +1087,16 @@
     "category": "trai_cay"
   },
   {
+    "ingredient_id": "tau-hu-ky",
+    "name_canonical": "Tàu hũ ky",
+    "aliases": [
+      "Váng đậu",
+      "Phù trúc"
+    ],
+    "default_unit": "la",
+    "category": "dau_hu"
+  },
+  {
     "ingredient_id": "thit-ba-chi",
     "name_canonical": "Thịt ba chỉ",
     "aliases": [
