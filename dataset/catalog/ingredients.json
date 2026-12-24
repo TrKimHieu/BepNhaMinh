@@ -661,6 +661,16 @@
     "category": "rau_cu"
   },
   {
+    "ingredient_id": "khoai-mi",
+    "name_canonical": "Khoai mì",
+    "aliases": [
+      "Củ sắn",
+      "Sắn"
+    ],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
     "ingredient_id": "khoai-mon",
     "name_canonical": "Khoai môn",
     "aliases": [
@@ -723,6 +733,16 @@
     "name_canonical": "Măng tây",
     "aliases": [
       "Măng tây xanh"
+    ],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "mang-tuoi",
+    "name_canonical": "Măng tươi",
+    "aliases": [
+      "Măng tre tươi",
+      "Măng trúc tươi"
     ],
     "default_unit": "g",
     "category": "rau_cu"
@@ -912,6 +932,16 @@
     ],
     "default_unit": "muong_canh",
     "category": "nuoc_cham"
+  },
+  {
+    "ingredient_id": "ot-bot",
+    "name_canonical": "Ớt bột",
+    "aliases": [
+      "Bột ớt",
+      "Ớt bột khô"
+    ],
+    "default_unit": "muong_ca_phe",
+    "category": "gia_vi"
   },
   {
     "ingredient_id": "ot-chuong-do",
