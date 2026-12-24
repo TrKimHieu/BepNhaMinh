@@ -151,6 +151,16 @@
     "category": "gia_vi"
   },
   {
+    "ingredient_id": "ca-chua",
+    "name_canonical": "Cà chua",
+    "aliases": [
+      "Trái cà chua",
+      "Quả cà chua"
+    ],
+    "default_unit": "qua",
+    "category": "rau_cu"
+  },
+  {
     "ingredient_id": "ca-chua-bi",
     "name_canonical": "Cà chua bi",
     "aliases": [
@@ -525,6 +535,16 @@
     "category": "rau_cu"
   },
   {
+    "ingredient_id": "hanh-nhan",
+    "name_canonical": "Hạt hạnh nhân",
+    "category": "hat",
+    "default_unit": "g",
+    "aliases": [
+      "hanh nhan lat",
+      "hanh nhan rang"
+    ]
+  },
+  {
     "ingredient_id": "hanh-tay",
     "name_canonical": "Hành tây",
     "aliases": [
@@ -554,6 +574,16 @@
     "category": "gia_vi"
   },
   {
+    "ingredient_id": "hat-thong",
+    "name_canonical": "Hạt thông",
+    "aliases": [
+      "Nhân hạt thông",
+      "Pine nuts"
+    ],
+    "default_unit": "g",
+    "category": "hat"
+  },
+  {
     "ingredient_id": "hoa-atiso",
     "name_canonical": "Hoa atisô",
     "aliases": [
@@ -578,6 +608,16 @@
     "aliases": [
       "Khoai lang mật",
       "Khoai lang Nhật"
+    ],
+    "default_unit": "g",
+    "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "khoai-mon",
+    "name_canonical": "Khoai môn",
+    "aliases": [
+      "Củ khoai môn",
+      "Khoai sọ môn"
     ],
     "default_unit": "g",
     "category": "rau_cu"
@@ -765,6 +805,16 @@
     ],
     "default_unit": "nhanh",
     "category": "rau_cu"
+  },
+  {
+    "ingredient_id": "ngo-tay",
+    "name_canonical": "Ngò tây",
+    "category": "rau_cu",
+    "default_unit": "g",
+    "aliases": [
+      "mui tay",
+      "parsley"
+    ]
   },
   {
     "ingredient_id": "ngon-dau-ha-lan",
