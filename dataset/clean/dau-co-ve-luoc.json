@@ -1,0 +1,77 @@
+{
+  "id": "dau-co-ve-luoc",
+  "name": "Đậu cô ve luộc",
+  "regional_name": "Đậu que luộc (Miền Nam)",
+  "region": ["bac", "trung", "nam"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "thanh"],
+    "dish_type": ["luoc", "mon_chay", "mon_thanh_dam", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 5 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 48,
+    "protein_g": 2.4,
+    "carbs_g": 9.1,
+    "fat_g": 0.3,
+    "fiber_g": 4.1,
+    "sodium_mg": 210
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "dau-co-ve",
+      "name": "Đậu cô ve",
+      "quantity": 260,
+      "unit": "g",
+      "preparation": "tước sạch xơ hai bên cạnh quả, cắt khúc 5 cm rồi rửa sạch",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 600,
+      "unit": "ml",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Tước bỏ đầu đuôi và phần xơ dọc hai bên trái đậu cô ve, cắt khúc hoặc để nguyên trái tùy thích.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước lọc có chút muối ăn, thả đậu cô ve vào luộc mở vung ở lửa lớn khoảng 4-5 phút.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 3,
+      "instruction": "Thấy đậu chín mềm giòn và giữ màu xanh tươi thì vớt ra bát hoặc đĩa sâu lòng, dùng nóng.",
+      "duration_minutes": 1
+    }
+  ],
+  "images": [
+    {
+      "path": "images/dau-co-ve-luoc.jpg",
+      "alt": "Đĩa đậu cô ve luộc chín xanh mướt giữ độ giòn ngọt",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://www.flickr.com/photos/87232391@N00/4873832040",
+    "note": "Ảnh Flickr/Openverse: Sauteed Green Beans — Charles Haynes, giấy phép CC BY-SA 2.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Luộc mở vung với chút muối giúp đậu cô ve giữ màu xanh mướt và vị giòn ngọt."
+}

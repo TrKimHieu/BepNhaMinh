@@ -1,0 +1,99 @@
+{
+  "id": "ca-rot-xao-tuong",
+  "name": "Cà rốt xào tương",
+  "region": ["trung", "nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "man", "dam_da", "thom"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 8 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 124,
+    "protein_g": 2.9,
+    "carbs_g": 15.8,
+    "fat_g": 6.1,
+    "fiber_g": 3.8,
+    "sodium_mg": 460
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ca-rot",
+      "name": "Cà rốt",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "gọt vỏ, thái lát xéo dày 0.6 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 2,
+      "unit": "nhanh",
+      "preparation": "rửa sạch, cắt khúc ngắn",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "tuong-hot",
+      "name": "Tương hột",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "giã hoặc tán nhuyễn với chút nước",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Cà rốt gọt vỏ thái lát xéo đều độ dày; tương hột tán nhuyễn cùng đường và tiêu xay.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 2,
+      "instruction": "Đun nóng dầu ăn trên chảo lửa vừa, cho cà rốt vào áp chảo 4-5 phút đến khi hai mặt hơi xém vàng cạnh.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 3,
+      "instruction": "Rưới hỗn hợp tương hột vào đảo đều thêm 2 phút cho xốt tương áo bóng quanh miếng cà rốt, rắc hành lá rồi tắt bếp.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/ca-rot-xao-tuong.jpg",
+      "alt": "Tô cà rốt thái lát xéo áp chảo xốt tương nâu óng rắc hành lá xanh",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://www.flickr.com/photos/91873384@N04/18763924190",
+    "note": "Ảnh Flickr/Openverse: Miso-glazed carrots — dalecruse, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Áp chảo xém cạnh trước khi cho xốt tương giúp cà rốt dậy vị ngọt tự nhiên và bóng đẹp."
+}

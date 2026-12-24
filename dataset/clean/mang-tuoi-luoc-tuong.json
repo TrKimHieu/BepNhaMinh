@@ -1,0 +1,90 @@
+{
+  "id": "mang-tuoi-luoc-tuong",
+  "name": "Măng tươi luộc tương",
+  "region": ["bac", "trung"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "man", "thanh"],
+    "dish_type": ["luoc", "mon_chay", "mon_thanh_dam"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 15, "cook_minutes": 20 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 48,
+    "protein_g": 4.1,
+    "carbs_g": 7.6,
+    "fat_g": 0.4,
+    "fiber_g": 3.4,
+    "sodium_mg": 380
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "mang-tuoi",
+      "name": "Măng tươi",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "bóc bẹ già, gọt bỏ phần gốc cứng rồi thái lát vát xéo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 800,
+      "unit": "ml",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Măng tươi thái lát vát, cho vào nồi nước luộc mở vung 15 phút với chút muối rồi đổ bỏ nước luộc lần đầu và rửa sạch để khử hết vị đắng.",
+      "duration_minutes": 18
+    },
+    {
+      "step": 2,
+      "instruction": "Cho măng vào nồi cùng 150 ml nước lọc mới, nước tương và chút đường, đun sôi nhẹ 5 phút cho măng thấm vị thanh ngọt.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 3,
+      "instruction": "Vớt măng tươi đã chín mềm giòn ra bát tô, rưới chút nước tương nấu cùng rồi dùng nóng với cơm.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/mang-tuoi-luoc-tuong.jpg",
+      "alt": "Bát măng tươi thái lát luộc chín vàng nhạt thấm nước tương thanh đạm",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Japanese_nimono_of_square_bamboo_2014.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Japanese nimono of square bamboo 2014.jpg — Kentin, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Luôn luộc mở nắp và thay nước lần đầu khi chế biến măng tươi để loại bỏ độc tố tự nhiên và vị hăng."
+}

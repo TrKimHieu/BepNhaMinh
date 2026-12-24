@@ -1,0 +1,108 @@
+{
+  "id": "bi-ngoi-xao-ot-chuong",
+  "name": "Bí ngòi xào ớt chuông",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["xao", "mon_chay", "mon_nhanh", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 6 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 112,
+    "protein_g": 2.9,
+    "carbs_g": 10.2,
+    "fat_g": 7.1,
+    "fiber_g": 2.8,
+    "sodium_mg": 340
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bi-ngoi",
+      "name": "Bí ngòi",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "rửa sạch, thái khoanh tròn xéo dày 0.6 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-chuong-do",
+      "name": "Ớt chuông đỏ",
+      "quantity": 60,
+      "unit": "g",
+      "preparation": "bỏ hạt, thái sợi dài",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-chuong-xanh",
+      "name": "Ớt chuông xanh",
+      "quantity": 60,
+      "unit": "g",
+      "preparation": "bỏ hạt, thái sợi dài",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tay",
+      "name": "Hành tây",
+      "quantity": 1,
+      "unit": "cu",
+      "preparation": "bóc vỏ, thái múi mỏng",
+      "is_optional": false,
+      "note": "củ nhỏ (~60 g)"
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Bí ngòi thái lát tròn xéo; ớt chuông đỏ, xanh và hành tây thái sợi đều nhau.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 2,
+      "instruction": "Làm nóng dầu ăn trên lửa lớn, cho hành tây và ớt chuông vào đảo nhanh 2 phút.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Cho bí ngòi vào đảo đều thêm 3-4 phút cùng muối ăn và tiêu xay cho bí chín giòn ngọt rồi tắt bếp.",
+      "duration_minutes": 4
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bi-ngoi-xao-ot-chuong.jpg",
+      "alt": "Chảo bí ngòi xanh thái lát xào cùng ớt chuông đỏ xanh và hành tây tươi sáng",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://www.flickr.com/photos/37277211@N03/28849381660",
+    "note": "Ảnh Flickr/Openverse: Sauteed zucchini — adobo express, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Xào lửa lớn giúp bí ngòi vừa chín tới mà không bị ra nhiều nước."
+}
