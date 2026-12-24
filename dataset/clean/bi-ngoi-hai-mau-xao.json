@@ -1,0 +1,91 @@
+{
+  "id": "bi-ngoi-hai-mau-xao",
+  "name": "Bí ngòi hai màu xào",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["xao", "mon_chay", "mon_nhanh", "mon_thanh_dam"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 5 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 96,
+    "protein_g": 2.4,
+    "carbs_g": 7.6,
+    "fat_g": 6.8,
+    "fiber_g": 2.4,
+    "sodium_mg": 310
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bi-ngoi",
+      "name": "Bí ngòi",
+      "quantity": 2,
+      "unit": "qua",
+      "preparation": "chọn 1 trái bí ngòi xanh và 1 trái bí ngòi vàng, rửa sạch thái khoanh tròn dày 0.5 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 2,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Bí ngòi xanh và bí ngòi vàng rửa sạch để nguyên vỏ, cắt lát tròn đều dày khoảng 0.5 cm.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Làm nóng chảo với dầu ăn trên lửa vừa, phi thơm nhẹ tỏi băm trong 20 giây.",
+      "duration_minutes": 1
+    },
+    {
+      "step": 3,
+      "instruction": "Xếp các lát bí ngòi vào đảo đều trên lửa lớn khoảng 4 phút cùng muối ăn và tiêu xay đến khi mặt bí hơi xém vàng cạnh là chín.",
+      "duration_minutes": 4
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bi-ngoi-hai-mau-xao.jpg",
+      "alt": "Chảo lát bí ngòi xanh và bí ngòi vàng xào áp chảo tươi ngon",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://www.flickr.com/photos/61052907@N03/5645753567",
+    "note": "Ảnh Flickr/Openverse: Sauteed zucchini and summer squash — TheFoodGroupie, giấy phép CC BY-SA 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Kết hợp bí ngòi xanh và bí ngòi vàng giúp món xào bắt mắt và giữ độ giòn ngọt nhẹ."
+}

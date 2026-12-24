@@ -1,0 +1,91 @@
+{
+  "id": "cu-cai-trang-xao-can-tay",
+  "name": "Củ cải trắng xào cần tây",
+  "region": ["bac", "trung"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["xao", "mon_chay", "mon_thanh_dam", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 5 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 88,
+    "protein_g": 1.6,
+    "carbs_g": 6.4,
+    "fat_g": 6.6,
+    "fiber_g": 2.4,
+    "sodium_mg": 320
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "cu-cai-trang",
+      "name": "Củ cải trắng",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "gọt vỏ, bào hoặc thái sợi dài mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "can-tay",
+      "name": "Cần tây",
+      "quantity": 40,
+      "unit": "g",
+      "preparation": "rửa sạch, nhặt lá và cắt khúc ngắn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Củ cải trắng gọt vỏ rồi thái sợi dài mảnh; cần tây rửa sạch cắt khúc ngắn để ráo.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 2,
+      "instruction": "Đun nóng dầu ăn trên lửa vừa, cho củ cải trắng thái sợi vào đảo nhanh 3 phút với muối và hạt nêm cho củ cải dịu mềm mà vẫn giòn.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 3,
+      "instruction": "Thêm lá và cọng cần tây vào xào chung thêm 1 phút cho dậy hương thơm mát rồi tắt bếp, trút ra tô.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cu-cai-trang-xao-can-tay.jpg",
+      "alt": "Tô củ cải trắng bào sợi xào trong giòn điểm lá cần tây xanh tươi",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Julienned_radish_2026-08-10_celery_01.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Julienned radish 2026-08-10 celery 01.jpg — P1898, giấy phép CC BY 4.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Thái sợi củ cải mảnh đều giúp món chín nhanh và giữ được vị ngọt thanh mát."
+}

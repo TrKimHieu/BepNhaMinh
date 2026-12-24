@@ -1,0 +1,93 @@
+{
+  "id": "mang-tay-xao-hanh-toi",
+  "name": "Măng tây xào hành tỏi",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["xao", "mon_chay", "mon_nhanh", "mon_thanh_dam"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 5 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 96,
+    "protein_g": 3.2,
+    "carbs_g": 6.8,
+    "fat_g": 6.9,
+    "fiber_g": 2.8,
+    "sodium_mg": 310
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "mang-tay",
+      "name": "Măng tây",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "bỏ gốc già, cắt khúc 4-5 cm, rửa sạch",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 4,
+      "unit": "tep",
+      "preparation": "thái lát mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tay",
+      "name": "Hành tây",
+      "quantity": 1,
+      "unit": "cu",
+      "preparation": "bóc vỏ, thái múi mỏng",
+      "is_optional": true,
+      "note": "củ nhỏ (~60 g)"
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Măng tây bẻ bỏ gốc xơ, cắt khúc vừa ăn; tỏi thái lát mỏng và hành tây thái múi mỏng.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Đun nóng dầu ăn trên chảo lửa vừa, phi tỏi lát và hành tây khoảng 1 phút cho dậy mùi thơm.",
+      "duration_minutes": 1
+    },
+    {
+      "step": 3,
+      "instruction": "Tăng lửa lớn, cho măng tây và muối ăn vào đảo nhanh tay 3-4 phút đến khi cọng măng xanh bóng chín giòn.",
+      "duration_minutes": 4
+    }
+  ],
+  "images": [
+    {
+      "path": "images/mang-tay-xao-hanh-toi.jpg",
+      "alt": "Chảo măng tây xanh non cắt khúc xào cùng tỏi lát và hành thơm",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/w/index.php?curid=14791351",
+    "note": "Ảnh Wikimedia Commons: Wild-asparagus88 (curid=14791351) — Xufanc, giấy phép CC BY-SA 3.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Chọn ngọn măng tây non tước kỹ phần vỏ gốc để cọng măng giòn ngọt không bị xơ."
+}

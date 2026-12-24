@@ -1,0 +1,85 @@
+{
+  "id": "cai-bo-xoi-xao-toi-phi",
+  "name": "Cải bó xôi xào tỏi phi",
+  "regional_name": "Rau chân vịt xào tỏi lát (Miền Bắc)",
+  "region": ["bac", "nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["xao", "mon_chay", "mon_nhanh", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 4 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 96,
+    "protein_g": 4.1,
+    "carbs_g": 5.6,
+    "fat_g": 6.8,
+    "fiber_g": 3.1,
+    "sodium_mg": 310
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "cai-bo-xoi",
+      "name": "Cải bó xôi",
+      "quantity": 280,
+      "unit": "g",
+      "preparation": "nhặt bỏ lá úa, rửa sạch để ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 5,
+      "unit": "tep",
+      "preparation": "bóc vỏ, thái lát mỏng rồi phi vàng giòn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Tỏi thái lát mỏng rồi phi vàng giòn trên chảo dầu ăn ở lửa nhỏ, vớt phần tỏi phi ra giấy thấm dầu.",
+      "duration_minutes": 4
+    },
+    {
+      "step": 2,
+      "instruction": "Đun nóng phần dầu tỏi vừa phi ở lửa lớn, cho cải bó xôi vào đảo nhanh tay 2 phút cùng chút muối ăn.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Bày cải bó xôi xanh mướt ra đĩa và rắc tỏi lát phi vàng thơm lên trên trước khi dùng.",
+      "duration_minutes": 1
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cai-bo-xoi-xao-toi-phi.jpg",
+      "alt": "Đĩa cải bó xôi xào xanh bóng phủ những lát tỏi phi vàng thơm giòn",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://www.flickr.com/photos/18295242@N00/2128310714",
+    "note": "Ảnh Flickr/Openverse: Sauteed Spinach — Laurel Fan, giấy phép CC BY-SA 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Phi riêng tỏi lát cho vàng giòn rồi rắc sau cùng giúp tỏi không bị ỉu khi trộn với rau."
+}

@@ -1,0 +1,92 @@
+{
+  "id": "dau-co-ve-xao-gion",
+  "name": "Đậu cô ve xào giòn",
+  "regional_name": "Đậu que xào giòn (Miền Nam)",
+  "region": ["bac", "trung", "nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "man", "thanh"],
+    "dish_type": ["xao", "mon_chay", "mon_nhanh", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 5 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 110,
+    "protein_g": 2.6,
+    "carbs_g": 9.8,
+    "fat_g": 7.1,
+    "fiber_g": 4.1,
+    "sodium_mg": 340
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "dau-co-ve",
+      "name": "Đậu cô ve",
+      "quantity": 280,
+      "unit": "g",
+      "preparation": "tước sạch xơ, cắt khúc 5 cm, rửa ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "đập dập",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Đậu cô ve tước sạch xơ hai bên, cắt khúc dài 5 cm rồi chần nhanh qua nước sôi 30 giây và xả ráo.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Đun nóng dầu ăn, phi thơm tỏi đập dập trên lửa vừa trong 30 giây.",
+      "duration_minutes": 1
+    },
+    {
+      "step": 3,
+      "instruction": "Bật lửa lớn, cho đậu cô ve vào đảo nhanh 3-4 phút cùng muối và hạt nêm cho đậu xanh bóng giòn ráo dầu.",
+      "duration_minutes": 4
+    }
+  ],
+  "images": [
+    {
+      "path": "images/dau-co-ve-xao-gion.jpg",
+      "alt": "Đĩa đậu cô ve xanh bóng xào nhanh giữ nguyên độ giòn ngọt",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://www.flickr.com/photos/87117631@N00/20400878134",
+    "note": "Ảnh Flickr/Openverse: Sauteed Green Beans — Gary Soup, giấy phép CC BY 2.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Chần nhanh trước khi xào giúp đậu cô ve giữ màu xanh tươi và chín giòn đều."
+}

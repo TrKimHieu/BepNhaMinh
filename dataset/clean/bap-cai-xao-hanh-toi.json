@@ -1,0 +1,99 @@
+{
+  "id": "bap-cai-xao-hanh-toi",
+  "name": "Bắp cải xào hành tỏi",
+  "region": ["bac", "trung", "nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["xao", "mon_chay", "mon_nhanh", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 5 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 102,
+    "protein_g": 2.4,
+    "carbs_g": 9.9,
+    "fat_g": 6.7,
+    "fiber_g": 3.4,
+    "sodium_mg": 330
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bap-cai-trang",
+      "name": "Bắp cải trắng",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "tách lá xé miếng vừa ăn, rửa sạch để ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 4,
+      "unit": "tep",
+      "preparation": "đập dập hoặc thái lát mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 2,
+      "unit": "nhanh",
+      "preparation": "lấy phần đầu hành cắt khúc",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Bắp cải xé tay thành miếng vuông vừa ăn, bỏ gân quá dày rồi rửa sạch và để ráo nước.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Làm nóng dầu ăn, phi thơm tỏi thái lát và đầu hành cho vàng nhẹ.",
+      "duration_minutes": 1
+    },
+    {
+      "step": 3,
+      "instruction": "Bật lửa lớn cho bắp cải vào đảo nhanh tay 3-4 phút cùng muối và hạt nêm đến khi bắp cải chín trong bóng giòn.",
+      "duration_minutes": 4
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bap-cai-xao-hanh-toi.jpg",
+      "alt": "Đĩa bắp cải trắng xào chín giòn cùng tỏi thái lát vàng thơm",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://www.flickr.com/photos/68147320@N02/24295095649",
+    "note": "Ảnh Flickr/Openverse: Sauteed cabbage — T.Tseng, giấy phép CC BY 2.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Vẩy thật ráo lá bắp cải trước khi cho vào chảo để bắp cải xào giòn ngon."
+}

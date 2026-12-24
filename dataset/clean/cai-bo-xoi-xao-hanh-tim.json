@@ -1,0 +1,92 @@
+{
+  "id": "cai-bo-xoi-xao-hanh-tim",
+  "name": "Cải bó xôi xào hành tím",
+  "regional_name": "Rau chân vịt xào hành (Miền Bắc)",
+  "region": ["bac", "trung"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["xao", "mon_chay", "mon_nhanh", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 4 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 96,
+    "protein_g": 4.2,
+    "carbs_g": 5.8,
+    "fat_g": 6.7,
+    "fiber_g": 3.1,
+    "sodium_mg": 320
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "cai-bo-xoi",
+      "name": "Cải bó xôi",
+      "quantity": 280,
+      "unit": "g",
+      "preparation": "nhặt bỏ lá úa, rửa sạch để ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tim",
+      "name": "Hành tím",
+      "quantity": 2,
+      "unit": "cu",
+      "preparation": "bóc vỏ, thái lát mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Nhặt sạch cải bó xôi rửa ráo nước; hành tím thái lát mỏng.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Đun nóng dầu ăn trên lửa vừa, cho hành tím thái lát vào phi thơm dậy mùi.",
+      "duration_minutes": 1
+    },
+    {
+      "step": 3,
+      "instruction": "Vặn lửa lớn cho cải bó xôi vào đảo nhanh tay 2-3 phút với muối và hạt nêm cho rau vừa chín xanh thì tắt bếp.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cai-bo-xoi-xao-hanh-tim.jpg",
+      "alt": "Tô cải bó xôi xanh mướt xào hành tím thái lát thơm ngọt",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://www.flickr.com/photos/63669472@N00/5457867422",
+    "note": "Ảnh Flickr/Openverse: Sauteed Spinach — eekim, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Phi hành tím vừa thơm rồi xào lửa lớn giúp cải bó xôi giữ độ ngọt và màu xanh tươi."
+}
