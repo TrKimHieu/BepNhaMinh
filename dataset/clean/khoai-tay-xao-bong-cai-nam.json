@@ -1,0 +1,107 @@
+{
+  "id": "khoai-tay-xao-bong-cai-nam",
+  "name": "Khoai tây xào bông cải nấm",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "man", "thom"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 12, "cook_minutes": 10 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 172,
+    "protein_g": 5.6,
+    "carbs_g": 24.4,
+    "fat_g": 7.1,
+    "fiber_g": 4.9,
+    "sodium_mg": 380
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "khoai-tay",
+      "name": "Khoai tây",
+      "quantity": 200,
+      "unit": "g",
+      "preparation": "gọt vỏ, thái hạt lựu lớn 1.5 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bong-cai-xanh",
+      "name": "Bông cải xanh",
+      "quantity": 180,
+      "unit": "g",
+      "preparation": "tách nhánh nhỏ vừa ăn, rửa sạch",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nam-bao-ngu",
+      "name": "Nấm bào ngư",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "xé sợi bản to vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ngo-tay",
+      "name": "Ngò tây",
+      "quantity": 5,
+      "unit": "g",
+      "preparation": "rửa sạch, thái nhỏ",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Khoai tây thái hạt lựu lớn; bông cải xanh tách nhánh chần sơ 45 giây rồi để ráo, nấm bào ngư xé sợi vừa ăn.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 2,
+      "instruction": "Đun nóng dầu ăn trên lửa vừa, đảo khoai tây trước 5 phút cho chín mềm và hơi vàng cạnh.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 3,
+      "instruction": "Cho nấm bào ngư và bông cải xanh vào xào chung thêm 4 phút, nêm muối ăn và tiêu xay rồi rắc ngò tây thái nhỏ.",
+      "duration_minutes": 5
+    }
+  ],
+  "images": [
+    {
+      "path": "images/khoai-tay-xao-bong-cai-nam.jpg",
+      "alt": "Đĩa khoai tây thái khối xào cùng bông cải xanh và nấm bào ngư",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Broccoli_with_colorful_potatoes_and_oyster_mushroom.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Broccoli with colorful potatoes and oyster mushroom.jpg — Blanka Luppová, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Thái khoai tây khối đều giúp khoai chín mềm đồng thời giữ được độ bùi khi xào cùng nấm."
+}
