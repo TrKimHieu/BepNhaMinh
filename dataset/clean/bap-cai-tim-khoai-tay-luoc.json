@@ -1,0 +1,107 @@
+{
+  "id": "bap-cai-tim-khoai-tay-luoc",
+  "name": "Bắp cải tím khoai tây luộc",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "thanh", "beo", "thom"],
+    "dish_type": ["luoc", "mon_chay", "mon_thanh_dam"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 15 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 176,
+    "protein_g": 4.2,
+    "carbs_g": 21.6,
+    "fat_g": 8.6,
+    "fiber_g": 4.3,
+    "sodium_mg": 240
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "khoai-tay",
+      "name": "Khoai tây",
+      "quantity": 200,
+      "unit": "g",
+      "preparation": "chọn củ nhỏ, rửa sạch giữ nguyên vỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bap-cai-tim",
+      "name": "Bắp cải tím",
+      "quantity": 200,
+      "unit": "g",
+      "preparation": "thái sợi bản to, rửa sạch",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 2,
+      "unit": "tep",
+      "preparation": "thái lát mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-thong",
+      "name": "Hạt thông",
+      "quantity": 10,
+      "unit": "g",
+      "preparation": "rang thơm nhẹ",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 0.5,
+      "unit": "muong_canh",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 600,
+      "unit": "ml",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Cho khoai tây nhỏ rửa sạch vào nồi nước có chút muối, đun sôi rồi luộc lửa vừa 12-15 phút đến khi chín mềm, vớt ra đĩa.",
+      "duration_minutes": 15
+    },
+    {
+      "step": 2,
+      "instruction": "Chần bắp cải tím trong nước sôi khoảng 3 phút cho chín mềm rồi vớt ra ráo nước.",
+      "duration_minutes": 4
+    },
+    {
+      "step": 3,
+      "instruction": "Xóc nhẹ bắp cải tím luộc với tỏi lát phi nhanh trong chút dầu ăn, bày cạnh khoai tây bi và rắc hạt thông rang.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bap-cai-tim-khoai-tay-luoc.jpg",
+      "alt": "Đĩa khoai tây bi luộc nguyên vỏ kèm bắp cải tím trộn tỏi và hạt thông",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Boiled_potatoes_and_garlic_red_cabbage_with_pine_nuts_(7900483050).jpg",
+    "note": "Ảnh Wikimedia Commons: File:Boiled potatoes and garlic red cabbage with pine nuts (7900483050).jpg — Lablascovegmenu from London, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Giữ nguyên vỏ khoai tây bi khi luộc giúp giữ trọn dưỡng chất và không bị bở nát."
+}

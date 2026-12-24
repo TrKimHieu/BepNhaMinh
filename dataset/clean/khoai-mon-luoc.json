@@ -1,0 +1,77 @@
+{
+  "id": "khoai-mon-luoc",
+  "name": "Khoai môn luộc",
+  "regional_name": "Khoai sọ luộc",
+  "region": ["bac", "trung", "nam"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "thanh", "beo"],
+    "dish_type": ["luoc", "mon_chay", "mon_thanh_dam", "mon_phu"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 20 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 168,
+    "protein_g": 2.3,
+    "carbs_g": 39.6,
+    "fat_g": 0.3,
+    "fiber_g": 6.2,
+    "sodium_mg": 160
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "khoai-mon",
+      "name": "Khoai môn",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "rửa sạch đất, gọt vỏ rồi cắt khoanh tròn dày 2-3 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 700,
+      "unit": "ml",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Gọt vỏ khoai môn dưới vòi nước chảy hoặc đeo găng tay để tránh ngứa, rửa sạch nhựa rồi cắt khúc vừa ăn.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Xếp khoai môn vào nồi cùng nước lọc ngập mặt và chút muối ăn, đun sôi rồi hạ lửa vừa luộc khoảng 18-20 phút.",
+      "duration_minutes": 20
+    },
+    {
+      "step": 3,
+      "instruction": "Xiên thử đầu đũa thấy khoai chín bở mềm thì chắt ráo nước, để ấm rồi gắp ra tô thưởng thức.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/khoai-mon-luoc.jpg",
+      "alt": "Tô khoanh khoai môn luộc chín bở trắng ngà",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/w/index.php?curid=125604639",
+    "note": "Ảnh Wikimedia Commons: Boiled taro (curid=125604639) — Rtnf, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam & USDA."
+  },
+  "notes": "Luộc khoai chín kỹ giúp khử hết chất gây ngứa cổ và làm khoai thơm bùi hơn."
+}
