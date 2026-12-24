@@ -64,12 +64,11 @@
       "is_optional": false
     },
     {
-      "ingredient_id": "dau-hao",
-      "name": "Dầu hào",
+      "ingredient_id": "dau-hao-chay",
+      "name": "Dầu hào chay",
       "quantity": 1,
       "unit": "muong_canh",
-      "is_optional": false,
-      "note": "dùng dầu hào chay cho món thuần chay"
+      "is_optional": false
     },
     {
       "ingredient_id": "dau-an",
@@ -99,7 +98,7 @@
     },
     {
       "step": 3,
-      "instruction": "Cho củ sen và cần tây vào đảo nhanh tay trên lửa lớn, nêm dầu hào và hạt nêm rồi xào thêm 2-3 phút, tắt bếp.",
+      "instruction": "Cho củ sen và cần tây vào đảo nhanh tay trên lửa lớn, nêm dầu hào chay và hạt nêm rồi xào thêm 2-3 phút, tắt bếp.",
       "duration_minutes": 3
     }
   ],

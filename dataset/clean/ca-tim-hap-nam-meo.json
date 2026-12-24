@@ -47,10 +47,11 @@
     {
       "ingredient_id": "hanh-tay",
       "name": "Hành tây",
-      "quantity": 0.5,
+      "quantity": 1,
       "unit": "cu",
       "preparation": "thái múi mỏng",
-      "is_optional": false
+      "is_optional": false,
+      "note": "củ nhỏ (~60 g)"
     },
     {
       "ingredient_id": "toi",
@@ -61,12 +62,11 @@
       "is_optional": false
     },
     {
-      "ingredient_id": "dau-hao",
-      "name": "Dầu hào",
+      "ingredient_id": "dau-hao-chay",
+      "name": "Dầu hào chay",
       "quantity": 1,
       "unit": "muong_canh",
-      "is_optional": false,
-      "note": "dùng dầu hào chay nếu ăn thuần chay"
+      "is_optional": false
     },
     {
       "ingredient_id": "nuoc-tuong",
@@ -91,7 +91,7 @@
     },
     {
       "step": 2,
-      "instruction": "Trộn cà tím, nấm mèo, ớt chuông, hành tây và tỏi băm cùng dầu hào, nước tương và chút dầu ăn.",
+      "instruction": "Trộn cà tím, nấm mèo, ớt chuông, hành tây và tỏi băm cùng dầu hào chay, nước tương và chút dầu ăn.",
       "duration_minutes": 3
     },
     {

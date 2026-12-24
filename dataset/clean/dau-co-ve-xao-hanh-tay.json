@@ -68,12 +68,11 @@
       "is_optional": false
     },
     {
-      "ingredient_id": "dau-hao",
-      "name": "Dầu hào",
+      "ingredient_id": "dau-hao-chay",
+      "name": "Dầu hào chay",
       "quantity": 1,
       "unit": "muong_canh",
-      "is_optional": false,
-      "note": "dùng dầu hào chay nếu ăn thuần chay"
+      "is_optional": false
     }
   ],
   "steps": [
@@ -89,7 +88,7 @@
     },
     {
       "step": 3,
-      "instruction": "Cho đậu cô ve vào xào trên lửa lớn, nêm nước tương và dầu hào rồi đảo đều thêm 4 phút cho đậu chín mềm giòn, rắc mè trắng rang rồi tắt bếp.",
+      "instruction": "Cho đậu cô ve vào xào trên lửa lớn, nêm nước tương và dầu hào chay rồi đảo đều thêm 4 phút cho đậu chín mềm giòn, rắc mè trắng rang rồi tắt bếp.",
       "duration_minutes": 5
     }
   ],

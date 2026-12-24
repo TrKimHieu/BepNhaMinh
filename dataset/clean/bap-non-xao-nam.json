@@ -73,12 +73,11 @@
       "is_optional": false
     },
     {
-      "ingredient_id": "dau-hao",
-      "name": "Dầu hào",
+      "ingredient_id": "dau-hao-chay",
+      "name": "Dầu hào chay",
       "quantity": 1,
       "unit": "muong_canh",
-      "is_optional": false,
-      "note": "dùng dầu hào chay nếu ăn thuần chay"
+      "is_optional": false
     },
     {
       "ingredient_id": "dau-an",
@@ -108,7 +107,7 @@
     },
     {
       "step": 3,
-      "instruction": "Cho bắp non, đậu cô ve, măng tây và ớt chuông vàng vào đảo đều, nêm dầu hào và hạt nêm rồi xào nhanh thêm 3 phút cho rau củ thấm vị và chín giòn.",
+      "instruction": "Cho bắp non, đậu cô ve, măng tây và ớt chuông vàng vào đảo đều, nêm dầu hào chay và hạt nêm rồi xào nhanh thêm 3 phút cho rau củ thấm vị và chín giòn.",
       "duration_minutes": 5
     }
   ],

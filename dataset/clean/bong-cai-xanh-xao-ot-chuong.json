@@ -40,10 +40,11 @@
     {
       "ingredient_id": "hanh-tay",
       "name": "Hành tây",
-      "quantity": 0.5,
+      "quantity": 1,
       "unit": "cu",
       "preparation": "bóc vỏ, thái múi mỏng",
-      "is_optional": false
+      "is_optional": false,
+      "note": "củ nhỏ (~60 g)"
     },
     {
       "ingredient_id": "toi",

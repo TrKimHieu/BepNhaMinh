@@ -30,11 +30,11 @@
       "is_optional": false
     },
     {
-      "ingredient_id": "chanh",
-      "name": "Chanh",
-      "quantity": 0.5,
+      "ingredient_id": "chanh-tuoi",
+      "name": "Chanh tươi",
+      "quantity": 1,
       "unit": "qua",
-      "preparation": "xát lên mặt cắt để atisô không bị thâm đen",
+      "preparation": "cắt đôi, dùng 1 nửa xát mặt cắt chống thâm, nửa còn lại cắt lát ăn kèm",
       "is_optional": false
     },
     {

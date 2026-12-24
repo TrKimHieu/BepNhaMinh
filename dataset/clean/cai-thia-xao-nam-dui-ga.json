@@ -53,12 +53,11 @@
       "is_optional": false
     },
     {
-      "ingredient_id": "dau-hao",
-      "name": "Dầu hào",
+      "ingredient_id": "dau-hao-chay",
+      "name": "Dầu hào chay",
       "quantity": 1,
       "unit": "muong_canh",
-      "is_optional": false,
-      "note": "dùng dầu hào chay nếu ăn thuần chay"
+      "is_optional": false
     },
     {
       "ingredient_id": "hat-nem",
@@ -81,7 +80,7 @@
     },
     {
       "step": 3,
-      "instruction": "Cho cải thìa vào đảo nhanh tay trên lửa lớn, nêm dầu hào và hạt nêm rồi xào thêm 2-3 phút đến khi cải xanh bóng vừa chín tới.",
+      "instruction": "Cho cải thìa vào đảo nhanh tay trên lửa lớn, nêm dầu hào chay và hạt nêm rồi xào thêm 2-3 phút đến khi cải xanh bóng vừa chín tới.",
       "duration_minutes": 3
     }
   ],

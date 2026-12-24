@@ -61,12 +61,11 @@
       "is_optional": false
     },
     {
-      "ingredient_id": "dau-hao",
-      "name": "Dầu hào",
+      "ingredient_id": "dau-hao-chay",
+      "name": "Dầu hào chay",
       "quantity": 1,
       "unit": "muong_canh",
-      "is_optional": false,
-      "note": "dùng dầu hào chay nếu ăn thuần chay"
+      "is_optional": false
     },
     {
       "ingredient_id": "nuoc-tuong",
@@ -89,7 +88,7 @@
     },
     {
       "step": 3,
-      "instruction": "Cho cải rổ vào đảo nhanh cùng dầu hào và nước tương thêm 2 phút, bày ra đĩa xanh thẫm rồi rắc mè trắng rang thơm.",
+      "instruction": "Cho cải rổ vào đảo nhanh cùng dầu hào chay và nước tương thêm 2 phút, bày ra đĩa xanh thẫm rồi rắc mè trắng rang thơm.",
       "duration_minutes": 3
     }
   ],

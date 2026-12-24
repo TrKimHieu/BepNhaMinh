@@ -6,7 +6,7 @@
   "tags": {
     "taste": ["ngot", "beo", "man", "thanh"],
     "dish_type": ["xao", "com_gia_dinh", "mon_nhanh"],
-    "diet": ["chay", "it_duong", "de_tieu_hoa"]
+    "diet": ["it_duong", "de_tieu_hoa"]
   },
   "difficulty": "de",
   "time": { "prep_minutes": 10, "cook_minutes": 6 },
