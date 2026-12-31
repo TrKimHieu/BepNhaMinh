@@ -1,0 +1,129 @@
+{
+  "id": "ca-huong-chien-sa-nghe",
+  "name": "Cá hường chiên sả nghệ",
+  "region": ["nam"],
+  "meal_slots": ["mon_chinh", "mon_chien"],
+  "tags": {
+    "taste": ["man", "cay", "thom"],
+    "dish_type": ["chien", "mon_truyen_thong", "dua_com"],
+    "diet": []
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 15, "cook_minutes": 20 },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 218,
+    "protein_g": 19.6,
+    "carbs_g": 4.8,
+    "fat_g": 13.4,
+    "fiber_g": 0.9,
+    "sodium_mg": 540
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ca-huong",
+      "name": "Cá hường",
+      "quantity": 500,
+      "unit": "g",
+      "preparation": "Đánh vảy, bỏ mang và ruột, rửa sạch, khứa vài đường chéo trên thân cá để thấm gia vị",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "sa-cay",
+      "name": "Sả cây",
+      "quantity": 4,
+      "unit": "nhanh",
+      "preparation": "Phần gốc băm nhuyễn ướp cá, phần ngọn đập dập nhét bụng cá",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 4,
+      "unit": "tep",
+      "preparation": "Bóc vỏ, băm nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-hiem",
+      "name": "Ớt hiểm",
+      "quantity": 2,
+      "unit": "qua",
+      "preparation": "Rửa sạch, băm nhuyễn",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "bot-nghe",
+      "name": "Bột nghệ",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "chanh-tuoi",
+      "name": "Chanh tươi",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "Cắt múi vắt ăn kèm hoặc pha nước chấm",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 3,
+      "unit": "muong_canh",
+      "preparation": "Dùng chiên cá",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Sơ chế và ướp cá: Trộn đều 1/2 muỗng cà phê muối, 1 muỗng cà phê hạt nêm, 1 muỗng cà phê bột nghệ, sả băm, tỏi băm và ớt băm. Chà xát đều hỗn hợp lên mình cá và các đường khứa, nhét phần ngọn sả đập dập vào bụng cá rồi ướp 15 phút.",
+      "duration_minutes": 15
+    },
+    {
+      "step": 2,
+      "instruction": "Chiên vàng mặt 1: Làm nóng 3 muỗng canh dầu ăn trong chảo chống dính ở lửa vừa, gạt bớt phần sả tỏi bám ngoài da cá (giữ lại) rồi xếp cá vào chiên khoảng 7–8 phút đến khi một mặt vàng giòn.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 3,
+      "instruction": "Chiên mặt 2 và phi sả tỏi: Trở mặt cá chiên tiếp 7–8 phút cho chín vàng đều hai mặt thì gắp ra đĩa lót giấy thấm dầu. Dùng phần dầu nóng còn lại phi nhanh chỗ sả tỏi ướp còn dư khoảng 2 phút cho vàng thơm rồi rải lên mình cá.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 4,
+      "instruction": "Trình bày: Dọn cá hường chiên sả nghệ ra đĩa ăn nóng kèm cơm trắng, rau sống, dưa leo và nước mắm chua ngọt.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/ca-huong-chien-sa-nghe.jpg",
+      "alt": "Cá hường chiên sả nghệ vàng giòn thơm lừng",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=128). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=128, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2020/03/ca-huong-chien-sa-nghe.webp"
+  }
+}

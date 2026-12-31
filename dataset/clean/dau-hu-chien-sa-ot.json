@@ -1,0 +1,143 @@
+{
+  "id": "dau-hu-chien-sa-ot",
+  "name": "Đậu hũ chiên sả ớt",
+  "regional_name": "Đậu phụ rán sả ớt (Miền Bắc)",
+  "region": [
+    "nam"
+  ],
+  "meal_slots": [
+    "mon_chinh",
+    "mon_chien"
+  ],
+  "tags": {
+    "taste": [
+      "man",
+      "cay",
+      "thom",
+      "beo"
+    ],
+    "dish_type": [
+      "chien",
+      "dua_com"
+    ],
+    "diet": [
+      "thuan_chay"
+    ]
+  },
+  "difficulty": "de",
+  "time": {
+    "prep_minutes": 15,
+    "cook_minutes": 15
+  },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 355,
+    "protein_g": 17.9,
+    "carbs_g": 9.2,
+    "fat_g": 27.1,
+    "fiber_g": 1.9,
+    "sodium_mg": 649
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "dau-hu-chien",
+      "name": "Đậu hũ chiên",
+      "quantity": 4,
+      "unit": "mieng",
+      "preparation": "Chọn miếng lớn (~100g/miếng), khứa vài đường chéo trên bề mặt cho dễ thấm gia vị",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "sa-cay",
+      "name": "Sả cây",
+      "quantity": 3,
+      "unit": "nhanh",
+      "preparation": "Bóc bẹ già, rửa sạch, băm nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-sung",
+      "name": "Ớt sừng",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "Rửa sạch, bỏ hạt, băm nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-boaro",
+      "name": "Hành boa rô",
+      "quantity": 1,
+      "unit": "nhanh",
+      "preparation": "Rửa sạch, băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 2,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1.5,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-nghe",
+      "name": "Bột nghệ",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "bot-ngot",
+      "name": "Bột ngọt",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Ướp đậu hũ: Trộn 1/2 lượng sả băm, 1/2 lượng ớt băm, 1/2 muỗng cà phê muối, 1/2 muỗng cà phê bột nghệ và 1/2 muỗng cà phê bột ngọt. Thoa đều hỗn hợp lên các mặt và rãnh khứa của miếng đậu hũ, ướp 15 phút cho thấm.",
+      "duration_minutes": 15
+    },
+    {
+      "step": 2,
+      "instruction": "Chiên giòn đậu hũ: Làm nóng 1.5 muỗng canh dầu ăn trên chảo ở lửa vừa, cho đậu hũ vào chiên mỗi mặt khoảng 4–5 phút đến khi vỏ ngoài vàng giòn đều hai mặt thì gắp ra đĩa lót giấy thấm dầu.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 3,
+      "instruction": "Phi thơm sả ớt: Cho 1/2 muỗng canh dầu ăn còn lại vào chảo ở lửa vừa, phi thơm phần sả băm, ớt băm và hành boa rô còn dư khoảng 3 phút cho vàng thơm rồi nêm 1.5 muỗng canh nước tương đảo nhanh 1 phút. Rải đều hỗn hợp sả ớt lên mặt đậu hũ và dùng nóng với cơm.",
+      "duration_minutes": 5
+    }
+  ],
+  "images": [
+    {
+      "path": "images/dau-hu-chien-sa-ot.jpg",
+      "alt": "Đậu hũ chiên sả ớt vàng giòn thơm lừng",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=138, bỏ tên thương hiệu gia vị). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=138, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2015/08/dauhuchiensaot3.png"
+  }
+}

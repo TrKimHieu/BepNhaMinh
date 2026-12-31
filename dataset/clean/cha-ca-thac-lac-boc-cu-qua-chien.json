@@ -1,0 +1,164 @@
+{
+  "id": "cha-ca-thac-lac-boc-cu-qua-chien",
+  "name": "Chả cá thác lác bọc củ quả chiên",
+  "region": [
+    "nam"
+  ],
+  "meal_slots": [
+    "mon_chinh",
+    "mon_chien"
+  ],
+  "tags": {
+    "taste": [
+      "thom",
+      "beo",
+      "ngot",
+      "man"
+    ],
+    "dish_type": [
+      "chien",
+      "an_choi"
+    ],
+    "diet": []
+  },
+  "difficulty": "trung_binh",
+  "time": {
+    "prep_minutes": 25,
+    "cook_minutes": 12
+  },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 252,
+    "protein_g": 13.8,
+    "carbs_g": 16.4,
+    "fat_g": 14.6,
+    "fiber_g": 1.8,
+    "sodium_mg": 740
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ca-thac-lac",
+      "name": "Cá thác lác",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "Thịt cá nạo tươi quết dẻo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "gio-song",
+      "name": "Giò sống",
+      "quantity": 80,
+      "unit": "g",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bap-non",
+      "name": "Bắp non",
+      "quantity": 50,
+      "unit": "g",
+      "preparation": "Chần chín tới, để ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ca-rot",
+      "name": "Cà rốt",
+      "quantity": 50,
+      "unit": "g",
+      "preparation": "Gọt vỏ, cắt thanh cỡ ngón tay út, chần chín tới",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bong-cai-xanh",
+      "name": "Bông cải xanh",
+      "quantity": 50,
+      "unit": "g",
+      "preparation": "Tách nhánh nhỏ, chần sơ nước sôi",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "la-chuc",
+      "name": "Lá chúc",
+      "quantity": 4,
+      "unit": "la",
+      "preparation": "Thái sợi thật mịn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-sung",
+      "name": "Ớt sừng",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "Bỏ hạt, băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-chien-gion",
+      "name": "Bột chiên giòn",
+      "quantity": 40,
+      "unit": "g",
+      "preparation": "Pha sệt với 50ml nước lọc",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-chien-xu",
+      "name": "Bột chiên xù",
+      "quantity": 30,
+      "unit": "g",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "xot-mayonnaise",
+      "name": "Xốt mayonnaise",
+      "quantity": 2,
+      "unit": "muong_canh",
+      "preparation": "Chấm kèm",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "tuong-ot",
+      "name": "Tương ớt",
+      "quantity": 1.5,
+      "unit": "muong_canh",
+      "preparation": "Chấm kèm",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 3,
+      "unit": "muong_canh",
+      "preparation": "Dầu chiên thấm vào khẩu phần",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Quết chả cá và bọc rau củ: Quết đều cá thác lác với giò sống, lá chúc băm nhỏ và ớt sừng băm. Dàn mỏng từng phần chả cá rồi bọc đều quanh thanh cà rốt, bắp non và nhánh bông cải xanh đã chần.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 2,
+      "instruction": "Áo bột giòn và bột xù: Nhúng từng viên chả cá bọc củ quả qua bột chiên giòn pha sệt rồi lăn nhẹ qua lớp bột chiên xù.",
+      "duration_minutes": 4
+    },
+    {
+      "step": 3,
+      "instruction": "Chiên vàng giòn: Chiên trong dầu nóng lửa vừa khoảng 5–6 phút đến khi lớp ngoài vàng giòn thơm mùi lá chúc, vớt ra giấy thấm dầu. Cắt đôi khoe màu rau củ đẹp mắt, chấm mayonnaise trộn tương ớt.",
+      "duration_minutes": 6
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cha-ca-thac-lac-boc-cu-qua-chien.jpg",
+      "alt": "Chả cá thác lác lá chúc bọc bắp non cà rốt bông cải xanh chiên vàng giòn",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=993, bỏ tên thương hiệu gia vị). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=993, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2020/04/cha-ca-thac-lac-boc-cu-qua-chien.webp"
+  }
+}

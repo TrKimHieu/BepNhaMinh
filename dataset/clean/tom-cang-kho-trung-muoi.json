@@ -1,0 +1,177 @@
+{
+  "id": "tom-cang-kho-trung-muoi",
+  "name": "Tôm càng kho trứng muối",
+  "region": [
+    "nam"
+  ],
+  "meal_slots": [
+    "mon_chinh",
+    "mon_kho"
+  ],
+  "tags": {
+    "taste": [
+      "beo",
+      "man",
+      "ngot",
+      "dam_da"
+    ],
+    "dish_type": [
+      "kho",
+      "dua_com"
+    ],
+    "diet": []
+  },
+  "difficulty": "trung_binh",
+  "time": {
+    "prep_minutes": 15,
+    "cook_minutes": 20
+  },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 292,
+    "protein_g": 28.4,
+    "carbs_g": 10.6,
+    "fat_g": 15.0,
+    "fiber_g": 1.1,
+    "sodium_mg": 725
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "tom-cang",
+      "name": "Tôm càng xanh",
+      "quantity": 600,
+      "unit": "g",
+      "preparation": "Cắt bớt râu và càng nhỏ, chẻ lưng rút chỉ đen, lấy gạch tôm riêng vào chén",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "trung-muoi",
+      "name": "Trứng muối",
+      "quantity": 2,
+      "unit": "cai",
+      "preparation": "Lấy lòng đỏ hấp chín 10 phút, tán nhuyễn trộn cùng gạch tôm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-dua-tuoi",
+      "name": "Nước dừa tươi",
+      "quantity": 250,
+      "unit": "ml",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-bap",
+      "name": "Bột bắp",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Áo mỏng lên thân tôm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bo-lat",
+      "name": "Bơ lạt",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 2,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ruou-trang",
+      "name": "Rượu trắng",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-mam",
+      "name": "Nước mắm",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-ngot",
+      "name": "Bột ngọt",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "Băm nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 2,
+      "unit": "nhanh",
+      "preparation": "Cắt khúc nhỏ",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "ot-sung",
+      "name": "Ớt sừng",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "Thái lát",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Sơ chế tôm càng và trứng muối: Chẻ lưng tôm càng, tách gạch tôm vào chén rồi trộn đều với 2 lòng đỏ trứng muối đã hấp chín tán nhuyễn và 1 muỗng canh rượu trắng. Áo nhẹ 1 muỗng canh bột bắp lên thân tôm.",
+      "duration_minutes": 12
+    },
+    {
+      "step": 2,
+      "instruction": "Chiên săn tôm càng: Làm nóng 2 muỗng canh dầu ăn ở lửa lớn vừa, phi thơm tỏi băm và ớt sừng rồi cho tôm càng vào chiên săn khoảng 4 phút đến khi vỏ chuyển đỏ cam. Rưới 1 muỗng canh nước mắm vào xốc dậy mùi.",
+      "duration_minutes": 6
+    },
+    {
+      "step": 3,
+      "instruction": "Kho với nước dừa và trứng muối: Đổ 250ml nước dừa tươi vào chảo, kho ở lửa vừa khoảng 8 phút cho tôm chín ngọt và nước rút còn một nửa. Cho hỗn hợp gạch tôm trứng muối, 1/2 muỗng cà phê bột ngọt và 1/2 muỗng cà phê tiêu vào đảo đều 3 phút cho xốt sánh béo.",
+      "duration_minutes": 11
+    },
+    {
+      "step": 4,
+      "instruction": "Hoàn thiện: Thêm 1 muỗng canh bơ lạt và hành lá vào xốc nhanh 1 phút cho bóng thơm rồi tắt bếp. Dùng nóng với cơm trắng hoặc bánh mì.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/tom-cang-kho-trung-muoi.jpg",
+      "alt": "Tôm càng xanh kho xốt trứng muối béo ngậy đỏ au",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=213, bỏ tên thương hiệu gia vị). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=213, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2022/06/tom-cang-kho-trung-muoi-880.jpg"
+  }
+}

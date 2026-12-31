@@ -1,0 +1,171 @@
+{
+  "id": "ngheu-nuong-sot-me",
+  "name": "Nghêu nướng xốt me",
+  "region": [
+    "nam"
+  ],
+  "meal_slots": [
+    "mon_chinh",
+    "mon_nuong"
+  ],
+  "tags": {
+    "taste": [
+      "chua",
+      "ngot",
+      "cay",
+      "beo"
+    ],
+    "dish_type": [
+      "nuong"
+    ],
+    "diet": []
+  },
+  "difficulty": "de",
+  "time": {
+    "prep_minutes": 20,
+    "cook_minutes": 10
+  },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 292,
+    "protein_g": 16.8,
+    "carbs_g": 18.4,
+    "fat_g": 16.8,
+    "fiber_g": 1.4,
+    "sodium_mg": 765
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ngheu",
+      "name": "Nghêu",
+      "quantity": 1200,
+      "unit": "g",
+      "preparation": "Chọn nghêu to, ngâm nhả cát, trụng sơ tách lấy nửa vỏ có thịt",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "mo-heo",
+      "name": "Mỡ heo",
+      "quantity": 50,
+      "unit": "g",
+      "preparation": "Thái hạt lựu thắng lấy mỡ nước và tóp mỡ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-phong",
+      "name": "Đậu phộng",
+      "quantity": 50,
+      "unit": "g",
+      "preparation": "Rang vàng, giã dập",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-cot-me",
+      "name": "Nước cốt me",
+      "quantity": 3,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "thom",
+      "name": "Thơm",
+      "quantity": 80,
+      "unit": "g",
+      "preparation": "Ép lấy 2 muỗng canh nước cốt thơm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "mat-ong",
+      "name": "Mật ong",
+      "quantity": 2,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xanh",
+      "name": "Tiêu xanh",
+      "quantity": 1,
+      "unit": "nhanh",
+      "preparation": "Đập dập",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-hiem",
+      "name": "Ớt hiểm",
+      "quantity": 2,
+      "unit": "qua",
+      "preparation": "Băm nhỏ",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 3,
+      "unit": "nhanh",
+      "preparation": "Thái nhỏ trộn mỡ nước làm mỡ hành",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-mam",
+      "name": "Nước mắm",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 1.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-ngot",
+      "name": "Bột ngọt",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Nấu xốt me thơm mật ong: Cho 3 muỗng canh nước cốt me, 2 muỗng canh nước cốt thơm, 2 muỗng canh mật ong, 1 muỗng canh nước mắm, 1.5 muỗng cà phê hạt nêm, 1/2 muỗng cà phê muối, 1/2 muỗng cà phê bột ngọt, tiêu xanh đập dập và ớt băm vào nồi đun lửa nhỏ 4 phút cho xốt sánh sệt.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 2,
+      "instruction": "Làm mỡ hành: Thắng mỡ heo lấy nước mỡ nóng rưới vào chén hành lá thái nhỏ tạo mỡ hành xanh thơm, giữ lại tóp mỡ giòn.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 3,
+      "instruction": "Nướng nghêu xốt me: Xếp nghêu lên vỉ nướng, múc xốt me phủ đều từng con rồi nướng lửa vừa 3–4 phút cho xốt sôi thơm và thịt nghêu săn ngọt. Rưới mỡ hành, tóp mỡ và đậu phộng rang lên trên dùng nóng.",
+      "duration_minutes": 5
+    }
+  ],
+  "images": [
+    {
+      "path": "images/ngheu-nuong-sot-me.jpg",
+      "alt": "Nghêu nướng xốt me chua ngọt phủ mỡ hành xanh và đậu phộng rang béo bùi",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=611, bỏ tên thương hiệu gia vị). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=611, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2022/08/ngheu-nuong-xot-me.jpg"
+  }
+}

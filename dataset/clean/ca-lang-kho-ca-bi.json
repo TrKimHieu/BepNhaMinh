@@ -1,0 +1,180 @@
+{
+  "id": "ca-lang-kho-ca-bi",
+  "name": "Cá lăng kho cà bi",
+  "region": [
+    "nam"
+  ],
+  "meal_slots": [
+    "mon_chinh",
+    "mon_kho"
+  ],
+  "tags": {
+    "taste": [
+      "man",
+      "chua",
+      "ngot",
+      "dam_da"
+    ],
+    "dish_type": [
+      "kho",
+      "dua_com"
+    ],
+    "diet": []
+  },
+  "difficulty": "de",
+  "time": {
+    "prep_minutes": 15,
+    "cook_minutes": 25
+  },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 258,
+    "protein_g": 23.6,
+    "carbs_g": 11.4,
+    "fat_g": 13.0,
+    "fiber_g": 1.4,
+    "sodium_mg": 1060
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ca-lang",
+      "name": "Cá lăng",
+      "quantity": 600,
+      "unit": "g",
+      "preparation": "Làm sạch nhớt bằng muối và chanh, cắt khúc dày ~2.5cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ca-chua-bi",
+      "name": "Cà chua bi",
+      "quantity": 120,
+      "unit": "g",
+      "preparation": "Rửa sạch, để nguyên quả hoặc bổ đôi",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-dua-tuoi",
+      "name": "Nước dừa tươi",
+      "quantity": 300,
+      "unit": "ml",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-mam",
+      "name": "Nước mắm",
+      "quantity": 2.5,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 1.5,
+      "unit": "muong_canh",
+      "preparation": "1 muỗng thắng caramel, 1/2 muỗng nêm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-ngot",
+      "name": "Bột ngọt",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 2,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tim",
+      "name": "Hành tím",
+      "quantity": 2,
+      "unit": "cu",
+      "preparation": "Băm nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "Băm nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-hiem",
+      "name": "Ớt hiểm",
+      "quantity": 2,
+      "unit": "qua",
+      "preparation": "Đập dập",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 3,
+      "unit": "nhanh",
+      "preparation": "Cắt khúc",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Sơ chế và ướp cá: Rửa sạch nhớt cá lăng, để ráo rồi ướp với 1/2 lượng hành tỏi băm, 2.5 muỗng canh nước mắm, 1 muỗng cà phê hạt nêm, 1/4 muỗng cà phê muối, 1/2 muỗng cà phê bột ngọt và 1/2 muỗng cà phê tiêu trong 15 phút.",
+      "duration_minutes": 15
+    },
+    {
+      "step": 2,
+      "instruction": "Thắng caramel và áp chảo sơ cá: Đun 2 muỗng canh dầu ăn và 1 muỗng canh đường ở lửa nhỏ đến khi lên màu cánh gián, phi thơm phần hành tỏi còn lại rồi xếp cá vào áp chảo sơ hai mặt khoảng 4 phút cho săn.",
+      "duration_minutes": 6
+    },
+    {
+      "step": 3,
+      "instruction": "Kho với nước dừa và cà chua bi: Đổ 300ml nước dừa tươi cùng 1/2 muỗng canh đường và ớt hiểm vào nồi, kho ở lửa nhỏ khoảng 15 phút. Cho cà chua bi vào kho tiếp 5 phút đến khi nước sánh nhẹ và cà chua vừa chín mọng, rắc hành lá rồi tắt bếp.",
+      "duration_minutes": 20
+    }
+  ],
+  "images": [
+    {
+      "path": "images/ca-lang-kho-ca-bi.jpg",
+      "alt": "Cá lăng kho cà chua bi nước dừa sánh đậm đà",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=185, bỏ tên thương hiệu gia vị). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=185, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2016/03/Ca-lang-kho-ca-bi_540-e1458227488610.jpg"
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "id": "luon-kho-cu-nen",
+  "name": "Lươn kho củ nén",
+  "regional_name": "Lươn kho hành tăm (Nghệ An - Miền Trung)",
+  "region": ["trung"],
+  "meal_slots": ["mon_chinh", "mon_kho"],
+  "tags": {
+    "taste": ["man", "cay", "thom", "dam_da"],
+    "dish_type": ["kho", "mon_truyen_thong", "dua_com"],
+    "diet": []
+  },
+  "difficulty": "trung_binh",
+  "time": { "prep_minutes": 20, "cook_minutes": 30 },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 252,
+    "protein_g": 17.5,
+    "carbs_g": 11.8,
+    "fat_g": 15.1,
+    "fiber_g": 1.8,
+    "sodium_mg": 1085
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "luon",
+      "name": "Lươn",
+      "quantity": 350,
+      "unit": "g",
+      "preparation": "Tuốt sạch nhớt bằng muối và giấm, mổ bỏ ruột, rửa sạch rồi cắt khúc ~4cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "cu-nen",
+      "name": "Củ nén",
+      "quantity": 30,
+      "unit": "g",
+      "preparation": "Rửa sạch, đập dập",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "cu-cai-trang",
+      "name": "Củ cải trắng",
+      "quantity": 200,
+      "unit": "g",
+      "preparation": "Gọt vỏ, rửa sạch, cắt miếng dày ~1.5cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-dua-tuoi",
+      "name": "Nước dừa tươi",
+      "quantity": 240,
+      "unit": "ml",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-mam",
+      "name": "Nước mắm",
+      "quantity": 2,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-mau",
+      "name": "Nước màu",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-dieu",
+      "name": "Dầu màu điều",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-hiem",
+      "name": "Ớt hiểm",
+      "quantity": 2,
+      "unit": "qua",
+      "preparation": "Rửa sạch, đập dập",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "ot-sung",
+      "name": "Ớt sừng",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "Rửa sạch, thái lát xéo",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "ngo-gai",
+      "name": "Ngò gai",
+      "quantity": 10,
+      "unit": "g",
+      "preparation": "Rửa sạch, cắt nhỏ",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Sơ chế và ướp lươn: Làm sạch nhớt lươn, cắt khúc để ráo rồi ướp với 1/2 lượng củ nén đập dập, 2 muỗng canh nước mắm, 1 muỗng canh nước màu, 1 muỗng canh đường, 1 muỗng cà phê hạt nêm, 1/2 muỗng cà phê muối và 1/2 muỗng cà phê tiêu trong 15 phút.",
+      "duration_minutes": 15
+    },
+    {
+      "step": 2,
+      "instruction": "Phi củ nén và xào săn lươn: Làm nóng 1 muỗng canh dầu ăn cùng 1 muỗng cà phê dầu màu điều trong nồi đất ở lửa vừa, phi thơm phần củ nén còn lại khoảng 2 phút. Cho lươn đã ướp vào đảo nhẹ tay 4 phút cho thịt săn lại.",
+      "duration_minutes": 6
+    },
+    {
+      "step": 3,
+      "instruction": "Kho lươn với củ cải và nước dừa: Cho củ cải trắng, ớt hiểm và 240ml nước dừa tươi vào nồi, đun sôi rồi hạ lửa nhỏ kho liu riu khoảng 20 phút cho củ cải chín mềm và nước kho sánh bóng.",
+      "duration_minutes": 20
+    },
+    {
+      "step": 4,
+      "instruction": "Hoàn thiện: Rắc ớt sừng thái lát và ngò gai cắt nhỏ lên trên rồi tắt bếp. Dùng nóng với cơm trắng và dưa giá.",
+      "duration_minutes": 4
+    }
+  ],
+  "images": [
+    {
+      "path": "images/luon-kho-cu-nen.jpg",
+      "alt": "Lươn kho củ nén củ cải thơm nồng đậm vị miền Trung",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=22). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=22, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2018/09/luon-kho-cu-nen-500-min.jpg"
+  }
+}

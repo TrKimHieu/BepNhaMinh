@@ -1,0 +1,204 @@
+{
+  "id": "cha-cua-nam-huong",
+  "name": "Chả cua nấm hương",
+  "region": [
+    "nam"
+  ],
+  "meal_slots": [
+    "mon_chinh",
+    "mon_hap"
+  ],
+  "tags": {
+    "taste": [
+      "ngot",
+      "beo",
+      "thom",
+      "man"
+    ],
+    "dish_type": [
+      "hap",
+      "dai_tiec"
+    ],
+    "diet": []
+  },
+  "difficulty": "trung_binh",
+  "time": {
+    "prep_minutes": 25,
+    "cook_minutes": 20
+  },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 246,
+    "protein_g": 18.4,
+    "carbs_g": 6.8,
+    "fat_g": 16.2,
+    "fiber_g": 1.4,
+    "sodium_mg": 820
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "thit-heo-xay",
+      "name": "Thịt heo xay",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "Thịt nạc dăm xay nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "thit-cua",
+      "name": "Thịt cua",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "Gỡ sạch mảnh vỏ, để ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "gio-song",
+      "name": "Giò sống",
+      "quantity": 50,
+      "unit": "g",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nam-dong-co",
+      "name": "Nấm đông cô",
+      "quantity": 6,
+      "unit": "cai",
+      "preparation": "Ngâm nước ấm cho nở, bỏ chân, thái chỉ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nam-meo",
+      "name": "Nấm mèo",
+      "quantity": 15,
+      "unit": "g",
+      "preparation": "Ngâm nở, rửa sạch, thái chỉ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "gia-do",
+      "name": "Giá đỗ",
+      "quantity": 70,
+      "unit": "g",
+      "preparation": "Rửa sạch, cắt khúc ngắn 1cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-sung",
+      "name": "Ớt sừng",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "Băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 2,
+      "unit": "nhanh",
+      "preparation": "Lấy gốc hành băm nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "la-chanh",
+      "name": "Lá chanh",
+      "quantity": 3,
+      "unit": "la",
+      "preparation": "Thái chỉ thật mịn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xanh",
+      "name": "Tiêu xanh",
+      "quantity": 1,
+      "unit": "nhanh",
+      "preparation": "Đập dập",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "gung-tuoi",
+      "name": "Gừng tươi",
+      "quantity": 15,
+      "unit": "g",
+      "preparation": "Thái sợi mảnh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "xot-mayonnaise",
+      "name": "Xốt mayonnaise",
+      "quantity": 2,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ruou-trang",
+      "name": "Rượu trắng",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 1.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-ngot",
+      "name": "Bột ngọt",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "tuong-ot",
+      "name": "Tương ớt",
+      "quantity": 1.5,
+      "unit": "muong_canh",
+      "preparation": "Dùng chấm kèm",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Trộn nhân chả cua: Trộn đều thịt nạc dăm xay, giò sống, thịt cua, nấm hương, nấm mèo, giá đỗ cắt nhỏ, gốc hành băm, ớt sừng băm, lá chanh thái chỉ cùng 2 muỗng canh mayonnaise, 1 muỗng canh rượu trắng, 1.5 muỗng cà phê hạt nêm, 1/2 muỗng cà phê tiêu và 1/2 muỗng cà phê bột ngọt.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Định hình và hấp chả: Ép hỗn hợp chả cua vào khuôn tròn hoặc từng chén nhỏ có phết dầu, xếp gừng sợi và tiêu xanh đập dập lên mặt. Hấp cách thủy lửa vừa 18–20 phút đến khi chả chín săn thơm.",
+      "duration_minutes": 20
+    },
+    {
+      "step": 3,
+      "instruction": "Cắt miếng và thưởng thức: Lấy chả cua nấm hương ra khỏi khuôn, cắt miếng vừa ăn, dọn nóng ăn kèm rau xà lách xoong, dưa leo và tương ớt.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cha-cua-nam-huong.jpg",
+      "alt": "Chả cua nấm hương nấm mèo hấp chín mềm dẻo béo thơm lá chanh",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=1019, bỏ tên thương hiệu gia vị). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=1019, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2018/12/cha-cua-nam-huong-500.jpg"
+  }
+}

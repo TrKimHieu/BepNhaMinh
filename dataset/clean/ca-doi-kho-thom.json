@@ -1,0 +1,196 @@
+{
+  "id": "ca-doi-kho-thom",
+  "name": "Cá đối kho thơm",
+  "regional_name": "Cá đối kho dứa (Miền Bắc)",
+  "region": [
+    "trung",
+    "nam"
+  ],
+  "meal_slots": [
+    "mon_chinh",
+    "mon_kho"
+  ],
+  "tags": {
+    "taste": [
+      "man",
+      "chua",
+      "ngot",
+      "dam_da"
+    ],
+    "dish_type": [
+      "kho",
+      "mon_truyen_thong",
+      "dua_com"
+    ],
+    "diet": []
+  },
+  "difficulty": "de",
+  "time": {
+    "prep_minutes": 15,
+    "cook_minutes": 30
+  },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 272,
+    "protein_g": 21.8,
+    "carbs_g": 14.5,
+    "fat_g": 13.8,
+    "fiber_g": 1.4,
+    "sodium_mg": 1020
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ca-doi",
+      "name": "Cá đối",
+      "quantity": 500,
+      "unit": "g",
+      "preparation": "Đánh vảy, bỏ mang và ruột, giữ trứng cá, rửa nước muối loãng để ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "thom",
+      "name": "Thơm",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "Gọt vỏ, bỏ mắt, thái lát dày ~1cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-dua-tuoi",
+      "name": "Nước dừa tươi",
+      "quantity": 300,
+      "unit": "ml",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-mam",
+      "name": "Nước mắm",
+      "quantity": 2.5,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 2,
+      "unit": "muong_canh",
+      "preparation": "Dùng thắng caramel",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-ngot",
+      "name": "Bột ngọt",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "ot-bot",
+      "name": "Ớt bột",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 2,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-dieu",
+      "name": "Dầu màu điều",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "Băm nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-hiem",
+      "name": "Ớt hiểm",
+      "quantity": 2,
+      "unit": "qua",
+      "preparation": "Đập dập",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "ot-sung",
+      "name": "Ớt sừng",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "Thái lát",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 4,
+      "unit": "nhanh",
+      "preparation": "Cắt khúc nhỏ",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Sơ chế cá đối: Làm sạch vảy và ruột cá đối nhẹ tay để giữ phần trứng, rửa sạch nước muối loãng rồi ướp sơ với 1/2 muỗng cà phê muối, 1/2 muỗng cà phê tiêu và 1/2 muỗng cà phê ớt bột trong 10 phút.",
+      "duration_minutes": 15
+    },
+    {
+      "step": 2,
+      "instruction": "Thắng caramel và làm săn cá: Đun nóng 2 muỗng canh dầu ăn và 2 muỗng canh đường ở lửa nhỏ đến khi đường chuyển màu cánh gián. Cho tỏi băm vào phi thơm, thêm 2.5 muỗng canh nước mắm rồi cho cá vào trở nhẹ hai mặt 2 phút cho thấm màu.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 3,
+      "instruction": "Kho cá với thơm và nước dừa: Xếp thơm xen kẽ với cá trong nồi đất, thêm ớt hiểm, 1 muỗng canh dầu màu điều, 1/2 muỗng cà phê bột ngọt và 300ml nước dừa tươi xâm xấp mặt cá. Đun sôi ở lửa lớn 3 phút rồi hạ lửa nhỏ kho liu riu khoảng 20 phút đến khi nước kho cạn sánh.",
+      "duration_minutes": 23
+    },
+    {
+      "step": 4,
+      "instruction": "Hoàn thiện: Tắt bếp, rắc hành lá cắt nhỏ và ớt sừng thái lát lên trên rồi dùng nóng với cơm trắng.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/ca-doi-kho-thom.jpg",
+      "alt": "Cá đối kho thơm nước dừa vàng óng đậm đà",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=286, bỏ tên thương hiệu gia vị). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=286, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2015/08/IMG_0201-ca-doi-kho-thom.png"
+  }
+}

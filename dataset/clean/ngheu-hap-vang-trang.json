@@ -1,0 +1,155 @@
+{
+  "id": "ngheu-hap-vang-trang",
+  "name": "Nghêu hấp vang trắng",
+  "region": [
+    "nam"
+  ],
+  "meal_slots": [
+    "mon_chinh",
+    "mon_hap"
+  ],
+  "tags": {
+    "taste": [
+      "beo",
+      "ngot",
+      "thom",
+      "thanh"
+    ],
+    "dish_type": [
+      "hap"
+    ],
+    "diet": []
+  },
+  "difficulty": "de",
+  "time": {
+    "prep_minutes": 15,
+    "cook_minutes": 10
+  },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 218,
+    "protein_g": 14.2,
+    "carbs_g": 9.4,
+    "fat_g": 12.6,
+    "fiber_g": 0.4,
+    "sodium_mg": 520
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ngheu",
+      "name": "Nghêu",
+      "quantity": 1000,
+      "unit": "g",
+      "preparation": "Ngâm nước muối pha ớt 1 giờ cho nhả sạch cát, chà sạch vỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ruou-vang-trang",
+      "name": "Rượu vang trắng",
+      "quantity": 150,
+      "unit": "ml",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "sua-tuoi",
+      "name": "Sữa tươi không đường",
+      "quantity": 200,
+      "unit": "ml",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bo-lat",
+      "name": "Bơ lạt",
+      "quantity": 45,
+      "unit": "g",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 6,
+      "unit": "tep",
+      "preparation": "Băm nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-sung",
+      "name": "Ớt sừng",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "Thái lát",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "can-tay",
+      "name": "Cần tây",
+      "quantity": 30,
+      "unit": "g",
+      "preparation": "Cắt khúc ngắn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-ngot",
+      "name": "Bột ngọt",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Phi thơm bơ tỏi và nấu vang: Đun chảy 45g bơ lạt trong nồi sâu lòng ở lửa vừa, phi thơm tỏi băm rồi đổ 150ml rượu vang trắng vào nấu sôi nhẹ 2 phút cho bay bớt mùi cồn.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 2,
+      "instruction": "Nấu nước xốt sữa béo: Nêm 1 muỗng canh đường, 1/2 muỗng cà phê muối, 1/2 muỗng cà phê tiêu và 1/2 muỗng cà phê bột ngọt, đổ 200ml sữa tươi không đường vào khuấy đều đun sôi lăn tăn.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 3,
+      "instruction": "Hấp nghêu vừa mở miệng: Cho nghêu vào nồi, đậy nắp hấp lửa lớn 3–4 phút, xóc đều đến khi nghêu vừa há miệng thì tắt bếp ngay để thịt nghêu ngọt mềm. Múc ra thố, rắc cần tây và ớt sừng dùng nóng.",
+      "duration_minutes": 4
+    }
+  ],
+  "images": [
+    {
+      "path": "images/ngheu-hap-vang-trang.jpg",
+      "alt": "Nghêu hấp rượu vang trắng và sữa tươi bơ tỏi béo thơm rắc cần tây",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=298, bỏ tên thương hiệu gia vị). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=298, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2017/11/ngheu-hap-vang-trang-500.jpg"
+  }
+}

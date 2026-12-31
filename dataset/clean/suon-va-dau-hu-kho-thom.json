@@ -1,0 +1,170 @@
+{
+  "id": "suon-va-dau-hu-kho-thom",
+  "name": "Sườn và đậu hũ kho thơm",
+  "regional_name": "Sườn và đậu phụ kho dứa (Miền Bắc)",
+  "region": ["nam"],
+  "meal_slots": ["mon_chinh", "mon_kho"],
+  "tags": {
+    "taste": ["man", "ngot", "chua", "beo"],
+    "dish_type": ["kho", "dua_com"],
+    "diet": []
+  },
+  "difficulty": "trung_binh",
+  "time": { "prep_minutes": 15, "cook_minutes": 35 },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 418,
+    "protein_g": 21.6,
+    "carbs_g": 14.8,
+    "fat_g": 30.2,
+    "fiber_g": 2.2,
+    "sodium_mg": 1065
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "suon-non",
+      "name": "Sườn non",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "Chặt miếng vừa ăn ~3cm, chần sơ nước sôi 2 phút rồi rửa sạch để ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-hu-chien",
+      "name": "Đậu hũ chiên",
+      "quantity": 4,
+      "unit": "mieng",
+      "preparation": "Chọn đậu hũ bi hoặc cắt miếng vuông (~200g)",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "thom",
+      "name": "Thơm",
+      "quantity": 120,
+      "unit": "g",
+      "preparation": "Gọt vỏ, bỏ mắt, thái miếng dày ~1cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-dua-tuoi",
+      "name": "Nước dừa tươi",
+      "quantity": 350,
+      "unit": "ml",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 3,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 1.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-dieu",
+      "name": "Dầu màu điều",
+      "quantity": 2,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tim",
+      "name": "Hành tím",
+      "quantity": 2,
+      "unit": "cu",
+      "preparation": "Bóc vỏ, băm nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "Bóc vỏ, băm nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-hiem",
+      "name": "Ớt hiểm",
+      "quantity": 2,
+      "unit": "qua",
+      "preparation": "Rửa sạch, đập dập",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 2,
+      "unit": "nhanh",
+      "preparation": "Rửa sạch, cắt nhỏ",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Sơ chế và ướp sườn: Chần sơ sườn non qua nước sôi 2 phút cho sạch tạp chất, rửa lại để ráo rồi ướp với 1/2 lượng hành tỏi băm, 1.5 muỗng canh nước tương, 1.5 muỗng cà phê hạt nêm, 1/4 muỗng cà phê muối và 1/2 muỗng cà phê tiêu trong 15 phút.",
+      "duration_minutes": 15
+    },
+    {
+      "step": 2,
+      "instruction": "Xào săn sườn: Làm nóng 2 muỗng canh dầu màu điều ở lửa vừa, phi thơm phần hành tỏi băm còn lại rồi cho sườn non vào đảo đều khoảng 5 phút cho thịt săn và lên màu đẹp.",
+      "duration_minutes": 6
+    },
+    {
+      "step": 3,
+      "instruction": "Kho mềm sườn với nước dừa và thơm: Đổ 350ml nước dừa tươi cùng 1.5 muỗng canh nước tương còn lại và 1 muỗng canh đường vào nồi. Đậy nắp kho ở lửa nhỏ vừa khoảng 15 phút rồi cho thơm và ớt hiểm vào kho tiếp 5 phút cho sườn mềm.",
+      "duration_minutes": 20
+    },
+    {
+      "step": 4,
+      "instruction": "Kho cùng đậu hũ: Cho đậu hũ chiên vào đảo nhẹ tay, kho riu riu thêm 8–10 phút đến khi đậu hũ thấm vị và nước kho sánh màu cánh gián. Rắc hành lá cắt nhỏ rồi tắt bếp.",
+      "duration_minutes": 9
+    }
+  ],
+  "images": [
+    {
+      "path": "images/suon-va-dau-hu-kho-thom.jpg",
+      "alt": "Sườn non và đậu hũ kho thơm sánh nâu đậm đà đưa cơm",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=129, bỏ tên thương hiệu gia vị). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=129, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2018/07/suon-va-dau-hu-kho-thom-500-min.jpg"
+  }
+}

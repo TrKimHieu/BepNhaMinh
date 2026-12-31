@@ -1,0 +1,170 @@
+{
+  "id": "tom-kho-tau",
+  "name": "Tôm kho tàu",
+  "region": [
+    "nam"
+  ],
+  "meal_slots": [
+    "mon_chinh",
+    "mon_kho"
+  ],
+  "tags": {
+    "taste": [
+      "man",
+      "ngot",
+      "beo",
+      "dam_da"
+    ],
+    "dish_type": [
+      "kho",
+      "mon_truyen_thong",
+      "dua_com"
+    ],
+    "diet": []
+  },
+  "difficulty": "trung_binh",
+  "time": {
+    "prep_minutes": 15,
+    "cook_minutes": 25
+  },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 189,
+    "protein_g": 19.8,
+    "carbs_g": 5.8,
+    "fat_g": 9.9,
+    "fiber_g": 0.9,
+    "sodium_mg": 782
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "tom-su",
+      "name": "Tôm sú",
+      "quantity": 500,
+      "unit": "g",
+      "preparation": "Rửa sạch, bóc vỏ giữ lại đuôi, rút chỉ lưng, tách riêng gạch tôm vào chén",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-dua-tuoi",
+      "name": "Nước dừa tươi",
+      "quantity": 250,
+      "unit": "ml",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 2,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-dieu",
+      "name": "Dầu màu điều",
+      "quantity": 2,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-mam",
+      "name": "Nước mắm",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 2,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-ngot",
+      "name": "Bột ngọt",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "Bóc vỏ, băm nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 2,
+      "unit": "nhanh",
+      "preparation": "Đầu hành trắng băm nhuyễn, lá xanh cắt nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "chanh-tuoi",
+      "name": "Chanh tươi",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "Vắt lấy 1 muỗng cà phê nước cốt chanh",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Sơ chế tôm: Rửa sạch tôm sú, bóc vỏ giữ lại phần đuôi cho đẹp, rút chỉ lưng và tách riêng phần gạch tôm vào chén nhỏ. Băm nhuyễn tỏi và đầu hành trắng, cắt nhỏ phần hành lá xanh.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 2,
+      "instruction": "Chiên sơ và ướp tôm: Làm nóng 2 muỗng canh dầu ăn ở lửa vừa, cho tôm vào chiên sơ khoảng 3 phút cho thịt săn và chuyển màu đỏ cam rồi vớt ra tô. Ướp tôm với tỏi băm, đầu hành băm, 1 muỗng cà phê đường, 1/2 muỗng cà phê muối, 1/2 muỗng cà phê bột ngọt và 1/4 muỗng cà phê tiêu trong 10 phút.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 3,
+      "instruction": "Làm sốt gạch tôm: Cho vào chén gạch tôm 1 muỗng canh nước mắm, 1 muỗng cà phê đường, 1 muỗng cà phê nước cốt chanh, 2 muỗng cà phê dầu màu điều và 1/4 muỗng cà phê tiêu xay, khuấy đều rồi hấp cách thủy khoảng 5 phút cho chín thơm, sau đó rưới vào tô tôm.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 4,
+      "instruction": "Kho tôm với nước dừa: Cho tôm cùng toàn bộ nước ướp vào chảo, đổ 250ml nước dừa tươi vào đun sôi ở lửa vừa rồi hạ lửa nhỏ kho khoảng 12 phút đến khi nước sốt sánh đỏ, bám đều quanh thân tôm. Rắc hành lá cắt nhỏ rồi tắt bếp.",
+      "duration_minutes": 12
+    }
+  ],
+  "images": [
+    {
+      "path": "images/tom-kho-tau.jpg",
+      "alt": "Tôm kho tàu màu đỏ cam bóng đẹp đậm đà",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/QuocAn55/A-New-Dataset-and-Empirical-Evaluation-for-Vietnamese-Food-Recommendation-System",
+    "note": "Công thức tham khảo và chuẩn hoá từ ViFoodRec (foods.csv, food_id=3866). Dinh dưỡng tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: ViFoodRec / MonNgonMoiNgay (food_id=27, cần xử lý bản quyền sau), https://monngonmoingay.com/wp-content/uploads/2015/08/tomkhotau1.png"
+  }
+}
