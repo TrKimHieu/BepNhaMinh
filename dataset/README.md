@@ -312,7 +312,7 @@ Ký hiệu: ✅ = bắt buộc, — = không bắt buộc.
 | `name` | ✅ | string | ≥ 1 ký tự | Tên món phổ biến nhất, có dấu | `"Thịt kho tàu"` |
 | `regional_name` | — | string | ≥ 1 ký tự | Tên gọi vùng miền khác (nếu có) | `"Thịt kho nước dừa (Nam Bộ)"` |
 | `region` | ✅ | array | `bac`, `trung`, `nam`, `quoc_gia` | Vùng miền; ≥1 phần tử, không lặp | `["nam"]` |
-| `meal_slots` | ✅ | array | 13 giá trị ở mục 6.3 | Vai trò trong mâm cơm; ≥1 | `["mon_kho","mon_chinh"]` |
+| `meal_slots` | ✅ | array | 17 giá trị ở mục 6.3 | Vai trò trong mâm cơm; ≥1 | `["mon_kho","mon_chinh"]` |
 | `tags` | ✅ | object | xem 6.2 | Nhãn vị/kiểu/dinh dưỡng | — |
 | `difficulty` | ✅ | string | `de`, `trung_binh`, `kho` | Độ khó | `"de"` |
 | `time` | ✅ | object | `prep_minutes`, `cook_minutes` (số nguyên ≥0) | Phút sơ chế / phút nấu | `{"prep_minutes":15,"cook_minutes":40}` |
@@ -479,13 +479,13 @@ goi, tron, dua_muoi, mon_truyen_thong, mon_sang, an_kem, trang_mieng
 | `mon_hap` | Món hấp | Gà hấp lá chanh |
 | `mon_nuong` | Món nướng | Thịt nướng |
 | `mon_nuoc` | Món nước (bún, phở, cháo) | Bún riêu |
+| `mon_lau` | Lẩu | Lẩu thái |
+| `mon_sup` | Súp | Súp cua |
+| `mon_sang` | Món ăn sáng | Cháo gạo rang |
+| `dua_muoi` | Dưa muối | Dưa cải chua |
 | `trang_mieng` | Tráng miệng | Chè, bánh flan |
 | `an_kem` | Ăn kèm | Dưa muối, rau sống |
 | `nuoc_cham` | Nước chấm | Nước mắm chua ngọt |
-
-> ⚠️ **Đang thiếu 4 slot**: `mon_lau` (lẩu), `mon_sup` (súp), `mon_sang` (món sáng), `dua_muoi` (dưa muối).
-> Hiệu sẽ bổ sung trước kickoff (`SCHEMA-GAPS.md` G1). Trong lúc chờ, dùng slot gần nhất
-> (`mon_nuoc`, `an_kem`…) và ghi rõ trong PR.
 
 ### 6.4 `difficulty` — độ khó
 
@@ -698,9 +698,6 @@ Chỉ khi ảnh có giấy phép cho phép dùng lại, hoặc bạn tự chụp
 Được, đây là trường không bắt buộc — nhưng phải **bỏ hẳn trường**, không để `"regional_name": ""`
 (schema yêu cầu nếu có thì ≥ 1 ký tự).
 
-**Tại sao file cháo lại có `mon_chinh`?**
-Đó là chỗ schema đang thiếu slot `mon_sang` (G1), sẽ sửa trước kickoff. Không copy cách này cho món sáng mới.
-
 **Validate pass rồi có được merge luôn?**
 Không. Còn review của Hiệu (schema/catalog) và 1 bạn review nội dung.
 
@@ -713,7 +710,6 @@ Báo Hiệu. Schema đóng (`additionalProperties: false`), thêm trường là 
 
 Schema hiện tại chưa hỗ trợ:
 
-- Slot lẩu/ súp/ món sáng/ dưa muối (G1).
 - Tên vùng miền có cấu trúc (G3).
 - Danh sách đơn vị đóng (G4).
 - Chống trùng món, trùng alias (G5, G6).

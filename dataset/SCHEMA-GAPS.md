@@ -13,9 +13,9 @@ Lưu ý kỹ thuật: `validate.mjs` là validator tự viết, **chỉ hỗ tr�
 
 ## P0 — chặn tiến độ, phải xong trước D0
 
-### G1. `meal_slots` thiếu slot cho lẩu / súp / món sáng / dưa muối
+### G1. `meal_slots` thiếu slot cho lẩu / súp / món sáng / dưa muối — ✅ đã xong
 **Ảnh hưởng:** Minh (lẩu, súp), Long (món sáng, dưa muối) — không có giá trị hợp lệ để dùng.
-Hiện `chao-gao-rang` (món sáng) đang bị gán `["mon_chinh","mon_nuoc"]` → sai ngữ nghĩa.
+Trước đây `chao-gao-rang` (món sáng) bị gán `["mon_chinh","mon_nuoc"]` → sai ngữ nghĩa.
 
 Thêm vào enum `meal_slots`:
 ```
