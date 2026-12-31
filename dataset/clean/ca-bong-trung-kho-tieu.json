@@ -2,7 +2,7 @@
   "id": "ca-bong-trung-kho-tieu",
   "name": "Cá bống trứng kho tiêu",
   "region": ["trung", "nam"],
-  "meal_slots": ["mon_chinh", "mon_kho", "mon_mam"],
+  "meal_slots": ["mon_chinh", "mon_kho", "mon_man"],
   "tags": {
     "taste": ["man", "ngot", "cay", "dam_da"],
     "dish_type": ["kho", "mon_truyen_thong", "dua_com"],

@@ -78,16 +78,16 @@
       "is_optional": false
     },
     {
-      "ingredient_id": "dau-hao",
-      "name": "Dầu hào",
+      "ingredient_id": "dau-hao-chay",
+      "name": "Dầu hào chay",
       "quantity": 1,
       "unit": "muong_canh",
       "preparation": "Dùng dầu hào chay",
       "is_optional": false
     },
     {
-      "ingredient_id": "hat-nem",
-      "name": "Hạt nêm",
+      "ingredient_id": "hat-nem-chay",
+      "name": "Hạt nêm chay",
       "quantity": 1,
       "unit": "muong_ca_phe",
       "preparation": "Dùng hạt nêm chay từ nấm",
