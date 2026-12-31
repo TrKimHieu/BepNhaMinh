@@ -1,0 +1,77 @@
+{
+  "id": "bong-cai-xanh-hap",
+  "name": "Bông cải xanh hấp",
+  "regional_name": "Súp lơ xanh hấp (Miền Bắc)",
+  "region": ["bac", "trung", "nam"],
+  "meal_slots": ["mon_hap", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh"],
+    "dish_type": ["hap", "mon_chay", "mon_thanh_dam", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 5 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 52,
+    "protein_g": 4.2,
+    "carbs_g": 9.8,
+    "fat_g": 0.6,
+    "fiber_g": 3.9,
+    "sodium_mg": 190
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bong-cai-xanh",
+      "name": "Bông cải xanh",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "tách nhánh vừa ăn, rửa sạch với nước muối loãng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 500,
+      "unit": "ml",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Tách bông cải xanh thành các nhánh đều nhau, ngâm nước muối loãng 5 phút rồi rửa lại bằng nước sạch.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước trong nồi xửng, xếp bông cải lên khay và hấp cách thủy ở lửa lớn trong 4-5 phút.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 3,
+      "instruction": "Khi bông cải vừa chín xanh bóng và còn độ giòn ngọt, gắp ra tô rắc nhẹ chút muối ăn rồi dùng nóng.",
+      "duration_minutes": 1
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bong-cai-xanh-hap.jpg",
+      "alt": "Tô bông cải xanh vừa hấp chín tới bốc hơi nóng màu xanh mướt",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://www.flickr.com/photos/75062596@N00/15178683979",
+    "note": "Ảnh Flickr/Openverse: Freshly steamed broccoli — Lars Plougmann, giấy phép CC BY-SA 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Hấp đúng 4-5 phút giúp giữ màu xanh tươi và tối đa hàm lượng vitamin của bông cải."
+}

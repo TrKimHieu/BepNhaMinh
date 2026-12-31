@@ -1,0 +1,100 @@
+{
+  "id": "gia-do-xao-hanh-phi",
+  "name": "Giá đỗ xào hành phi",
+  "region": ["trung", "nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "man", "thom"],
+    "dish_type": ["xao", "mon_chay", "mon_nhanh", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 4 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 112,
+    "protein_g": 3.8,
+    "carbs_g": 8.4,
+    "fat_g": 7.6,
+    "fiber_g": 2.2,
+    "sodium_mg": 390
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "gia-do",
+      "name": "Giá đỗ",
+      "quantity": 280,
+      "unit": "g",
+      "preparation": "rửa sạch, để thật ráo nước",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tim",
+      "name": "Hành tím",
+      "quantity": 3,
+      "unit": "cu",
+      "preparation": "thái lát mỏng rồi phi vàng giòn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-sung",
+      "name": "Ớt sừng",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "thái lát xéo",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 2,
+      "unit": "nhanh",
+      "preparation": "cắt khúc",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Giá đỗ rửa sạch để thật ráo; hành tím thái lát mỏng rồi phi vàng giòn với dầu ăn, vớt phần hành phi ra riêng.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Bật lửa lớn trên chính chảo dầu hành, cho giá đỗ và ớt sừng vào đảo nhanh tay 2 phút.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Rưới nước tương và hành lá đảo thêm 30 giây rồi gắp ra đĩa, rắc hành phi vàng giòn lên trên.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/gia-do-xao-hanh-phi.jpg",
+      "alt": "Giá đỗ xào giòn bày trên lá chuối rắc hành phi vàng thơm và lát ớt đỏ",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Stir-fry_Bean_Sprouts_in_Indonesia_Restaurant.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Stir-fry Bean Sprouts in Indonesia Restaurant.jpg — Bajinra, giấy phép CC0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Xào nhanh lửa lớn và rắc hành phi sau cùng để giữ cả giá đỗ lẫn hành đều giòn thơm."
+}

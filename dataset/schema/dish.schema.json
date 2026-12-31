@@ -49,7 +49,7 @@
       "items": {
         "enum": [
           "mon_chinh",
-          "mon_mam",
+          "mon_man",
           "mon_canh",
           "mon_rau",
           "mon_xao",

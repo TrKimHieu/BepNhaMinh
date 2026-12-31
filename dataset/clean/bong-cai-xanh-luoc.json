@@ -1,0 +1,77 @@
+{
+  "id": "bong-cai-xanh-luoc",
+  "name": "Bông cải xanh luộc",
+  "regional_name": "Súp lơ xanh luộc (Miền Bắc)",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "thanh"],
+    "dish_type": ["luoc", "mon_chay", "mon_thanh_dam"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 5, "cook_minutes": 4 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 51,
+    "protein_g": 4.2,
+    "carbs_g": 9.9,
+    "fat_g": 0.5,
+    "fiber_g": 3.9,
+    "sodium_mg": 240
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bong-cai-xanh",
+      "name": "Bông cải xanh",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "tách nhánh vừa ăn, ngâm nước muối loãng rồi rửa sạch",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 800,
+      "unit": "ml",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Tách bông cải xanh thành từng cụm vừa ăn, rửa sạch và để ráo.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước lọc cùng muối ăn trên lửa lớn.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Thả bông cải vào luộc mở vung khoảng 2-3 phút đến khi vừa chín tới giòn ngọt, vớt ra đĩa cho ráo nước.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bong-cai-xanh-luoc.jpg",
+      "alt": "Đĩa bông cải xanh luộc chín xanh tươi rắc nhẹ muối hạt",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Steamed_Broccoli.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Liat Portal for Foodie Disorder - Steamed Broccoli.jpg — HaJunkiyada, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Không đậy nắp khi luộc giúp rau giữ màu xanh tươi và không bị nồng mùi."
+}

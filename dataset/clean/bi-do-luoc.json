@@ -1,0 +1,77 @@
+{
+  "id": "bi-do-luoc",
+  "name": "Bí đỏ luộc",
+  "regional_name": "Bí ngô luộc (Miền Bắc)",
+  "region": ["bac", "trung", "nam"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "thanh", "beo"],
+    "dish_type": ["luoc", "mon_chay", "mon_thanh_dam", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 12 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 48,
+    "protein_g": 1.6,
+    "carbs_g": 11.4,
+    "fat_g": 0.2,
+    "fiber_g": 1.2,
+    "sodium_mg": 145
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bi-do",
+      "name": "Bí đỏ",
+      "quantity": 320,
+      "unit": "g",
+      "preparation": "rửa sạch, bỏ ruột, giữ phần vỏ non hoặc gọt bớt vỏ cứng rồi cắt miếng vuông 4 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 500,
+      "unit": "ml",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Bí đỏ bổ miếng, nạo sạch ruột và cắt miếng vuông đều kích thước để chín đồng đều.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước lọc với chút muối ăn rồi thả bí đỏ vào luộc ở lửa vừa khoảng 10-12 phút.",
+      "duration_minutes": 12
+    },
+    {
+      "step": 3,
+      "instruction": "Khi dùng đũa xiên nhẹ qua miếng bí thấy bở mềm là chín, vớt ra bát để ráo hơi rồi dùng nóng.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bi-do-luoc.jpg",
+      "alt": "Bát bí đỏ cắt miếng vuông luộc chín vàng bở ngọt thanh",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Nimono_of_japanese_pumpkin_2014.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Nimono of japanese pumpkin 2014.jpg — Kentin, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Luộc bí vừa ngập mặt nước ở lửa vừa giúp miếng bí bở bùi mà không bị nát."
+}

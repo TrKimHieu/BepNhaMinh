@@ -1,0 +1,77 @@
+{
+  "id": "khoai-tay-hap",
+  "name": "Khoai tây hấp",
+  "region": ["bac"],
+  "meal_slots": ["mon_hap", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "beo", "thanh"],
+    "dish_type": ["hap", "mon_chay", "mon_phu"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 5, "cook_minutes": 18 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 154,
+    "protein_g": 4.0,
+    "carbs_g": 34.9,
+    "fat_g": 0.2,
+    "fiber_g": 4.2,
+    "sodium_mg": 140
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "khoai-tay",
+      "name": "Khoai tây",
+      "quantity": 400,
+      "unit": "g",
+      "preparation": "rửa thật sạch lớp vỏ ngoài, bổ đôi củ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 500,
+      "unit": "ml",
+      "is_optional": false,
+      "note": "dùng để hấp"
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Chọn khoai tây vỏ mỏng trơn láng, chà rửa sạch đất cát bên ngoài rồi bổ đôi theo chiều dọc.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước trong nồi hấp, xếp khoai tây lên xửng, rắc nhẹ chút muối lên mặt cắt.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 3,
+      "instruction": "Đậy kín nắp hấp lửa vừa trong 15-18 phút đến khi xiên đũa qua thấy khoai mềm bở, gắp ra đĩa dùng nóng.",
+      "duration_minutes": 18
+    }
+  ],
+  "images": [
+    {
+      "path": "images/khoai-tay-hap.jpg",
+      "alt": "Đĩa khoai tây bổ đôi giữ nguyên vỏ hấp chín mềm vàng mịn",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Steamed_potatoe.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Steamed potatoe.jpg — ProjectManhattan, giấy phép CC BY-SA 3.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Giữ nguyên vỏ khi hấp giúp hạn chế thất thoát kali và vitamin C trong khoai tây."
+}

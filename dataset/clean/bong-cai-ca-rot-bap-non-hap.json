@@ -1,0 +1,101 @@
+{
+  "id": "bong-cai-ca-rot-bap-non-hap",
+  "name": "Bông cải cà rốt bắp non hấp",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_hap", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh"],
+    "dish_type": ["hap", "mon_chay", "mon_thanh_dam"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 8 },
+  "servings": 3,
+  "nutrition_per_serving": {
+    "calories_kcal": 58,
+    "protein_g": 3.4,
+    "carbs_g": 11.4,
+    "fat_g": 0.4,
+    "fiber_g": 4.2,
+    "sodium_mg": 210
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bong-cai-xanh",
+      "name": "Bông cải xanh",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "tách nhánh vừa ăn, rửa sạch",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bong-cai-trang",
+      "name": "Bông cải trắng",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "tách nhánh vừa ăn, rửa sạch",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ca-rot",
+      "name": "Cà rốt",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "gọt vỏ, thái khoanh dày 0.5 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bap-non",
+      "name": "Bắp non",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "rửa sạch, cắt đôi",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 500,
+      "unit": "ml",
+      "is_optional": false,
+      "note": "dùng để hấp"
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Sơ chế sạch bông cải xanh, bông cải trắng, cà rốt và bắp non, cắt miếng đồng đều để chín cùng lúc.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước trong nồi hấp, xếp cà rốt và bắp non vào xửng hấp trước 3 phút.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 3,
+      "instruction": "Cho tiếp bông cải xanh và bông cải trắng vào rắc nhẹ chút muối, đậy nắp hấp thêm 4-5 phút cho rau củ chín giòn ngọt.",
+      "duration_minutes": 5
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bong-cai-ca-rot-bap-non-hap.jpg",
+      "alt": "Chảo rau củ thập cẩm gồm bông cải xanh, bông cải trắng, cà rốt và bắp non đang hấp chín",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Steamed_vegetables_in_the_breakfast_buffet_(43887013644).jpg",
+    "note": "Ảnh Wikimedia Commons: File:Steamed vegetables in the breakfast buffet (43887013644).jpg — Eric Fischer, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Món rau củ hấp nhiều màu sắc, giàu vitamin và thích hợp cho thực đơn eat clean."
+}

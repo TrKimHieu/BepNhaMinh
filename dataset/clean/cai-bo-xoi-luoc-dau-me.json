@@ -1,0 +1,100 @@
+{
+  "id": "cai-bo-xoi-luoc-dau-me",
+  "name": "Cải bó xôi luộc trộn dầu mè",
+  "regional_name": "Rau chân vịt luộc trộn mè",
+  "region": ["nam"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom", "beo"],
+    "dish_type": ["luoc", "mon_chay", "mon_thanh_dam"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 3 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 82,
+    "protein_g": 4.4,
+    "carbs_g": 5.5,
+    "fat_g": 5.2,
+    "fiber_g": 3.4,
+    "sodium_mg": 320
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "cai-bo-xoi",
+      "name": "Cải bó xôi",
+      "quantity": 280,
+      "unit": "g",
+      "preparation": "nhặt gốc rễ, rửa sạch nhiều lần nước cho hết cát",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-me",
+      "name": "Dầu mè",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "me-trang",
+      "name": "Mè trắng",
+      "quantity": 0.5,
+      "unit": "muong_canh",
+      "preparation": "rang chín vàng thơm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 1,
+      "unit": "tep",
+      "preparation": "băm thật nhuyễn",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 800,
+      "unit": "ml",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Đun sôi nước lọc có pha chút muối, thả cải bó xôi vào chần luộc nhanh 45-60 giây rồi vớt ngay ra thau nước lạnh để giữ màu xanh.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 2,
+      "instruction": "Vắt thật ráo nước từ bó rau cải bó xôi rồi cắt khúc dài 4 cm, tơi nhẹ ra tô.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Trộn đều rau với dầu mè, muối ăn, chút tỏi băm nhuyễn và mè trắng rang thơm trước khi bày ra đĩa.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cai-bo-xoi-luoc-dau-me.jpg",
+      "alt": "Đĩa cải bó xôi luộc xanh tươi trộn dầu mè và mè trắng rang thơm",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Sigeumchi-namul.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Sigeumchi-namul.jpg — 쑤기언니, giấy phép CC BY 4.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Vắt ráo nước sau khi chần giúp cải bó xôi thấm dầu mè thơm béo và không bị nhạt."
+}

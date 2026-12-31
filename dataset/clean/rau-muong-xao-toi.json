@@ -1,0 +1,122 @@
+{
+  "id": "rau-muong-xao-toi",
+  "name": "Rau muống xào tỏi",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["man", "thom", "thanh"],
+    "dish_type": ["xao", "com_gia_dinh", "mon_nhanh"],
+    "diet": ["it_duong"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 6 },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 102,
+    "protein_g": 4.1,
+    "carbs_g": 6.9,
+    "fat_g": 7.3,
+    "fiber_g": 2.8,
+    "sodium_mg": 642
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "rau-muong",
+      "name": "Rau muống",
+      "quantity": 500,
+      "unit": "g",
+      "preparation": "Nhặt bỏ cọng già, ngắt khúc dài 6–7cm, rửa sạch và để ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 6,
+      "unit": "tep",
+      "preparation": "Bóc vỏ; 4 tép băm nhuyễn, 2 tép thái lát mỏng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 2,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-mam",
+      "name": "Nước mắm",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-nem",
+      "name": "Hạt nêm",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "preparation": "Không",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 1000,
+      "unit": "ml",
+      "preparation": "Dùng chần sơ rau trước khi xào",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Chần sơ rau muống: Đun sôi 1000ml nước ở lửa lớn, thả rau muống vào chần nhanh 30–45 giây cho rau vừa chuyển màu xanh đậm rồi vớt ngay ra thau nước lạnh, vẩy ráo.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 2,
+      "instruction": "Phi thơm tỏi: Bắc chảo lên bếp, làm nóng 2 muỗng canh dầu ăn ở lửa vừa, cho tỏi băm vào phi khoảng 1 phút đến khi dậy mùi thơm.",
+      "duration_minutes": 1
+    },
+    {
+      "step": 3,
+      "instruction": "Xào rau trên lửa lớn: Tăng lửa lớn, cho rau muống đã ráo vào chảo đảo nhanh tay trong 1–2 phút, nêm 1 muỗng canh nước mắm, 1 muỗng cà phê hạt nêm và 0.5 muỗng cà phê đường.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 4,
+      "instruction": "Hoàn thiện: Thêm tỏi thái lát vào đảo đều thêm 30 giây rồi tắt bếp, rắc chút tiêu xay và dọn ra đĩa dùng nóng.",
+      "duration_minutes": 1
+    }
+  ],
+  "images": [
+    {
+      "path": "images/rau-muong-xao-toi.jpg",
+      "alt": "Đĩa rau muống xào tỏi xanh mướt với tỏi thái lát",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://vi.wikibooks.org/wiki/N%E1%BA%A5u_%C4%83n:Rau_mu%E1%BB%91ng_x%C3%A0o_t%E1%BB%8Fi",
+    "note": "Công thức phổ biến bữa cơm gia đình Việt. Dinh dưỡng ước tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: Andy Wright (CC BY 2.0), https://vi.wikibooks.org/wiki/N%E1%BA%A5u_%C4%83n:Rau_mu%E1%BB%91ng_x%C3%A0o_t%E1%BB%8Fi"
+  },
+  "notes": "Chần nhanh và xào lửa lớn giúp rau muống xanh giòn, không bị thâm; có thể thay nước mắm bằng nước tương nếu ăn chay."
+}

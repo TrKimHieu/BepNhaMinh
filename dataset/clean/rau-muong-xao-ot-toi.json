@@ -1,0 +1,99 @@
+{
+  "id": "rau-muong-xao-ot-toi",
+  "name": "Rau muống xào ớt tỏi",
+  "region": ["bac", "nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["man", "cay", "thom"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 4 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 98,
+    "protein_g": 4.1,
+    "carbs_g": 6.8,
+    "fat_g": 7.1,
+    "fiber_g": 3.2,
+    "sodium_mg": 430
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "rau-muong",
+      "name": "Rau muống",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "nhặt bỏ gốc già, cắt khúc 6 cm, rửa sạch để ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 4,
+      "unit": "tep",
+      "preparation": "bóc vỏ, thái lát dày",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-sung",
+      "name": "Ớt sừng",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "thái lát xéo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Rau muống nhặt sạch cắt khúc vừa ăn, vẩy thật ráo nước; tỏi thái lát, ớt sừng thái lát xéo.",
+      "duration_minutes": 9
+    },
+    {
+      "step": 2,
+      "instruction": "Đun nóng chảo dầu trên lửa lớn, phi thơm tỏi thái lát và ớt xắt trong 30 giây.",
+      "duration_minutes": 1
+    },
+    {
+      "step": 3,
+      "instruction": "Cho rau muống vào đảo nhanh tay trên lửa thật lớn cùng nước tương và chút muối khoảng 2-3 phút đến khi rau vừa chín xanh giòn thì tắt bếp.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/rau-muong-xao-ot-toi.jpg",
+      "alt": "Đĩa rau muống xanh mướt xào tỏi thái lát và ớt đỏ thái xéo",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Cah_kangkung_pedas.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Cah kangkung pedas.jpg — Cendy00, giấy phép CC BY 4.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Xào rau muống ở lửa lớn trong thời gian ngắn giúp cọng rau giữ độ giòn và màu xanh tự nhiên."
+}

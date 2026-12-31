@@ -1,0 +1,76 @@
+{
+  "id": "cu-den-luoc",
+  "name": "Củ dền luộc",
+  "region": ["bac", "trung"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "thanh"],
+    "dish_type": ["luoc", "mon_chay", "mon_thanh_dam"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 25 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 66,
+    "protein_g": 2.4,
+    "carbs_g": 14.9,
+    "fat_g": 0.2,
+    "fiber_g": 3.0,
+    "sodium_mg": 240
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "cu-den",
+      "name": "Củ dền",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "rửa sạch đất cát bên ngoài, giữ nguyên vỏ để luộc không bị mất màu và dinh dưỡng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 900,
+      "unit": "ml",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Chọn củ dền vừa tay, cắt bỏ cuống lá cách thân 2 cm rồi chà rửa sạch lớp vỏ ngoài, không gọt trước khi luộc.",
+      "duration_minutes": 6
+    },
+    {
+      "step": 2,
+      "instruction": "Cho củ dền vào nồi ngập nước lọc pha muối ăn, đun sôi rồi hạ lửa vừa luộc 20-25 phút đến khi xiên tăm thấy mềm.",
+      "duration_minutes": 25
+    },
+    {
+      "step": 3,
+      "instruction": "Vớt củ dền ra xả nước nguội, bóc bỏ lớp vỏ mỏng bên ngoài rồi cắt miếng dùng ăn kèm hoặc chấm muối mè.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cu-den-luoc.jpg",
+      "alt": "Ba củ dền đỏ thẫm đã luộc chín và gọt sạch vỏ trên đĩa trắng",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Cooked_Boiled_Beetroot.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Liat Portal for Foodie Disorder - Cooked Boiled Beetroot.jpg — HaJunkiyada, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Luộc nguyên củ giúp củ dền giữ sắc đỏ tím đẹp và vị ngọt tự nhiên."
+}

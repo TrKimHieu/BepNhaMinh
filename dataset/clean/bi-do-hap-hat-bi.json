@@ -1,0 +1,108 @@
+{
+  "id": "bi-do-hap-hat-bi",
+  "name": "Bí đỏ hấp hạt bí",
+  "region": ["trung", "nam"],
+  "meal_slots": ["mon_hap", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "beo", "thanh", "thom"],
+    "dish_type": ["hap", "mon_chay", "mon_thanh_dam", "mon_phu"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 15, "cook_minutes": 18 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 218,
+    "protein_g": 6.4,
+    "carbs_g": 28.6,
+    "fat_g": 9.4,
+    "fiber_g": 3.5,
+    "sodium_mg": 140
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bi-do",
+      "name": "Bí đỏ",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "gọt sạch vỏ, bỏ ruột rồi cắt miếng dày 2.5 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-bi",
+      "name": "Hạt bí",
+      "quantity": 15,
+      "unit": "g",
+      "preparation": "bóc vỏ, rang chín",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hat-oc-cho",
+      "name": "Hạt óc chó",
+      "quantity": 15,
+      "unit": "g",
+      "preparation": "bẻ miếng vừa ăn",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "tao-tau",
+      "name": "Táo tàu",
+      "quantity": 2,
+      "unit": "qua",
+      "preparation": "rửa sạch, bỏ hạt, thái lát",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "bot-nep",
+      "name": "Bột nếp",
+      "quantity": 30,
+      "unit": "g",
+      "preparation": "nhồi với chút nước ấm rồi vo viên tròn nhỏ",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 500,
+      "unit": "ml",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Bí đỏ gọt vỏ cắt miếng dày đều nhau; nhồi bột nếp với 20 ml nước ấm rồi vo thành các viên bánh nếp nhỏ.",
+      "duration_minutes": 12
+    },
+    {
+      "step": 2,
+      "instruction": "Xếp bí đỏ vào xửng hấp cách thủy 12 phút cho bí chín mềm, sau đó cho viên bột nếp và táo tàu lên hấp thêm 5 phút.",
+      "duration_minutes": 17
+    },
+    {
+      "step": 3,
+      "instruction": "Bày bí đỏ và bánh nếp hấp ra đĩa, rắc muối ăn nhẹ, hạt bí và hạt óc chó rang lên trên.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bi-do-hap-hat-bi.jpg",
+      "alt": "Đĩa bí đỏ hấp chín vàng cam phủ hạt bí xanh, hạt óc chó, táo tàu và viên nếp",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Danhobak-jjim.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Danhobak-jjim.jpg — Dr 방원장, giấy phép CC BY 4.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Chọn bí đỏ hồ lô hoặc bí nhật giúp miếng bí hấp dẻo bùi và giữ dáng đẹp."
+}

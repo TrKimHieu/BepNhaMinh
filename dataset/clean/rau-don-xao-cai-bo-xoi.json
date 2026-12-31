@@ -1,0 +1,100 @@
+{
+  "id": "rau-don-xao-cai-bo-xoi",
+  "name": "Rau dớn xào cải bó xôi",
+  "region": ["bac"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "man", "thom"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 12, "cook_minutes": 6 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 102,
+    "protein_g": 4.8,
+    "carbs_g": 8.4,
+    "fat_g": 6.8,
+    "fiber_g": 4.1,
+    "sodium_mg": 410
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "rau-don",
+      "name": "Rau dớn",
+      "quantity": 180,
+      "unit": "g",
+      "preparation": "nhặt ngọn non, rửa sạch rồi chần sơ nước sôi 1 phút",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "cai-bo-xoi",
+      "name": "Cải bó xôi",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "rửa sạch, cắt khúc vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 2,
+      "unit": "nhanh",
+      "preparation": "thái khúc",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Chần rau dớn qua nước sôi 1 phút rồi xả nước lạnh để hết nhớt và giữ độ giòn; cải bó xôi rửa sạch, cắt khúc.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 2,
+      "instruction": "Làm nóng dầu ăn, phi thơm tỏi băm rồi cho rau dớn vào đảo nhanh trên lửa lớn 2 phút cùng nước tương.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 3,
+      "instruction": "Thêm cải bó xôi và hành lá vào đảo tiếp 2 phút đến khi cải vừa chín xanh thì tắt bếp, gắp ra đĩa.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/rau-don-xao-cai-bo-xoi.jpg",
+      "alt": "Đĩa rau dớn xào mềm giòn cùng cải bó xôi xanh mướt",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Gosari-namul_and_sigeumchi-namul.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Gosari-namul and sigeumchi-namul.jpg — 최광모, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam & USDA."
+  },
+  "notes": "Chần sơ rau dớn trước giúp rau ráo nhớt và xào lên có độ giòn bùi đặc trưng vùng núi phía Bắc."
+}

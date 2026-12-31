@@ -1,0 +1,92 @@
+{
+  "id": "bi-do-hap-dau-do",
+  "name": "Bí đỏ hấp đậu đỏ",
+  "region": ["nam"],
+  "meal_slots": ["mon_hap", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "beo", "thanh"],
+    "dish_type": ["hap", "mon_chay", "mon_phu"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 15, "cook_minutes": 20 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 146,
+    "protein_g": 4.9,
+    "carbs_g": 31.2,
+    "fat_g": 0.4,
+    "fiber_g": 4.1,
+    "sodium_mg": 140
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bi-do",
+      "name": "Bí đỏ",
+      "quantity": 350,
+      "unit": "g",
+      "preparation": "gọt vỏ, bỏ hạt, cắt miếng vuông vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-do",
+      "name": "Đậu đỏ",
+      "quantity": 50,
+      "unit": "g",
+      "preparation": "ngâm mềm, luộc hoặc ninh chín bở trước",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 500,
+      "unit": "ml",
+      "is_optional": false,
+      "note": "dùng để hấp"
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Đậu đỏ ngâm nước 4 giờ rồi luộc mềm cùng chút muối và đường cát trắng để tạo vị ngọt bùi.",
+      "duration_minutes": 15
+    },
+    {
+      "step": 2,
+      "instruction": "Bí đỏ cắt miếng đều nhau, xếp vào xửng hấp cách thủy lửa vừa khoảng 12-15 phút cho đến khi bí chín dẻo mà không bị nát.",
+      "duration_minutes": 15
+    },
+    {
+      "step": 3,
+      "instruction": "Xếp bí đỏ hấp ra đĩa, phủ đậu đỏ nấu mềm lên trên rồi dùng nóng.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bi-do-hap-dau-do.jpg",
+      "alt": "Đĩa bí đỏ vàng óng hấp chín dẻo phủ đậu đỏ nấu mềm lên trên",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Danhobak-jjim_2.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Danhobak-jjim 2.jpg — Dr 방원장, giấy phép CC BY 4.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Chọn bí đỏ hồ lô hoặc bí nhật giúp miếng bí dẻo, ngọt tự nhiên và không bị bở nước."
+}

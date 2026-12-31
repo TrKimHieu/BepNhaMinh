@@ -1,0 +1,106 @@
+{
+  "id": "cai-thao-hap-xi-dau",
+  "name": "Cải thảo hấp xì dầu tỏi phi",
+  "region": ["bac"],
+  "meal_slots": ["mon_hap", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "man", "thanh", "thom"],
+    "dish_type": ["hap", "mon_chay", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 10 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 82,
+    "protein_g": 2.9,
+    "carbs_g": 7.6,
+    "fat_g": 4.9,
+    "fiber_g": 2.2,
+    "sodium_mg": 520
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "cai-thao",
+      "name": "Cải thảo",
+      "quantity": 350,
+      "unit": "g",
+      "preparation": "bổ đôi hoặc tư theo chiều dọc giữ nguyên cuống cho khỏi rời lá, rửa sạch kẽ bẹ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 5,
+      "unit": "tep",
+      "preparation": "băm nhỏ phi vàng",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1.5,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-me",
+      "name": "Dầu mè",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 0.5,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 500,
+      "unit": "ml",
+      "is_optional": false,
+      "note": "dùng để hấp"
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Cải thảo non bổ làm đôi hoặc tư theo chiều dọc, rửa kỹ các kẽ lá rồi để ráo.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước trong nồi hấp, xếp cải thảo lên xửng và hấp lửa vừa 7-8 phút đến khi phần cuống bẹ trong mềm.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 3,
+      "instruction": "Phi thơm vàng tỏi băm với dầu ăn, cho nước tương, đường và chút dầu mè đun sôi nhanh rồi rưới đều lên đĩa cải thảo hấp.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cai-thao-hap-xi-dau.jpg",
+      "alt": "Đĩa cải thảo nguyên bẹ hấp mềm chan xì dầu tỏi phi vàng thơm",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Stir-fried_Chinese_cabbage_with_garlic.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Stir-fried Chinese cabbage with garlic.jpg — Cartonfox, giấy phép CC0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Giữ nguyên phần gốc bẹ khi bổ giúp lá cải thảo xếp gọn trên đĩa khi hấp."
+}

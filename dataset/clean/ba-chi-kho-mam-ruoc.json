@@ -3,7 +3,7 @@
   "name": "Ba chỉ kho mắm ruốc",
   "regional_name": "Thịt ba rọi kho mắm ruốc (Nam Bộ), Ba chỉ kho ruốc sả (Miền Trung)",
   "region": ["trung", "nam"],
-  "meal_slots": ["mon_mam", "mon_kho"],
+  "meal_slots": ["mon_man", "mon_kho"],
   "tags": {
     "taste": ["man", "ngot", "cay", "thom"],
     "dish_type": ["mon_truyen_thong", "dua_com", "kho_keo"],

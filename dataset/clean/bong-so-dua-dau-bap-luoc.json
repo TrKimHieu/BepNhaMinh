@@ -1,0 +1,93 @@
+{
+  "id": "bong-so-dua-dau-bap-luoc",
+  "name": "Bông so đũa đậu bắp luộc",
+  "regional_name": "Rau đồng luộc chấm kho quẹt (Miền Tây)",
+  "region": ["nam"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "thanh", "dang"],
+    "dish_type": ["luoc", "mon_chay", "mon_thanh_dam", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 4 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 42,
+    "protein_g": 2.9,
+    "carbs_g": 8.4,
+    "fat_g": 0.3,
+    "fiber_g": 3.4,
+    "sodium_mg": 190
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bong-so-dua",
+      "name": "Bông so đũa",
+      "quantity": 120,
+      "unit": "g",
+      "preparation": "tước bỏ nhụy vàng ở giữa hoa cho hết đắng, rửa nhẹ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-bap",
+      "name": "Đậu bắp",
+      "quantity": 6,
+      "unit": "qua",
+      "preparation": "rửa sạch, giữ nguyên cuống",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "rau-thoi",
+      "name": "Rau thối",
+      "quantity": 80,
+      "unit": "g",
+      "preparation": "nhặt ngọn non, rửa sạch",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 800,
+      "unit": "ml",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Lặt bỏ cuống và nhụy vàng bên trong bông so đũa để giảm vị đắng, rửa nhẹ tránh dập cánh hoa; đậu bắp giữ nguyên cuống.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước lọc có pha chút muối, cho đậu bắp vào luộc trước 2 phút rồi vớt ra.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 3,
+      "instruction": "Thả tiếp bông so đũa và ngọn rau thối vào chần nhanh 30-45 giây cho vừa chín tái rồi vớt ra xếp chung lên đĩa.",
+      "duration_minutes": 1
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bong-so-dua-dau-bap-luoc.jpg",
+      "alt": "Đĩa rau luộc gồm bông so đũa, đậu bắp nguyên trái và đọt rau thối xanh mướt",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Steamed_vegetables_CM.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Steamed vegetables CM.jpg — Takeaway, giấy phép CC BY-SA 3.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Món rau luộc dân dã đặc trưng miền Tây, rất hợp ăn kèm mắm kho hoặc kho quẹt."
+}

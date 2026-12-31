@@ -1,0 +1,76 @@
+{
+  "id": "khoai-tay-bi-luoc",
+  "name": "Khoai tây bi luộc muối",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["beo", "man", "thanh"],
+    "dish_type": ["luoc", "mon_chay", "mon_phu"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 5, "cook_minutes": 18 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 154,
+    "protein_g": 4.0,
+    "carbs_g": 34.9,
+    "fat_g": 0.2,
+    "fiber_g": 4.2,
+    "sodium_mg": 380
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "khoai-tay",
+      "name": "Khoai tây",
+      "quantity": 400,
+      "unit": "g",
+      "preparation": "chọn củ nhỏ cỡ quả trứng, rửa thật sạch lớp vỏ ngoài",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 900,
+      "unit": "ml",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Dùng bàn chải rửa sạch đất bám ngoài vỏ khoai tây bi, để nguyên củ khi luộc.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 2,
+      "instruction": "Cho khoai vào nồi nước lạnh pha muối ăn, đun sôi rồi hạ lửa vừa luộc 15-18 phút đến khi xiên tăm thấy mềm.",
+      "duration_minutes": 18
+    },
+    {
+      "step": 3,
+      "instruction": "Chắt hết nước, bật lửa nhỏ xóc nhẹ nồi 30 giây cho lớp muối mỏng khô bám đều vỏ khoai rồi trút ra thố.",
+      "duration_minutes": 1
+    }
+  ],
+  "images": [
+    {
+      "path": "images/khoai-tay-bi-luoc.jpg",
+      "alt": "Thố khoai tây bi nguyên vỏ luộc phủ lớp muối mịn trên nền đen",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Potatoes,_boiled,_with_olive_oil,_garlic,_salt_-_Massachusetts.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Potatoes, boiled, with olive oil, garlic, salt - Massachusetts.jpg — Daderot, giấy phép CC0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Xóc nhanh trên bếp khô sau khi chắt nước tạo lớp vỏ phấn muối thơm bùi."
+}

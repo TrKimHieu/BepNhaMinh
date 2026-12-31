@@ -1,0 +1,100 @@
+{
+  "id": "rau-muong-xao-ca-chua-ot",
+  "name": "Rau muống xào cà chua ớt",
+  "region": ["bac", "trung", "nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["man", "cay", "chua", "thom"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 5 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 112,
+    "protein_g": 4.4,
+    "carbs_g": 8.9,
+    "fat_g": 7.2,
+    "fiber_g": 3.6,
+    "sodium_mg": 420
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "rau-muong",
+      "name": "Rau muống",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "nhặt bỏ gốc già, cắt khúc 6 cm, rửa sạch để ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ca-chua",
+      "name": "Cà chua",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "rửa sạch, bổ múi cau",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-sung",
+      "name": "Ớt sừng",
+      "quantity": 1,
+      "unit": "qua",
+      "preparation": "bỏ hạt, thái lát xéo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 3,
+      "unit": "tep",
+      "preparation": "đập dập, băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Rau muống nhặt sạch cắt khúc, vẩy ráo; cà chua bổ múi cau, ớt sừng thái lát và tỏi băm nhỏ.",
+      "duration_minutes": 9
+    },
+    {
+      "step": 2,
+      "instruction": "Phi thơm tỏi với dầu ăn trên lửa lớn, cho cà chua và ớt sừng vào đảo nhanh 1 phút cho cà ra màu đẹp.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Cho rau muống vào đảo nhanh tay với nước tương khoảng 3 phút trên lửa lớn đến khi rau xanh mướt vừa chín giòn.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/rau-muong-xao-ca-chua-ot.jpg",
+      "alt": "Đĩa rau muống xào xanh cùng cà chua bổ múi và lát ớt đỏ",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Spicy_cah_kangkung.JPG",
+    "note": "Ảnh Wikimedia Commons: File:Spicy cah kangkung.JPG — D.W. Fisher-Freberg, giấy phép CC BY-SA 3.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Cà chua bổ múi giúp vị rau muống xào ớt hài hòa, thanh chua nhẹ dễ ăn."
+}
