@@ -224,7 +224,7 @@ Ví dụ rút gọn (file thật: `clean/ba-chi-kho-mam-ruoc.json`):
   "name": "Ba chỉ kho mắm ruốc",
   "regional_name": "Thịt ba rọi kho mắm ruốc (Nam Bộ), Ba chỉ kho ruốc sả (Miền Trung)",
   "region": ["trung", "nam"],
-  "meal_slots": ["mon_mam", "mon_kho"],
+  "meal_slots": ["mon_man", "mon_kho"],
   "tags": {
     "taste": ["man", "ngot", "cay", "thom"],
     "dish_type": ["mon_truyen_thong", "dua_com", "kho_keo"],
@@ -470,7 +470,7 @@ goi, tron, dua_muoi, mon_truyen_thong, mon_sang, an_kem, trang_mieng
 | Giá trị | Nghĩa | Ví dụ món |
 |---|---|---|
 | `mon_chinh` | Món chính, ăn với cơm | Thịt kho, cá chiên |
-| `mon_mam` | Món mặn đậm | Mắm kho, thịt rim |
+| `mon_man` | Món mặn đậm | Mắm kho, thịt rim |
 | `mon_canh` | Canh | Canh mồng tơi |
 | `mon_rau` | Rau | Rau luộc, rau trộn |
 | `mon_xao` | Món xào | Rau muống xào tỏi |
