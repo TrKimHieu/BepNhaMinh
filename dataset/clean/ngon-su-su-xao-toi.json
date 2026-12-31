@@ -45,8 +45,8 @@
       "is_optional": false
     },
     {
-      "ingredient_id": "hat-nem",
-      "name": "Hạt nêm",
+      "ingredient_id": "hat-nem-chay",
+      "name": "Hạt nêm chay",
       "quantity": 0.5,
       "unit": "muong_ca_phe",
       "is_optional": false

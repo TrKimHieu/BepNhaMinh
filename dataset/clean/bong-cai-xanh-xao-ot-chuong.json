@@ -7,7 +7,7 @@
   "tags": {
     "taste": ["ngot", "thanh", "thom"],
     "dish_type": ["xao", "mon_chay", "mon_nhanh"],
-    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean"]
   },
   "difficulty": "de",
   "time": { "prep_minutes": 10, "cook_minutes": 6 },
@@ -69,8 +69,8 @@
       "is_optional": false
     },
     {
-      "ingredient_id": "hat-nem",
-      "name": "Hạt nêm",
+      "ingredient_id": "hat-nem-chay",
+      "name": "Hạt nêm chay",
       "quantity": 0.5,
       "unit": "muong_ca_phe",
       "is_optional": false

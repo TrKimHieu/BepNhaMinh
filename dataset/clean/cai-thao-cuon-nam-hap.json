@@ -69,8 +69,8 @@
       "is_optional": false
     },
     {
-      "ingredient_id": "hat-nem",
-      "name": "Hạt nêm",
+      "ingredient_id": "hat-nem-chay",
+      "name": "Hạt nêm chay",
       "quantity": 1,
       "unit": "muong_ca_phe",
       "preparation": "Trộn nhân",

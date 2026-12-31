@@ -613,6 +613,13 @@
     "category": "gia_vi"
   },
   {
+    "ingredient_id": "hat-nem-chay",
+    "name_canonical": "Hạt nêm chay",
+    "aliases": ["Bột nêm chay", "Hạt nêm nấm"],
+    "default_unit": "muong_ca_phe",
+    "category": "gia_vi"
+  },
+  {
     "ingredient_id": "hat-oc-cho",
     "name_canonical": "Hạt óc chó",
     "aliases": [

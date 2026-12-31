@@ -6,7 +6,7 @@
   "tags": {
     "taste": ["ngot", "man", "thom"],
     "dish_type": ["xao", "mon_chay", "mon_nhanh"],
-    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean"]
   },
   "difficulty": "de",
   "time": { "prep_minutes": 10, "cook_minutes": 6 },
