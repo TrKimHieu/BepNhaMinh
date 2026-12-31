@@ -1,0 +1,76 @@
+{
+  "id": "rau-muong-luoc",
+  "name": "Rau muống luộc",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "thanh"],
+    "dish_type": ["luoc", "mon_chay", "mon_thanh_dam", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 4 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 29,
+    "protein_g": 3.9,
+    "carbs_g": 4.7,
+    "fat_g": 0.3,
+    "fiber_g": 3.2,
+    "sodium_mg": 260
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "rau-muong",
+      "name": "Rau muống",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "nhặt bỏ lá úa và cọng già, ngắt khúc vừa ăn, rửa sạch",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 1000,
+      "unit": "ml",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Nhặt rau muống lấy phần ngọn non, rửa sạch qua nhiều lần nước rồi để ráo.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước lọc với muối ăn trên lửa lớn.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Cho rau muống vào nồi nước đang sôi bùng, nhấn chìm đều và mở vung luộc 2-3 phút đến khi rau vừa chín tới xanh mướt, vớt ra đĩa cho ráo.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/rau-muong-luoc.jpg",
+      "alt": "Nồi rau muống luộc xanh mướt chín tới trong nước sôi",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Noi_rau_muong_luoc.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Noi rau muong luoc.jpg — Buileducanh, giấy phép CC BY-SA 3.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Nước rau luộc có thể vắt thêm chanh hoặc dầm sấu làm nước canh thanh mát."
+}

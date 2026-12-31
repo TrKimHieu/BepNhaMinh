@@ -1,0 +1,85 @@
+{
+  "id": "cai-thia-luoc",
+  "name": "Cải thìa luộc",
+  "regional_name": "Cải chíp luộc (Miền Bắc)",
+  "region": ["bac"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["thanh", "ngot"],
+    "dish_type": ["luoc", "com_gia_dinh", "mon_nhanh"],
+    "diet": ["eat_clean", "it_duong", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 5 },
+  "servings": 4,
+  "nutrition_per_serving": {
+    "calories_kcal": 20,
+    "protein_g": 2.5,
+    "carbs_g": 3.0,
+    "fat_g": 0.3,
+    "fiber_g": 1.3,
+    "sodium_mg": 606
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "cai-thia",
+      "name": "Cải thìa",
+      "quantity": 500,
+      "unit": "g",
+      "preparation": "Cắt gốc, rửa sạch nhiều lần nước và để ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 1200,
+      "unit": "ml",
+      "preparation": "Dùng luộc rau",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "preparation": "Hòa vào nước luộc giữ màu xanh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-mam",
+      "name": "Nước mắm",
+      "quantity": 1.5,
+      "unit": "muong_canh",
+      "preparation": "Dùng làm nước chấm kèm",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Đun sôi nước luộc: Đổ 1200ml nước lọc vào nồi cùng 0.5 muỗng cà phê muối ăn, đậy nắp đun sôi bùng ở lửa lớn.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 2,
+      "instruction": "Luộc cải thìa: Mở nắp, cho cải thìa vào nhấn ngập nước, luộc ở lửa lớn khoảng 2 phút cho phần cọng vừa chín trong và lá xanh mướt rồi vớt ra đĩa cho ráo.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Hoàn thiện: Bày cải thìa ra đĩa, rót 1.5 muỗng canh nước mắm ra chén nhỏ dùng chấm kèm khi rau còn nóng.",
+      "duration_minutes": 1
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cai-thia-luoc.jpg",
+      "alt": "Đĩa cải thìa luộc xanh mướt",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Bokchoycooked.jpg",
+    "note": "Công thức gia đình phổ biến. Dinh dưỡng ước tính theo nguyên liệu sống từ Bảng TPDD Việt Nam & USDA. Ảnh: Acceptable (CC BY-SA 3.0), https://commons.wikimedia.org/wiki/File:Bokchoycooked.jpg"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "khoai-mi-hap",
+  "name": "Khoai mì hấp",
+  "regional_name": "Sắn hấp (Miền Bắc)",
+  "region": ["bac", "trung", "nam"],
+  "meal_slots": ["mon_hap", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "thanh", "beo"],
+    "dish_type": ["hap", "mon_chay", "mon_thanh_dam", "mon_phu"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 25 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 242,
+    "protein_g": 2.1,
+    "carbs_g": 57.2,
+    "fat_g": 0.4,
+    "fiber_g": 2.7,
+    "sodium_mg": 140
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "khoai-mi",
+      "name": "Khoai mì",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "rửa sạch đất, lột bỏ lớp vỏ hồng bên trong rồi cắt khúc 8 cm, ngâm nước muối loãng 30 phút",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 600,
+      "unit": "ml",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Khoai mì rạch dọc theo thân lột sạch lớp vỏ dày, cắt khúc vừa ăn, chẻ bỏ xơ lõi nếu củ già rồi ngâm nước sạch có chút muối loãng cho hết nhựa.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước trong nồi xửng, xếp khoai mì lên khay hấp và rắc nhẹ muối ăn, đậy nắp mở hé khe nhỏ lúc 10 phút đầu để thoát hơi nhựa.",
+      "duration_minutes": 15
+    },
+    {
+      "step": 3,
+      "instruction": "Đậy kín nắp hấp tiếp khoảng 10 phút đến khi khoai nứt bở vàng trong thì gắp ra đĩa dùng ấm.",
+      "duration_minutes": 10
+    }
+  ],
+  "images": [
+    {
+      "path": "images/khoai-mi-hap.jpg",
+      "alt": "Đĩa khoai mì cắt khúc hấp chín vàng trong bở dẻo",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Steamed_Cassava.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Steamed Cassava.jpg — Catherine Amia, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Ngâm khoai mì trước khi hấp và hé vung vài phút đầu giúp sắn bở thơm và an toàn."
+}

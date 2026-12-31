@@ -1,0 +1,98 @@
+{
+  "id": "ca-rot-xao-gung",
+  "name": "Cà rốt xào gừng",
+  "region": ["bac"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thom", "man"],
+    "dish_type": ["xao", "mon_chay", "mon_phu"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 7 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 114,
+    "protein_g": 1.3,
+    "carbs_g": 13.8,
+    "fat_g": 7.1,
+    "fiber_g": 3.5,
+    "sodium_mg": 310
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ca-rot",
+      "name": "Cà rốt",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "gọt vỏ, thái thanh dài cỡ đầu đũa",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "gung-tuoi",
+      "name": "Gừng tươi",
+      "quantity": 10,
+      "unit": "g",
+      "preparation": "gọt vỏ, băm thật nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Cà rốt gọt vỏ, cắt khúc 6 cm rồi bổ thanh dài đều nhau; gừng tươi băm nhuyễn.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Làm nóng dầu ăn, phi thơm gừng băm trên lửa vừa rồi cho cà rốt vào đảo đều 4-5 phút.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 3,
+      "instruction": "Nêm muối ăn, chút đường cát trắng và tiêu xay, thêm 1 muỗng canh nước lọc đậy nắp om nhanh 2 phút cho cà rốt chín bóng vừa giòn vừa ngọt.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/ca-rot-xao-gung.jpg",
+      "alt": "Những thanh cà rốt cam bóng xào thơm cùng gừng tươi băm nhỏ",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Ginger_glazed_carrots_2010.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Ginger glazed carrots 2010.jpg — Karen and Brad Emerson, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Xào cà rốt với dầu ăn giúp cơ thể hấp thu vitamin A (beta-carotene) tối ưu hơn."
+}

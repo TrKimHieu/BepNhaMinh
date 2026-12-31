@@ -1,0 +1,76 @@
+{
+  "id": "khoai-lang-luoc",
+  "name": "Khoai lang luộc",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "beo", "thanh"],
+    "dish_type": ["luoc", "mon_chay", "mon_phu"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 5, "cook_minutes": 20 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 172,
+    "protein_g": 3.1,
+    "carbs_g": 40.2,
+    "fat_g": 0.1,
+    "fiber_g": 6.0,
+    "sodium_mg": 140
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "khoai-lang",
+      "name": "Khoai lang",
+      "quantity": 400,
+      "unit": "g",
+      "preparation": "rửa sạch vỏ ngoài, cắt làm đôi cho nhanh chín",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 800,
+      "unit": "ml",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Khoai lang rửa sạch bùn đất, cắt bỏ hai đầu hoặc cắt đôi củ lớn.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 2,
+      "instruction": "Xếp khoai vào nồi, đổ nước vừa ngập mặt khoai cùng chút muối, đun sôi rồi hạ lửa vừa luộc 15-18 phút.",
+      "duration_minutes": 18
+    },
+    {
+      "step": 3,
+      "instruction": "Khi dùng tăm xiên qua thấy khoai mềm bở, chắt bỏ nước và để trên bếp lửa nhỏ 30 giây cho khoai ráo dẻo rồi gắp ra đĩa.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/khoai-lang-luoc.jpg",
+      "alt": "Đĩa khoai lang vỏ tím ruột vàng cắt đôi luộc chín bở",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Boiled_Sweet_Potato.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Boiled Sweet Potato.jpg — Sannidhishetty, giấy phép CC BY-SA 4.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Chắt nước rồi hong khô nhanh trên bếp giúp khoai bở tơi và đậm vị ngọt hơn."
+}

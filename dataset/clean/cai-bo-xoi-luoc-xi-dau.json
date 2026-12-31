@@ -1,0 +1,100 @@
+{
+  "id": "cai-bo-xoi-luoc-xi-dau",
+  "name": "Cải bó xôi luộc xì dầu",
+  "regional_name": "Rau chân vịt luộc xì dầu (Miền Bắc)",
+  "region": ["bac", "trung"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "thanh", "man", "thom"],
+    "dish_type": ["luoc", "mon_chay", "mon_thanh_dam", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 3 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 68,
+    "protein_g": 4.2,
+    "carbs_g": 5.9,
+    "fat_g": 3.4,
+    "fiber_g": 3.1,
+    "sodium_mg": 390
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "cai-bo-xoi",
+      "name": "Cải bó xôi",
+      "quantity": 280,
+      "unit": "g",
+      "preparation": "nhặt bỏ lá úa, rửa sạch từng gốc",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-me",
+      "name": "Dầu mè",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "me-trang",
+      "name": "Mè trắng",
+      "quantity": 0.5,
+      "unit": "muong_canh",
+      "preparation": "rang thơm",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 1,
+      "unit": "tep",
+      "preparation": "băm thật nhuyễn",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 600,
+      "unit": "ml",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Đun sôi nước lọc, thả cải bó xôi vào chần nhanh 45 giây rồi vớt ngay ra thau nước lạnh cho giữ màu xanh.",
+      "duration_minutes": 4
+    },
+    {
+      "step": 2,
+      "instruction": "Vắt nhẹ cho cải ráo nước rồi cắt khúc dài 4 cm, xếp gọn vào đĩa sâu lòng.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Pha nước tương, dầu mè và tỏi băm nhuyễn rưới đều lên rau, rắc thêm mè trắng rang thơm.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cai-bo-xoi-luoc-xi-dau.jpg",
+      "alt": "Đĩa cải bó xôi luộc xanh đậm rưới xì dầu mè rang thơm ngon",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Sigeumchi_namul-01.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Korean.cuisine-Sigeumchi namul-01.jpg — karendotcom127, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Chần nhanh và xả nước lạnh giúp cải bó xôi không bị nát và giữ được sắc xanh bóng đẹp."
+}

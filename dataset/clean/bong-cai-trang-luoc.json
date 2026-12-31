@@ -1,0 +1,92 @@
+{
+  "id": "bong-cai-trang-luoc",
+  "name": "Bông cải trắng luộc",
+  "regional_name": "Súp lơ trắng luộc (Miền Bắc)",
+  "region": ["bac", "trung", "nam"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "thanh"],
+    "dish_type": ["luoc", "mon_chay", "mon_thanh_dam", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 5 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 44,
+    "protein_g": 3.2,
+    "carbs_g": 8.4,
+    "fat_g": 0.4,
+    "fiber_g": 3.6,
+    "sodium_mg": 230
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bong-cai-trang",
+      "name": "Bông cải trắng",
+      "quantity": 350,
+      "unit": "g",
+      "preparation": "tách miếng vừa ăn, ngâm nước muối loãng rồi rửa sạch",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ngo-tay",
+      "name": "Ngò tây",
+      "quantity": 5,
+      "unit": "g",
+      "preparation": "thái nhỏ rắc mặt",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "ot-bot",
+      "name": "Ớt bột",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 800,
+      "unit": "ml",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Tách bông cải trắng thành các nhánh đều kích thước, ngâm nước muối loãng 5 phút rồi xả sạch để ráo.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi 800 ml nước lọc cùng muối ăn, cho bông cải trắng vào luộc lửa lớn khoảng 4-5 phút đến khi vừa chín giòn.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 3,
+      "instruction": "Vớt bông cải ra ráo nước rồi xếp vào đĩa lớn, rắc nhẹ chút ngò tây thái nhỏ và ớt bột tạo hương.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bong-cai-trang-luoc.jpg",
+      "alt": "Đĩa bông cải trắng luộc chín trắng giòn rắc nhẹ ngò tây và ớt bột",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://www.flickr.com/photos/10559879@N00/3140277405",
+    "note": "Ảnh Flickr/Openverse: Boiled Cauliflower — avlxyz, giấy phép CC BY-SA 2.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Chỉ luộc vừa tới 4-5 phút để bông cải không bị nồng mùi và giữ được độ giòn ngọt."
+}

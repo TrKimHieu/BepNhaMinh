@@ -1,0 +1,99 @@
+{
+  "id": "cai-thia-xao-dau-me",
+  "name": "Cải thìa xào dầu mè",
+  "regional_name": "Cải chíp xào dầu mè (Miền Bắc)",
+  "region": ["bac", "nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["xao", "mon_chay", "mon_thanh_dam", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 4 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 96,
+    "protein_g": 2.9,
+    "carbs_g": 4.4,
+    "fat_g": 8.1,
+    "fiber_g": 1.9,
+    "sodium_mg": 380
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "cai-thia",
+      "name": "Cải thìa",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "tách bẹ rửa sạch, thái khúc 3-4 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 2,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-me",
+      "name": "Dầu mè",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Tách từng bẹ cải thìa rửa sạch, cắt khúc phần cọng và lá riêng rồi để thật ráo nước.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Làm nóng dầu ăn trên lửa lớn, phi thơm tỏi băm rồi cho phần cọng cải thìa vào đảo trước 1 phút.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Cho phần lá cải vào đảo nhanh cùng muối và nước tương thêm 2 phút, tắt bếp rồi rưới dầu mè xóc đều.",
+      "duration_minutes": 2
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cai-thia-xao-dau-me.jpg",
+      "alt": "Đĩa cải thìa cắt khúc xào xanh bóng thơm mùi dầu mè",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Bok_choy_-_Massachusetts.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Bok choy - Massachusetts.jpg — Daderot, giấy phép CC0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Xào phần cọng cải trước 1 phút giúp cọng và lá chín giòn đồng đều."
+}

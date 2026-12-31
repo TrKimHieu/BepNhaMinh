@@ -1,0 +1,102 @@
+{
+  "id": "rau-muong-xao-chao",
+  "name": "Rau muống xào chao",
+  "region": ["nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["man", "beo", "thom", "dam_da"],
+    "dish_type": ["xao", "com_gia_dinh", "mon_chay"],
+    "diet": ["chay", "thuan_chay", "it_duong"]
+  },
+  "difficulty": "de",
+  "time": {
+    "prep_minutes": 10,
+    "cook_minutes": 6
+  },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 125,
+    "protein_g": 5.4,
+    "carbs_g": 5.8,
+    "fat_g": 9.3,
+    "fiber_g": 3.2,
+    "sodium_mg": 540
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "rau-muong",
+      "name": "Rau muống",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "nhặt bỏ lá già và gốc cứng, rửa sạch để ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "chao-trang",
+      "name": "Chao trắng",
+      "quantity": 2,
+      "unit": "mieng",
+      "preparation": "tán nhuyễn cùng 1 muỗng canh nước chao",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 4,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "tieu-xay",
+      "name": "Tiêu xay",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Rau muống nhặt khúc vừa ăn, rửa sạch. Tán nhuyễn chao trắng với chút nước chao và đường cát trắng.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 2,
+      "instruction": "Chần nhanh rau muống qua nước sôi khoảng 20 giây rồi vớt ra ngâm nước lạnh và để ráo cho rau giữ màu xanh giòn.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Phi thơm tỏi băm với dầu ăn trên lửa lớn, cho rau muống vào đảo nhanh tay rồi rưới hỗn hợp chao lên xào đều khoảng 1-2 phút, rắc tiêu và dọn ra tô.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/rau-muong-xao-chao.jpg",
+      "alt": "Tô rau muống xào chao xanh mướt thơm mùi tỏi và chao trắng",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://www.flickr.com/photos/41993463@N08/5451994077",
+    "note": "Ảnh Flickr/Openverse: Water spinach, garlic and fermented tofu — Andrea Nguyen, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central và Bảng TPDD Việt Nam."
+  },
+  "notes": "Chao đã có vị mặn sẵn nên không cần thêm muối hay nước mắm."
+}

@@ -1,0 +1,91 @@
+{
+  "id": "muop-khia-luoc",
+  "name": "Mướp khía luộc",
+  "region": ["trung", "nam"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["luoc", "mon_chay", "mon_thanh_dam", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 5 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 48,
+    "protein_g": 1.6,
+    "carbs_g": 6.4,
+    "fat_g": 1.8,
+    "fiber_g": 1.8,
+    "sodium_mg": 320
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "muop-khia",
+      "name": "Mướp khía",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "tước bỏ cạnh khía cứng, rửa sạch rồi cắt khoanh dày 1.5 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tim",
+      "name": "Hành tím",
+      "quantity": 1,
+      "unit": "cu",
+      "preparation": "bóc vỏ, đập dập",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 0.25,
+      "unit": "muong_canh",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 500,
+      "unit": "ml",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Gọt bỏ gờ khía cứng bên ngoài mướp khía, giữ phần vỏ xanh non rồi thái khoanh vừa ăn.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước lọc cùng hành tím đập dập, muối ăn và vài giọt dầu ăn cho nước thanh thơm.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 3,
+      "instruction": "Thả mướp khía vào luộc trên lửa vừa khoảng 3-4 phút đến khi thịt mướp chín trong mềm thì vớt ra tô dùng nóng.",
+      "duration_minutes": 4
+    }
+  ],
+  "images": [
+    {
+      "path": "images/muop-khia-luoc.jpg",
+      "alt": "Tô mướp khía thái khoanh luộc chín xanh trong thanh mát",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Sayur_oyong.JPG",
+    "note": "Ảnh Wikimedia Commons: File:Sayur oyong.JPG — Sakurai Midori, giấy phép CC BY 3.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Không luộc quá lâu để mướp khía giữ màu xanh tươi và độ giòn ngọt tự nhiên."
+}

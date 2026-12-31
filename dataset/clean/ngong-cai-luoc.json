@@ -1,0 +1,77 @@
+{
+  "id": "ngong-cai-luoc",
+  "name": "Ngồng cải luộc",
+  "regional_name": "Cải ngọt bông luộc (Miền Nam)",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "thanh"],
+    "dish_type": ["luoc", "mon_chay", "mon_thanh_dam", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 6, "cook_minutes": 3 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 31,
+    "protein_g": 2.9,
+    "carbs_g": 4.9,
+    "fat_g": 0.3,
+    "fiber_g": 2.4,
+    "sodium_mg": 230
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ngong-cai",
+      "name": "Ngồng cải",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "nhặt gốc, tước bớt vỏ xơ phần thân dưới, rửa sạch để ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 800,
+      "unit": "ml",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Ngồng cải nhặt sạch lá sâu, cắt gốc và tước nhẹ lớp xơ bên ngoài phần cọng già, rửa sạch.",
+      "duration_minutes": 6
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước lọc cùng muối ăn trên lửa lớn.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Thả ngồng cải vào luộc mở nắp khoảng 2 phút cho cọng rau vừa chín tới xanh mướt, vớt ra rổ inox để ráo.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/ngong-cai-luoc.jpg",
+      "alt": "Thố ngồng cải trổ bông vàng nhỏ luộc chín xanh tươi",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Choy-sum.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Choy-sum.jpg — Pokman817, giấy phép CC BY-SA 3.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Chỉ luộc nhanh khoảng 2 phút để giữ độ giòn ngọt của cọng cải."
+}

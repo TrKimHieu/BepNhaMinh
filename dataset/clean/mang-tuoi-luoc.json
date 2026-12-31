@@ -1,0 +1,76 @@
+{
+  "id": "mang-tuoi-luoc",
+  "name": "Măng tươi luộc",
+  "region": ["bac", "trung"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "thanh"],
+    "dish_type": ["luoc", "mon_chay", "mon_thanh_dam", "mon_truyen_thong"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 15, "cook_minutes": 25 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 40,
+    "protein_g": 3.8,
+    "carbs_g": 5.9,
+    "fat_g": 0.4,
+    "fiber_g": 3.4,
+    "sodium_mg": 180
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "mang-tuoi",
+      "name": "Măng tươi",
+      "quantity": 320,
+      "unit": "g",
+      "preparation": "bóc sạch bẹ già, gọt bỏ phần xơ cứng rồi bổ miếng vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 1000,
+      "unit": "ml",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Măng tươi bóc bỏ vỏ bẹ ngoài, cắt khối vừa ăn rồi ngâm nước vo gạo hoặc nước muối loãng 15 phút.",
+      "duration_minutes": 15
+    },
+    {
+      "step": 2,
+      "instruction": "Cho măng vào nồi nước lạnh, đun sôi mở nắp khoảng 15 phút rồi chắt bỏ hết nước luộc lần một để loại bỏ vị đắng.",
+      "duration_minutes": 15
+    },
+    {
+      "step": 3,
+      "instruction": "Đổ nước mới có chút muối vào luộc mở vung thêm 10 phút cho măng chín giòn ngọt, vớt ra đĩa để ráo dùng kèm muối vừng hoặc tương.",
+      "duration_minutes": 10
+    }
+  ],
+  "images": [
+    {
+      "path": "images/mang-tuoi-luoc.jpg",
+      "alt": "Đĩa măng tươi cắt miếng luộc chín vàng nhạt giòn ngọt thanh đạm",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:BambooSnack.JPG",
+    "note": "Ảnh Wikimedia Commons: File:BambooSnack.JPG — DL5MDA, giấy phép Public domain. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Luôn luộc 2 lần nước và mở vung để măng tươi hết hăng đắng và an toàn khi thưởng thức."
+}

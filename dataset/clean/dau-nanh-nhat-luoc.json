@@ -1,0 +1,77 @@
+{
+  "id": "dau-nanh-nhat-luoc",
+  "name": "Đậu nành Nhật luộc muối",
+  "regional_name": "Đậu edamame luộc",
+  "region": ["nam"],
+  "meal_slots": ["mon_rau", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "man", "beo"],
+    "dish_type": ["luoc", "mon_chay", "mon_phu"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 5, "cook_minutes": 5 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 122,
+    "protein_g": 11.9,
+    "carbs_g": 8.9,
+    "fat_g": 5.2,
+    "fiber_g": 5.2,
+    "sodium_mg": 310
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "dau-nanh-nhat",
+      "name": "Đậu nành Nhật",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "còn nguyên vỏ quả, rửa sạch và cắt nhẹ hai đầu",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 800,
+      "unit": "ml",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Rửa sạch đậu nành Nhật nguyên vỏ với nửa muỗng cà phê muối bằng cách xát nhẹ để loại bỏ bớt lông tơ trên vỏ.",
+      "duration_minutes": 4
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước lọc cùng phần muối ăn còn lại.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Thả đậu vào luộc mở nắp khoảng 4-5 phút đến khi hạt bên trong mềm bùi mà vỏ vẫn xanh tươi, vớt ra để ráo rồi rắc thêm chút muối hạt mịn.",
+      "duration_minutes": 5
+    }
+  ],
+  "images": [
+    {
+      "path": "images/dau-nanh-nhat-luoc.jpg",
+      "alt": "Đậu nành Nhật nguyên trái luộc xanh bóng phủ nhẹ muối hạt",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Boiled_soybean.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Boiled soybean.jpg — masaaki komori, giấy phép CC BY-SA 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Chỉ ăn phần hạt bên trong sau khi tách vỏ, là món rau khai vị giàu đạm thực vật."
+}

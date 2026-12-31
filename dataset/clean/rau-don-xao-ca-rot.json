@@ -1,0 +1,101 @@
+{
+  "id": "rau-don-xao-ca-rot",
+  "name": "Rau dớn xào cà rốt",
+  "region": ["bac"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "man", "thom"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 12, "cook_minutes": 6 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 112,
+    "protein_g": 3.8,
+    "carbs_g": 11.4,
+    "fat_g": 6.9,
+    "fiber_g": 4.2,
+    "sodium_mg": 410
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "rau-don",
+      "name": "Rau dớn",
+      "quantity": 220,
+      "unit": "g",
+      "preparation": "nhặt ngọn non, rửa sạch, chần sơ nước sôi 1 phút rồi vớt ráo",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ca-rot",
+      "name": "Cà rốt",
+      "quantity": 70,
+      "unit": "g",
+      "preparation": "gọt vỏ, thái sợi vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-tay",
+      "name": "Hành tây",
+      "quantity": 1,
+      "unit": "cu",
+      "preparation": "bóc vỏ, thái sợi mỏng",
+      "is_optional": false,
+      "note": "củ nhỏ (~60 g)"
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 2,
+      "unit": "nhanh",
+      "preparation": "cắt khúc",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Rau dớn chần nhanh 1 phút rồi xả ráo; cà rốt và hành tây thái sợi đều nhau.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 2,
+      "instruction": "Làm nóng dầu ăn trên lửa lớn, cho hành tây và cà rốt vào đảo 2 phút cho dậy mùi ngọt.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Cho rau dớn và hành lá vào đảo nhanh tay với nước tương thêm 3 phút cho thấm đều gia vị rồi bày ra tô.",
+      "duration_minutes": 4
+    }
+  ],
+  "images": [
+    {
+      "path": "images/rau-don-xao-ca-rot.jpg",
+      "alt": "Tô rau dớn xào sợi cà rốt, hành tây và hành lá hài hòa sắc màu",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Gosari.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Gosari.jpg — Hyeon-Jeong Suk, giấy phép CC BY 2.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam & USDA."
+  },
+  "notes": "Cà rốt và hành tây thái sợi giúp món rau dớn có thêm vị ngọt thanh và màu sắc bắt mắt."
+}

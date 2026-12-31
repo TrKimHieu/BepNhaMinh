@@ -1,0 +1,92 @@
+{
+  "id": "gia-do-xao-hanh-la",
+  "name": "Giá đỗ xào hành lá",
+  "region": ["bac", "trung", "nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "thanh", "thom"],
+    "dish_type": ["xao", "mon_chay", "mon_nhanh", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 8, "cook_minutes": 3 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 96,
+    "protein_g": 3.8,
+    "carbs_g": 7.6,
+    "fat_g": 6.6,
+    "fiber_g": 2.2,
+    "sodium_mg": 360
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "gia-do",
+      "name": "Giá đỗ",
+      "quantity": 280,
+      "unit": "g",
+      "preparation": "nhặt sạch vỏ đỗ, rửa ráo nước",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 4,
+      "unit": "nhanh",
+      "preparation": "cắt khúc 4 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 2,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Giá đỗ rửa sạch để thật ráo nước; hành lá cắt khúc 4 cm, tỏi băm nhỏ.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 2,
+      "instruction": "Làm nóng chảo dầu trên lửa lớn, phi thơm tỏi băm rồi cho giá đỗ vào đảo nhanh tay 1.5 phút.",
+      "duration_minutes": 2
+    },
+    {
+      "step": 3,
+      "instruction": "Cho hành lá cắt khúc và nước tương vào đảo đều thêm 30 giây rồi tắt bếp gắp ngay ra tô.",
+      "duration_minutes": 1
+    }
+  ],
+  "images": [
+    {
+      "path": "images/gia-do-xao-hanh-la.jpg",
+      "alt": "Tô giá đỗ xào giòn trắng muốt điểm hành lá cắt khúc xanh tươi",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://www.flickr.com/photos/25802865@N08/52778560725",
+    "note": "Ảnh Flickr/Openverse: Stir-fried Bean Sprouts — chooyutshing, giấy phép CC BY 2.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Xào nhanh trong khoảng 2 phút trên lửa lớn để giá không ra nước và vẫn giòn sần sật."
+}

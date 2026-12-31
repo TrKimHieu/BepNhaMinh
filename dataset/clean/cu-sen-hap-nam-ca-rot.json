@@ -1,0 +1,107 @@
+{
+  "id": "cu-sen-hap-nam-ca-rot",
+  "name": "Củ sen hấp nấm cà rốt",
+  "region": ["bac", "trung"],
+  "meal_slots": ["mon_hap", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "man", "thanh", "dam_da"],
+    "dish_type": ["hap", "mon_chay", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 15, "cook_minutes": 20 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 118,
+    "protein_g": 3.4,
+    "carbs_g": 24.6,
+    "fat_g": 0.6,
+    "fiber_g": 4.9,
+    "sodium_mg": 420
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "cu-sen",
+      "name": "Củ sen",
+      "quantity": 160,
+      "unit": "g",
+      "preparation": "gọt vỏ, thái khoanh tròn dày 1 cm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ca-rot",
+      "name": "Cà rốt",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "gọt vỏ, cắt khúc vừa ăn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "khoai-mon",
+      "name": "Khoai môn",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "gọt vỏ, cắt khối vuông",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nam-dong-co",
+      "name": "Nấm đông cô",
+      "quantity": 60,
+      "unit": "g",
+      "preparation": "ngâm nở mềm, cắt bỏ chân nấm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 80,
+      "unit": "ml",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Củ sen, cà rốt, khoai môn gọt vỏ cắt khúc đều nhau; nấm đông cô ngâm mềm rồi vắt nhẹ cho ráo.",
+      "duration_minutes": 15
+    },
+    {
+      "step": 2,
+      "instruction": "Xếp rau củ và nấm vào tô sâu lòng, chan hỗn hợp nước tương, đường và 80 ml nước lọc lên trên.",
+      "duration_minutes": 3
+    },
+    {
+      "step": 3,
+      "instruction": "Đặt tô vào xửng hấp cách thủy ở lửa vừa khoảng 18-20 phút đến khi củ sen bở thơm và rau củ thấm đậm gia vị.",
+      "duration_minutes": 20
+    }
+  ],
+  "images": [
+    {
+      "path": "images/cu-sen-hap-nam-ca-rot.jpg",
+      "alt": "Tô củ sen, cà rốt, khoai môn và nấm đông cô hấp mềm đậm đà xì dầu",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Japanese_onishime_2009.JPG",
+    "note": "Ảnh Wikimedia Commons: File:Japanese onishime 2009.JPG — Kentin, giấy phép CC BY-SA 3.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Hấp cách thủy với nước tương giúp củ sen chín bở mà vẫn giữ nguyên khoanh không bị vỡ."
+}

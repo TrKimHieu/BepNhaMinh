@@ -1,0 +1,98 @@
+{
+  "id": "dau-bap-xao-bot-nghe",
+  "name": "Đậu bắp xào bột nghệ",
+  "region": ["trung", "nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["ngot", "man", "thom"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh", "mon_nhanh"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 8 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 116,
+    "protein_g": 3.4,
+    "carbs_g": 11.4,
+    "fat_g": 7.1,
+    "fiber_g": 4.9,
+    "sodium_mg": 380
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "dau-bap",
+      "name": "Đậu bắp",
+      "quantity": 20,
+      "unit": "qua",
+      "preparation": "rửa sạch, lau khô rồi khía dọc thân để nhồi gia vị",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "bot-nghe",
+      "name": "Bột nghệ",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "ot-bot",
+      "name": "Ớt bột",
+      "quantity": 0.25,
+      "unit": "muong_ca_phe",
+      "is_optional": true
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 2,
+      "unit": "tep",
+      "preparation": "băm thật nhuyễn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "muoi-an",
+      "name": "Muối ăn",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Đậu bắp rửa sạch lau thật khô, rạch dọc một đường giữa trái; trộn đều bột nghệ, ớt bột, tỏi băm nhuyễn và muối ăn rồi phết nhẹ vào khe đậu.",
+      "duration_minutes": 10
+    },
+    {
+      "step": 2,
+      "instruction": "Đun nóng dầu ăn trên lửa vừa, xếp nguyên trái đậu bắp vào áp chảo đều 4 phút mỗi mặt cho lớp vỏ xém vàng thơm.",
+      "duration_minutes": 8
+    },
+    {
+      "step": 3,
+      "instruction": "Thấy trái đậu bắp chín mềm mà vẫn giữ sắc xanh phủ vàng nghệ thì gắp xếp hàng ngay ngắn ra đĩa.",
+      "duration_minutes": 1
+    }
+  ],
+  "images": [
+    {
+      "path": "images/dau-bap-xao-bot-nghe.jpg",
+      "alt": "Đĩa đậu bắp nguyên trái rạch dọc xào thơm phủ lớp bột nghệ vàng ấm",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Stir-fried_okra_with_Indian_spices_(2894973682).jpg",
+    "note": "Ảnh Wikimedia Commons: File:Stir-fried okra with Indian spices (2894973682).jpg — pelican from Tokyo, Japan, giấy phép CC BY-SA 2.0. Dinh dưỡng tính theo Bảng TPDD Việt Nam."
+  },
+  "notes": "Lau thật khô đậu bắp trước khi khía và xào giúp đậu không bị ra nhớt."
+}

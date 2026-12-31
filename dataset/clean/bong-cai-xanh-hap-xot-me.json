@@ -1,0 +1,93 @@
+{
+  "id": "bong-cai-xanh-hap-xot-me",
+  "name": "Bông cải xanh hấp xốt mè",
+  "regional_name": "Súp lơ xanh hấp xốt mè (Miền Bắc)",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_hap", "mon_rau"],
+  "tags": {
+    "taste": ["beo", "thanh", "ngot", "thom"],
+    "dish_type": ["hap", "mon_chay", "mon_thanh_dam"],
+    "diet": ["chay", "thuan_chay", "it_duong", "eat_clean"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 6 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 136,
+    "protein_g": 6.1,
+    "carbs_g": 11.2,
+    "fat_g": 8.4,
+    "fiber_g": 4.9,
+    "sodium_mg": 370
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "bong-cai-xanh",
+      "name": "Bông cải xanh",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "tách nhánh vừa ăn, rửa sạch",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "me-trang",
+      "name": "Mè trắng",
+      "quantity": 2,
+      "unit": "muong_canh",
+      "preparation": "rang thơm rồi giã nhuyễn thành xốt mịn",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-me",
+      "name": "Dầu mè",
+      "quantity": 1,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 30,
+      "unit": "ml",
+      "preparation": "nước ấm dùng để khuấy tan xốt mè",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Rang thơm mè trắng, giã hoặc xay nhuyễn mịn cùng dầu mè, nước tương và 30 ml nước ấm thành xốt mè sánh mịn.",
+      "duration_minutes": 6
+    },
+    {
+      "step": 2,
+      "instruction": "Đặt bông cải xanh vào xửng hấp cách thủy khoảng 5-6 phút ở lửa lớn đến khi chín tới còn độ giòn xanh.",
+      "duration_minutes": 6
+    },
+    {
+      "step": 3,
+      "instruction": "Xếp bông cải xanh hấp ra đĩa sâu lòng rồi rưới đều xốt mè sánh béo lên trên và dùng ngay.",
+      "duration_minutes": 1
+    }
+  ],
+  "images": [
+    {
+      "path": "images/bong-cai-xanh-hap-xot-me.jpg",
+      "alt": "Bông cải xanh hấp chín tới rưới xốt mè béo mịn thơm bùi",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Steamed_broccoli_with_tahini_dressing_(3851217670).jpg",
+    "note": "Ảnh Wikimedia Commons: File:Steamed broccoli with tahini dressing (3851217670).jpg — Vegan Feast Catering, giấy phép CC BY 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Hấp nhanh trên lửa lớn giúp bông cải xanh mướt và không bị nhũn khi rưới xốt mè."
+}

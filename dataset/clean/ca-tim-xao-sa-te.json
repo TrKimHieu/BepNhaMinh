@@ -1,0 +1,107 @@
+{
+  "id": "ca-tim-xao-sa-te",
+  "name": "Cà tím xào sa tế",
+  "region": ["nam"],
+  "meal_slots": ["mon_xao", "mon_rau"],
+  "tags": {
+    "taste": ["cay", "man", "dam_da", "thom"],
+    "dish_type": ["xao", "mon_chay", "com_gia_dinh"],
+    "diet": ["chay", "thuan_chay", "it_duong"]
+  },
+  "difficulty": "de",
+  "time": { "prep_minutes": 10, "cook_minutes": 8 },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 152,
+    "protein_g": 2.4,
+    "carbs_g": 14.5,
+    "fat_g": 9.8,
+    "fiber_g": 4.9,
+    "sodium_mg": 490
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ca-tim",
+      "name": "Cà tím",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "rửa sạch, bổ khúc vát, ngâm nước muối loãng chống thâm",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "sa-te",
+      "name": "Sa tế",
+      "quantity": 1.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false,
+      "note": "dùng sa tế sả ớt chay nếu ăn thuần chay"
+    },
+    {
+      "ingredient_id": "toi",
+      "name": "Tỏi",
+      "quantity": 4,
+      "unit": "tep",
+      "preparation": "băm nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "hanh-la",
+      "name": "Hành lá",
+      "quantity": 2,
+      "unit": "nhanh",
+      "preparation": "rửa sạch, thái nhỏ",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "dau-an",
+      "name": "Dầu ăn",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-tuong",
+      "name": "Nước tương",
+      "quantity": 1,
+      "unit": "muong_canh",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "duong-cat-trang",
+      "name": "Đường cát trắng",
+      "quantity": 0.5,
+      "unit": "muong_ca_phe",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Cà tím cắt khúc vát, ngâm nước muối 5 phút rồi vớt ra để thật ráo hoặc thấm khô.",
+      "duration_minutes": 6
+    },
+    {
+      "step": 2,
+      "instruction": "Phi thơm tỏi và sa tế với dầu ăn trên lửa vừa, cho cà tím vào đảo săn 4 phút.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 3,
+      "instruction": "Nêm nước tương, đường cát trắng và 2 muỗng canh nước lọc, đảo tiếp 3 phút cho xốt sa tế đỏ óng áo đều quanh miếng cà, rắc hành lá rồi tắt bếp.",
+      "duration_minutes": 3
+    }
+  ],
+  "images": [
+    {
+      "path": "images/ca-tim-xao-sa-te.jpg",
+      "alt": "Đĩa cà tím xào xốt sa tế đỏ óng rắc hành lá thái nhỏ thơm nồng",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Eggplants_in_Spicy_Sauce_%E9%B1%BC%E9%A6%99%E8%8C%84%E5%AD%90_(1649076916).jpg",
+    "note": "Ảnh Wikimedia Commons: File:Eggplants in Spicy Sauce 鱼香茄子 (1649076916).jpg — Alpha, giấy phép CC BY-SA 2.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Vị cay thơm của sa tế sả ớt làm cà tím thêm đậm đà, rất hao cơm."
+}

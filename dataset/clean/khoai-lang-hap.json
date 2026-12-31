@@ -1,0 +1,73 @@
+{
+  "id": "khoai-lang-hap",
+  "name": "Khoai lang hấp",
+  "region": ["quoc_gia"],
+  "meal_slots": ["mon_hap", "an_kem"],
+  "tags": {
+    "taste": ["ngot", "thanh", "beo"],
+    "dish_type": ["hap", "mon_chay", "mon_phu"],
+    "diet": ["chay", "thuan_chay", "khong_gluten", "eat_clean", "de_tieu_hoa"]
+  },
+  "difficulty": "de",
+  "time": {
+    "prep_minutes": 5,
+    "cook_minutes": 25
+  },
+  "servings": 2,
+  "nutrition_per_serving": {
+    "calories_kcal": 215,
+    "protein_g": 3.9,
+    "carbs_g": 50.3,
+    "fat_g": 0.1,
+    "fiber_g": 7.5,
+    "sodium_mg": 135
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "khoai-lang",
+      "name": "Khoai lang",
+      "quantity": 500,
+      "unit": "g",
+      "preparation": "rửa sạch đất cát, giữ nguyên vỏ, cắt bỏ hai đầu",
+      "is_optional": false
+    },
+    {
+      "ingredient_id": "nuoc-loc",
+      "name": "Nước lọc",
+      "quantity": 500,
+      "unit": "ml",
+      "is_optional": false,
+      "note": "dùng để hấp"
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "instruction": "Chọn củ khoai lang thon đều, dùng bàn chải rửa sạch lớp vỏ ngoài và cắt nhẹ hai đầu củ.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 2,
+      "instruction": "Đun sôi nước trong nồi hấp, xếp khoai lang lên xửng sao cho hơi nước lưu thông đều.",
+      "duration_minutes": 5
+    },
+    {
+      "step": 3,
+      "instruction": "Đậy kín nắp và hấp lửa vừa trong khoảng 20 phút đến khi dùng đũa xiên qua thấy khoai mềm bở, lấy ra rổ cho ráo hơi.",
+      "duration_minutes": 20
+    }
+  ],
+  "images": [
+    {
+      "path": "images/khoai-lang-hap.jpg",
+      "alt": "Khoai lang vỏ tím ruột vàng hấp chín mềm trong rổ",
+      "is_primary": true
+    }
+  ],
+  "source": {
+    "author": "Hoàng - Bếp Nhà Mình",
+    "url": "https://commons.wikimedia.org/wiki/File:Steamed_sweet_potato.jpg",
+    "note": "Ảnh Wikimedia Commons: File:Steamed_sweet_potato.jpg — Taman Renyah, giấy phép CC BY 3.0. Dinh dưỡng tính theo USDA FoodData Central."
+  },
+  "notes": "Hấp khoai thay vì luộc ngập nước giúp giữ nguyên vị ngọt mật tự nhiên và hạn chế thất thoát vitamin."
+}
