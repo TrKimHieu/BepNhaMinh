@@ -3,7 +3,7 @@
   "name": "Cháo gạo rang",
   "regional_name": "Cháo trắng gạo rang (Nam Bộ), Cháo hoa (Miền Bắc)",
   "region": ["quoc_gia"],
-  "meal_slots": ["mon_chinh", "mon_nuoc"],
+  "meal_slots": ["mon_sang", "mon_nuoc"],
   "tags": {
     "taste": ["thanh", "ngot", "thom"],
     "dish_type": ["mon_nuoc", "de_tieu_hoa", "mon_sang", "mon_chay_co_ban"],

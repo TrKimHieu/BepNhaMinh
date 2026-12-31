@@ -58,6 +58,10 @@
           "mon_hap",
           "mon_nuong",
           "mon_nuoc",
+          "mon_lau",
+          "mon_sup",
+          "mon_sang",
+          "dua_muoi",
           "trang_mieng",
           "an_kem",
           "nuoc_cham"
